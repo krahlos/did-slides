@@ -1,7 +1,7 @@
 // Slide controller. Runs via double-click (file://): no modules, no fetch.
 // Touch: swipe or tap right/left = next/back. Phones in portrait: slides stack and scroll (reading mode).
 // Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer · Z time per slide · B or . black screen · + / - notes size (presenter view) · O overview · ? keys (presenter view)
-//       Shift+E / Shift+G / Shift+D = theme eu / gruene / did (src/<theme>.style.css)
+//       Shift+E / Shift+G / Shift+D / Shift+K = theme eu / gruene / did / eurosky (src/<theme>.style.css)
 //       digits + Enter = jump to slide (1 5 Enter -> slide 15), Esc cancels, Backspace deletes a digit
 // On-screen labels stay German: they are part of the talk.
 (() => {
@@ -137,7 +137,7 @@
     ['Blättern', [['→ Leertaste', 'weiter'], ['←', 'zurück'], ['Pos1 / Ende', 'erste / letzte Folie'], ['Nummer + Enter', 'zu Folie springen'], ['O', 'Übersicht aller Folien']]],
     ['Zeit', [['T', 'Timer anhalten / weiter'], ['P', 'Timer zurücksetzen'], ['Z', 'Zeit pro Folie ein / aus']]],
     ['Referentenansicht', [['D', 'Details unter den Notizen'], ['+ / −', 'Notizen größer / kleiner'], ['?', 'diese Übersicht']]],
-    ['Publikum', [['B / .', 'Bild schwarz'], ['F', 'Vollbild'], ['⇧E / ⇧G / ⇧D', 'Farben EU / Grüne / DI.DAY']]],
+    ['Publikum', [['B / .', 'Bild schwarz'], ['F', 'Vollbild'], ['⇧E / ⇧G / ⇧D / ⇧K', 'Farben EU / Grüne / DI.DAY / Eurosky']]],
   ];
   let help = null;
   function toggleHelp() {
@@ -223,7 +223,7 @@
   }
 
   // Themes: CSS custom properties per <html data-theme>, mirrored to the other window.
-  const THEME_KEYS = { e: 'eu', g: 'gruene', d: 'did' };
+  const THEME_KEYS = { e: 'eu', g: 'gruene', d: 'did', k: 'eurosky' };
   function setTheme(t, remote) {
     document.documentElement.dataset.theme = t;
     renderDiagrams();

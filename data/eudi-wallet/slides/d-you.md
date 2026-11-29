@@ -12,6 +12,8 @@ logos: d-you
 - **Tipp**: Wer die eID-PIN des Ausweises nicht kennt, sollte sie jetzt besorgen
 
 Note:
+Mitmach-Frage vor dem letzten Klick: „Hand hoch: Wer kennt die PIN seines Personalausweises?“ Dann den Tipp einblenden.
+
 Anbieter: Common Codes GmbH im Auftrag des Digitalministeriums (mehr dazu im Kapitel „Wer baut das?“). Private Wallets sollen später ebenfalls zugelassen werden.
 
 Einrichtung: Vorher App installieren und Bildschirmsperre aktivieren. Geht auch mit elektronischem Aufenthaltstitel (Nicht-EU-Bürger). Technisch über das AusweisApp-SDK. Ausgabe in zwei Formaten (SD-JWT VC und ISO mdoc).

@@ -14,4 +14,6 @@ Abstimmung am 15.10.2026: Gesetz mit Koalitionsmehrheit angenommen gegen AfD, Gr
 
 Einordnung: Bei der Pseudonymfunktion decken sich Grüne und Koalition, der Unterschied liegt im Zeitpunkt – ob ein Start mit Teilfunktionen vertretbar ist.
 
+Position im Kapitel: bewusst vorne, als Einordnung vor den drei Kritikthemen („Auch im Bundestag gibt es Forderungen …“), nicht als Schlusswort des Kapitels.
+
 Neutral vortragen: als Position der Fraktion, nicht als Bewertung des Vortrags.

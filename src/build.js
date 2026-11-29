@@ -33,6 +33,8 @@
 //   steps: true            (reveal list items, or procon columns and cards, one by one)
 //   chapter: Short name    (section only: chapter name for the footer, defaults to the heading)
 //   question: Und was …?   (statement only: small line above the statement, e.g. to repeat the question it answers)
+//   logo: d-you            (statement only: a large logo stands in for the heading, which becomes its alt text;
+//                           same files and placeholder as logos:)
 //   image: img/x.png       (image only, relative to data/<talk>/) · alt: … · credit: …
 //   logos: BMDS, SPRIND    (row of small logos at the bottom; file data/<talk>/img/logos/<slug>.svg|png|webp,
 //                           e.g. "Common Codes" -> common-codes.svg; a missing file shows a placeholder)
@@ -244,7 +246,13 @@ function build(talk) {
     const link = L === 'title' && deck.link
       ? `<p class="title-link"><a href="${esc(deck.link)}">${icon}${esc(displayUrl(deck.link))}</a></p>` : '';
     const fn = footnotes(s.body, msg => console.warn(`${talk}: slide ${i + 1}: footnote ${msg}`));
-    const body = content({ ...s, body: fn.body }, talk, chapters) + fn.list;
+    let body = content({ ...s, body: fn.body }, talk, chapters) + fn.list;
+    if (L === 'statement' && s.meta.logo) body = body.replace(/<h([12])>([\s\S]*?)<\/h\1>/, (_, n, h) => {
+      const file = logoFile(s.meta.logo, talk);
+      if (!file) missingLogos.add(`${slugify(s.meta.logo)} (${s.meta.logo})`);
+      const logo = file ? `<img src="${esc(file)}" alt="${esc(h.replace(/<[^>]+>/g, ''))}">` : `<span class="logo-placeholder">${esc(s.meta.logo)}</span>`;
+      return `<h${n} class="logo-heading">${logo}</h${n}>`;
+    });
     return `<section class="slide layout-${L}${qr ? ' has-qr' : ''}"${steps}>\n<div class="content">${pre}${body}${s.meta.logos ? logoRow(s.meta.logos, talk, missingLogos) : ''}${L === 'sources' ? LICENSE_LINE : ''}</div>\n${qr}${link}${footer}${notes}</section>`;
   }).join('\n\n');
 

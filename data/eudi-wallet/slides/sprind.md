@@ -1,6 +1,7 @@
 ---
 layout: default
 source: SPRIND; SPRIND-Freiheitsgesetz; PCGK-Bericht 2024; eudi-wallet.gov.de; Drs. 21/7319
+logos: Common Codes
 ---
 ## Eine Innovationsagentur baut eine App
 

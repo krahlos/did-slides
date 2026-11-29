@@ -10,24 +10,25 @@ qr: https://github.com/krahlos/did-slides/blob/main/data/eudi-wallet/quellen.md
 - Durchführungsverordnungen 2024/2979 u. a.
 - EU-Parlament: Legislative Train
 - EU-Kommission: Großpiloten, ARF
+- Regierungen von DK, IT, RO, FR, FI, SE, LV, EE, NL
 
 ### Deutschland
 
 - Bundesregierung, Drs. 21/7319
-- Bundestag: DIdG, Anhörung
-- Grüne, Drs. 21/8624
-- eudi-wallet.gov.de, openCoDE, GitHub
-- SPRIND, BMDS-Pressemitteilung 53/2026
+- Bundestag: DIdG, Anhörung; Grüne, Drs. 21/8624
+- eudi-wallet.gov.de, Architektur (openCoDE), GitHub
+- SPRIND, SPRIND-Freiheitsgesetz, BMDS-PM 53/2026
+- Deutsche Post, Rentenversicherung, HS Zittau/Görlitz
 
 ### Medien
 
-- netzpolitik.org
-- heise online
+- netzpolitik.org, heise online
 - Tagesspiegel Background
 - Börsen-Zeitung, ZDFheute
-- Behörden Spiegel, vzbv
+- Behörden Spiegel, PC Games Hardware
+- vzbv (Stellungnahme)
 
 Note:
 Alle Quellen mit Links: QR-Code oder data/eudi-wallet/quellen.md im Repo.
 
-PRÜFEN: Der QR-Code funktioniert erst, wenn quellen.md gepusht ist.
+Der QR-Code zeigt auf main; er funktioniert, sobald dieser Branch mit data/eudi-wallet/quellen.md gemergt ist.

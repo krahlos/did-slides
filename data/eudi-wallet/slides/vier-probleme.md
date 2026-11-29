@@ -17,4 +17,6 @@ Note:
 3. Ziel: nur einzelne Angaben freigeben, im Idealfall nur „über 18: ja“.
 4. Deshalb müssen auch sehr große Online-Plattformen die Wallet akzeptieren (Art. 5f).
 
+Wie viele Staaten zur Frist eine Wallet haben: siehe Folie „Und die Nachbarn?“ am Ende von Kapitel 2.
+
 Einordnung: Das ist der Anspruch der Verordnung. Ob die Wallet das einlöst, ist genau der Streitpunkt am Ende.

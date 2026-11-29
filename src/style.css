@@ -134,6 +134,7 @@ body.show-notes:not(.presenter) .slide.active .notes {
 .layout-table th { text-align: left; font-size: 26px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); border-bottom: 4px solid var(--accent); padding: 0 24px 16px 0; }
 .layout-table td { padding: 20px 24px 20px 0; border-bottom: 2px solid var(--rule); vertical-align: top; }
 .layout-table tr:nth-child(even) td { background: var(--panel); }
+.layout-table table + p { margin-top: 32px; padding: 20px 24px; background: var(--panel); border-left: 8px solid var(--accent); font-size: 30px; }
 
 /* image: picture left, text right */
 .layout-image .content { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }

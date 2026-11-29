@@ -9,3 +9,5 @@ source: Lorem ipsum
 | Lorem ipsum | Dolor sit | Amet |
 | Consectetur | Adipiscing | Elit |
 | Sed do | Eiusmod | Tempor |
+
+**Lorem ipsum**: ein Absatz unter der Tabelle, etwa für einen Hinweis

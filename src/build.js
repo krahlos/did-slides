@@ -25,6 +25,7 @@
 //                           ```algo Caption: pseudocode as in LaTeX (algorithmic): numbered lines, bold keywords
 //                           (English or German), <- != <= >= become ← ≠ ≤ ≥, comments after ▷ or //
 //                           agenda lists the headings of all section slides automatically;
+//                           table: a paragraph after the table becomes a note box below it
 //                           sources and transparency: ### headings start columns (prompt as ``` block)
 //                           cards: each ### heading starts a card, side by side (e.g. apps, examples);
 //                           logo on top if data/<talk>/img/logos/<slug of the ### heading>.svg|png|webp exists

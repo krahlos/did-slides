@@ -1,6 +1,6 @@
 ---
 layout: section
-chapter: Was bringt's?
+chapter: Was bringt d-you?
 ---
 ## Und was bringt mir das?
 

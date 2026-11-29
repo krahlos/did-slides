@@ -11,6 +11,8 @@ source: SPRIND; netzpolitik.org, 30.05. und 12.12.2024
 - Die Erkenntnisse flossen in das Konzept von d-you
 
 Note:
+Überleitung am Ende: „Dass Google mitmachen durfte, war umstritten – dazu gleich mehr im Teil ‚Der Streit‘.“
+
 „Funke“ ist SPRINDs eigenes Wettbewerbsformat. Start der Ausschreibung 11.04.2024, Abschlusskonferenz 14.10.2025.
 
 Teams: sechs gefördert in Stufe 1 (Sphereon, Animo, Ubique, Tice, Authada, Governikus), fünf weitere ohne Förderung (u. a. Google, Samsung). Stufe 2 vier gefördert, Stufe 3 zwei gefördert (Animo, Ubique) plus Lissi und wwWallet ohne Förderung. Google und Samsung schieden nach Stufe 2 aus, Gründe nicht veröffentlicht (netzpolitik.org, 12.12.2024).

@@ -1,9 +1,8 @@
 ---
 layout: procon
-steps: true
 source: Tagesspiegel Background; netzpolitik.org; Bundestag
 ---
-## Sicherheit und Zeitplan
+## Sicherheit
 
 ### Kritik
 

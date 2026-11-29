@@ -1,6 +1,5 @@
 ---
 layout: procon
-steps: true
 source: netzpolitik.org, 07.06. und 12.12.2024; SPRIND
 ---
 ## Wie offen war der Wettbewerb?

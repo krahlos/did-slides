@@ -26,4 +26,4 @@ Ein Besitznachweis (Proof of Possession) zeigt dem Dienst, dass der Nachweis wir
 
 Vor Ort: Übertragung per QR-Code und Bluetooth, das Handy bleibt in der eigenen Hand (Projektseite). Zum Start laut Architekturdokumentation nur online auf demselben Gerät („same-device flow“); PRÜFEN, ab wann vor Ort.
 
-Die Signatur ist auch der Kern der Kritik „Signierte Daten“ im Teil „Der Streit“.
+Die Signatur ist auch der Kern der Kritik auf der Folie „Datenschutz“ im Kapitel „Was wird kritisiert?“.

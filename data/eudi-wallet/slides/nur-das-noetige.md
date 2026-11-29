@@ -15,7 +15,7 @@ Drs. 21/7319, Antwort zu Frage 9: „Datenminimierung wird über Selektive Freig
 
 Einschränkung: Die Projektseite sagt, zwei Antworten seien nicht verknüpfbar, „sofern die Attribute es nicht zulassen“. Wer seinen Namen teilt, ist über den Namen wiedererkennbar. Die Einmal-Nachweise verhindern nur die Verknüpfung über die Signatur.
 
-Registrierung: Dienste müssen im EUDI-Hub ihren Zweck und die Datenfelder angeben; die Wallet gleicht jede Anfrage damit ab (Projektseite). Ob die Angaben nötig sind, prüft niemand – dazu die Folie „Wer darf was abfragen?“ im Teil „Der Streit“.
+Registrierung: Dienste müssen im EUDI-Hub ihren Zweck und die Datenfelder angeben; die Wallet gleicht jede Anfrage damit ab (Projektseite). Ob die Angaben nötig sind, prüft niemand – dazu die Folie „Datenschutz“ im Kapitel „Was wird kritisiert?“.
 
 Protokoll („Dashboard“): Liste aller Vorgänge und Dienste. Laut Architekturdokumentation (Kapitel 1) kann man von dort einen Dienst bei der zuständigen Datenschutzaufsicht melden.
 

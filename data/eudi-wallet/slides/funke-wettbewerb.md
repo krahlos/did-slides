@@ -11,7 +11,7 @@ source: SPRIND; netzpolitik.org, 30.05. und 12.12.2024
 - Die Erkenntnisse flossen in das Konzept von d-you
 
 Note:
-Überleitung am Ende: „Dass Google mitmachen durfte, war umstritten – dazu gleich mehr im Teil ‚Der Streit‘.“
+Kritik am Wettbewerb kurz mündlich: Google durfte teilnehmen, obwohl ein Jurymitglied Datenschutz- und Wettbewerbsbedenken hatte; die Jury-Mehrheit ließ das Team zu, weil es alle Kriterien erfüllte, und wollte nach Stufe 1 neu bewerten. netzpolitik.org kritisierte im Kommentar vom 07.06.2024 außerdem, dass nur Unternehmen teilnehmen durften („Pseudo-Beteiligung“). Google schied nach Stufe 2 aus. Ausführlich in der Reservefolie kritik-wettbewerb.md (nicht im Vortrag).
 
 „Funke“ ist SPRINDs eigenes Wettbewerbsformat. Start der Ausschreibung 11.04.2024, Abschlusskonferenz 14.10.2025.
 

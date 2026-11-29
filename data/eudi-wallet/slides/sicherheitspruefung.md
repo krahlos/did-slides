@@ -13,7 +13,7 @@ source: Drs. 21/7319; eudi-wallet.gov.de
 Note:
 Drs. 21/7319, Antwort zu Frage 18: „Zum Go-Live Anfang Januar 2027 werden die Sicherheitseinschätzungen nach TR‑03189 und TR‑03107 vorliegen. Es wird zudem eine Beschleunigte Sicherheitszertifizierung (BSZ) für die Wallet-App und die Wallet Secure Cryptographic Application (WSCA) angestrebt. Die Zertifizierung der staatlichen EUDI-Wallet nach TR‑03189 wird zu einem späteren Zeitpunkt, wenn diese alle eIDAS‑2.0-Funktionen enthält, erfolgen.“
 
-Danach entscheidet die Bundesregierung „unter Berücksichtigung eventueller Restrisiken“ über den Start. Das Zitat steht auch auf der Folie „Sicherheit und Zeitplan“ im Teil „Der Streit“; hier nur die Maßnahmen nennen, nicht bewerten.
+Danach entscheidet die Bundesregierung „unter Berücksichtigung eventueller Restrisiken“ über den Start. Das Zitat steht auch auf der Folie „Sicherheit“ im Kapitel „Was wird kritisiert?“; hier nur die Maßnahmen nennen, nicht bewerten.
 
 Bug-Bounty (eudi-wallet.gov.de, 13.10.2026): über HackerOne, zuerst App und Dienste im Hintergrund in der Testumgebung, schrittweise erweitert (PID-Provider, EUDI Hub, Prüf-App, Sperr-Website). Prämien von 15.000 bis 40.000 US-Dollar für „außergewöhnlich schwerwiegende“ Lücken. Common Codes bewertet die Meldungen abschließend.
 

@@ -30,8 +30,10 @@
 //                           cards: each ### heading starts a card, side by side (e.g. apps, examples);
 //                           logo on top if data/<talk>/img/logos/<slug of the ### heading>.svg|png|webp exists
 //   source: Drs. 21/7319   (short source for the footer, inline Markdown allowed)
-//   steps: true            (reveal list items, or procon columns and cards, one by one)
+//   steps: true            (reveal list items, or procon columns and cards, one by one;
+//                           statement: first cross out ~~struck~~ text, then show the text below the heading)
 //   chapter: Short name    (section only: chapter name for the footer, defaults to the heading)
+//   appendix: true         (this and all following slides show "Anhang" in the footer instead of the chapter)
 //   question: Und was …?   (statement only: small line above the statement, e.g. to repeat the question it answers)
 //   logo: d-you            (statement only: a large logo stands in for the heading, which becomes its alt text;
 //                           same files and placeholder as logos:)
@@ -224,7 +226,7 @@ function build(talk) {
   // Agenda: the headings of all section slides, in order
   const chapters = slides.filter(s => s.meta.layout === 'section').map(s => headingText(s.body));
 
-  let chapter = '', chapterNo = 0;
+  let chapter = '', chapterNo = 0, appendix = false;
   const html = slides.map((s, i) => {
     const L = s.meta.layout || 'default';
     let pre = '';
@@ -233,9 +235,10 @@ function build(talk) {
       chapter = s.meta.chapter || headingText(s.body);
       pre = `<div class="no">${String(chapterNo).padStart(2, '0')}</div>`;
     }
+    if (s.meta.appendix === 'true') appendix = true; // from here on: "Anhang" in the footer, no chapter number
     if (L === 'statement' && s.meta.question) pre = `<p class="question">${marked.parseInline(s.meta.question)}</p>`;
     const footer = L === 'title' || L === 'section' ? '' :
-      `<footer><span>${chapterNo ? `${chapterNo} · ${esc(chapter)}` : ''}</span>` +
+      `<footer><span>${appendix ? 'Anhang' : chapterNo ? `${chapterNo} · ${esc(chapter)}` : ''}</span>` +
       `<span>${s.meta.source ? marked.parseInline(s.meta.source) : ''}</span>` +
       `<span>${i + 1} / ${slides.length}</span></footer>`;
     const notes = s.notes ? `<aside class="notes">${marked.parse(s.notes)}</aside>` : '';

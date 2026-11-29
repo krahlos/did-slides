@@ -100,6 +100,10 @@ body.show-notes:not(.presenter) .slide.active .notes {
 .layout-statement p { font-size: 52px; max-width: 1450px; }
 .layout-statement .logo-heading img { display: block; height: 260px; width: auto; max-width: 100%; }
 .layout-statement .logo-heading .logo-placeholder { height: 260px; padding: 0 80px; font-size: 72px; }
+/* statement with steps: ~~struck~~ text gets its line drawn on its step */
+.layout-statement del.step { opacity: 1; text-decoration: none; background: linear-gradient(currentColor, currentColor) no-repeat 0 58% / 0 .07em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background-size .7s ease-in-out; }
+.layout-statement del.step.shown { background-size: 100% .07em; }
 .layout-statement p.question { font-size: 40px; color: var(--muted); margin-bottom: .4em; }
 
 /* quote: heading on top, quote centered below, the paragraph after the quote is the attribution */

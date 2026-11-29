@@ -16,7 +16,7 @@ qr: https://github.com/german-national-wallet
 Note:
 Betreiber des d-you-Backends ist Common Codes (Wallet Provider), siehe Kapitel „Wer baut das?“.
 
-Bewusst als Angaben der Bundesregierung formuliert. Die Kritik dazu kommt im Teil „Der Streit“.
+Bewusst als Angaben der Bundesregierung formuliert. Die Kritik dazu kommt im Kapitel „Was wird kritisiert?“.
 
 Drs. 21/7319, Antwort zu Frage 10b: „In diesen Komponenten werden keine Transaktions- oder Nutzungsdaten erhoben. Identitäts- und Nachweisdaten werden nicht zentral gespeichert.“ Gespeichert werden laut Antwort nur Verwaltungsdaten; sie „enthalten keine Klarnamen, keine Nachweisinhalte und keine Nutzungshistorie“. Der EUDI-Hub speichert zusätzlich die Registrierungsdaten der Dienste und Aussteller.
 

@@ -19,4 +19,4 @@ Note:
 
 Wie viele Staaten zur Frist eine Wallet haben: siehe Folie „Und die Nachbarn?“ am Ende von Kapitel 2.
 
-Einordnung: Das ist der Anspruch der Verordnung. Ob die Wallet das einlöst, ist genau der Streitpunkt am Ende.
+Einordnung: Das ist der Anspruch der Verordnung. Ob die Wallet das einlöst, ist genau die Frage im Kapitel „Was wird kritisiert?“.

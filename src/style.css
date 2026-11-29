@@ -98,6 +98,7 @@ body.show-notes:not(.presenter) .slide.active .notes {
 .layout-statement h1, .layout-statement h2 { font-size: 180px; color: var(--accent); letter-spacing: -.02em; margin-bottom: .2em; }
 .layout-statement h2::after { display: none; }
 .layout-statement p { font-size: 52px; max-width: 1450px; }
+.layout-statement p.question { font-size: 40px; color: var(--muted); margin-bottom: .4em; }
 
 /* quote: heading on top, quote centered below, the paragraph after the quote is the attribution */
 .layout-quote blockquote { margin: auto 0 0; padding-left: 56px; border-left: 12px solid var(--bar); font-size: 44px; line-height: 1.35; }

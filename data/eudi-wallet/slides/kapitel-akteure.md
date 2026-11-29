@@ -5,4 +5,4 @@ chapter: Wer baut das?
 ## Wer baut das?
 
 Note:
-Ca. 3 Minuten. Ungewöhnliche Konstellation.
+Ca. 5–6 Minuten. Ungewöhnliche Konstellation.

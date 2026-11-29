@@ -38,6 +38,8 @@
 //                           e.g. "Common Codes" -> common-codes.svg; a missing file shows a placeholder)
 //   qr: https://…          (QR code with the URL below it on the right; the text area gets narrower)
 //   ---
+// Footnotes: [^id] in the slide text, "[^id]: explanation" on its own line below; numbered per slide,
+// shown small above the footer. A marker without a definition stays as text and warns.
 // Everything after a line "Note:" is speaker notes.
 // Files in slides/ that deck.toml does not list are skipped with a warning (parked slides).
 'use strict';
@@ -198,6 +200,21 @@ function logoRow(list, talk, missing) {
   return `<div class="logos">${items.join('')}</div>`;
 }
 
+// [^id] markers -> numbered <sup>, "[^id]: text" lines -> list at the bottom of the slide
+function footnotes(body, warn) {
+  const defs = new Map();
+  body = body.replace(/^\[\^([^\]]+)\]:[ \t]*(.+)$/gm, (_, id, text) => { defs.set(id, text); return ''; }).trimEnd();
+  const used = [];
+  body = body.replace(/\[\^([^\]]+)\]/g, (m, id) => {
+    if (!defs.has(id)) { warn(`[^${id}] has no definition`); return m; }
+    const n = used.indexOf(id) + 1 || used.push(id);
+    return `<sup class="fn">${n}</sup>`;
+  });
+  for (const id of defs.keys()) if (!used.includes(id)) warn(`[^${id}] is defined but not used`);
+  const list = used.length ? `<ol class="footnotes">${used.map(id => `<li>${marked.parseInline(defs.get(id))}</li>`).join('')}</ol>` : '';
+  return { body, list };
+}
+
 function build(talk) {
   const { deck, slides } = loadDeck(talk);
   const missingLogos = new Set();
@@ -226,7 +243,9 @@ function build(talk) {
     const icon = /^https:\/\/github\.com\//.test(deck.link || '') ? '<img src="src/img/github-invertocat-black.svg" alt="GitHub">' : '';
     const link = L === 'title' && deck.link
       ? `<p class="title-link"><a href="${esc(deck.link)}">${icon}${esc(displayUrl(deck.link))}</a></p>` : '';
-    return `<section class="slide layout-${L}${qr ? ' has-qr' : ''}"${steps}>\n<div class="content">${pre}${content(s, talk, chapters)}${s.meta.logos ? logoRow(s.meta.logos, talk, missingLogos) : ''}${L === 'sources' ? LICENSE_LINE : ''}</div>\n${qr}${link}${footer}${notes}</section>`;
+    const fn = footnotes(s.body, msg => console.warn(`${talk}: slide ${i + 1}: footnote ${msg}`));
+    const body = content({ ...s, body: fn.body }, talk, chapters) + fn.list;
+    return `<section class="slide layout-${L}${qr ? ' has-qr' : ''}"${steps}>\n<div class="content">${pre}${body}${s.meta.logos ? logoRow(s.meta.logos, talk, missingLogos) : ''}${L === 'sources' ? LICENSE_LINE : ''}</div>\n${qr}${link}${footer}${notes}</section>`;
   }).join('\n\n');
 
   const out = `<!doctype html>

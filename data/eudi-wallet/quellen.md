@@ -70,3 +70,11 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026.
 - [Trending Topics: A-Trust als Launch-Partner](https://www.trendingtopics.eu/a-trust-wird-launch-partner-der-deutschen-eudi-wallet-d-you/)
 - [PC Games Hardware: d-you und alternative Betriebssysteme](https://www.pcgameshardware.de/Gesellschaft-Thema-239328/News/d-you-EUDI-Wallet-Ausweis-Fuehrerschein-Start-2027-1553511/)
 - [vzbv: Stellungnahme zum DIdG](https://www.vzbv.de/pressemitteilungen/digitale-brieftasche-d-you-bundestag-muss-beim-schutz-sensibler-daten)
+
+## Transparenz: initialer Prompt der Recherche
+
+Recherche vom 3. November 2026, wörtlich. Danach folgten mehrere Sitzungen mit Überarbeitung.
+
+```text
+Strukturiere mir bitte einen 20 bis 30-minütigen Vortrag zur EUDI-Wallet [https://eudi-wallet.gov.de](https://eudi-wallet.gov.de) und der deutschen Umsetzung d-you. Ich würde im Vortrag gerne mit der europäischen Idee dazu beginnen, dann was zum generellen Projekt erfahren (also seit wann das läuft, welche Meilensteine es gab, etc), dann was zur deutschen Version der d-you App und dann auch gerne noch kurz etwas zu SPRIND die das in Deutschland ja umsetzen. Beziehe erstmal nur primäre Quellen ein. Es ist mir sehr wichtig, dass alle Informationen korrekt sind. Außerdem ist es wichtig, dass die Informationen nüchtern sind und das keine Propagandaveranstaltung wird. Nur im letzten Teil des Vortrags (5-7 Minuten) möchte ich was zur Berichterstattung dazu haben.
+```

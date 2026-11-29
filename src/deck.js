@@ -12,11 +12,13 @@
   const slides = [...deck.children];
   const last = slides.length - 1;
 
-  // Steps: procon columns, otherwise top-level list items
+  // Steps: statement: struck text (~~…~~), then the text after the heading; procon columns;
+  // otherwise top-level list items
   for (const s of slides) {
     if (!s.hasAttribute('data-steps')) continue;
     const cols = s.querySelectorAll('.col');
-    (cols.length ? cols : s.querySelectorAll('.content > ul > li, .content > ol > li'))
+    (s.classList.contains('layout-statement') ? s.querySelectorAll('.content del, .content > h2 ~ p')
+      : cols.length ? cols : s.querySelectorAll('.content > ul > li, .content > ol > li'))
       .forEach(e => e.classList.add('step'));
   }
   // Diagrams (layout: diagram): keep the Mermaid source before the presenter view clones the deck,

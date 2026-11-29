@@ -1,5 +1,6 @@
 ---
 layout: sources
+appendix: true
 qr: https://github.com/krahlos/did-slides
 ---
 ## Quellen

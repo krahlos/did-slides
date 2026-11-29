@@ -1,5 +1,6 @@
 ---
 layout: statement
+question: Habt ihr schon mal ein …
 ---
 ## Ausweisfoto hochgeladen?
 

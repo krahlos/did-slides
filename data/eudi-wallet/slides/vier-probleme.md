@@ -2,6 +2,7 @@
 layout: default
 steps: true
 source: VO (EU) 2024/1183, ErwG 7, Art. 5f
+logos: EU
 ---
 ## Vier Probleme, die die EU lösen will
 
@@ -11,6 +12,7 @@ source: VO (EU) 2024/1183, ErwG 7, Art. 5f
 4. **Big Tech am Login**: Anmelden mit Google, Apple oder Facebook
 
 Note:
+
 1. eIDAS 2014 verpflichtete die Staaten nicht, eine eID anzubieten; Anerkennung nur freiwillig, Flickenteppich, manche Staaten ohne eID (Erwägungsgrund 7).
 2. Der Online-Ausweis bestätigt, wer man ist – nicht, was man darf.
 3. Ziel: nur einzelne Angaben freigeben, im Idealfall nur „über 18: ja“.

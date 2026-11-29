@@ -1,6 +1,7 @@
 ---
 layout: default
 source: VO (EU) 2024/1183, Art. 5f
+logos: EU
 ---
 ## Wer die Wallet akzeptieren muss
 

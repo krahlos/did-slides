@@ -1,6 +1,7 @@
 ---
 layout: default
 source: VO (EU) 2024/1183, ErwG 7, 54, 55
+logos: EU
 ---
 ## Was in der Wallet liegen soll
 

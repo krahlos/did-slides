@@ -191,6 +191,12 @@ body.show-notes:not(.presenter) .slide.active .notes {
 .layout-transparency pre { margin: 0; padding: 32px 36px; background: var(--panel); border-left: 8px solid var(--muted);
   white-space: pre-wrap; overflow-wrap: anywhere; font: 24px/1.45 ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace; color: var(--ink); }
 .layout-transparency pre code { font: inherit; } /* plain "monospace" would shrink the text */
+/* Footnotes ([^id] in the slide text): small numbered lines at the bottom of the content area */
+sup.fn { font-size: .55em; line-height: 0; color: var(--accent); font-weight: 700; margin-left: .08em; }
+.content > .footnotes { margin-top: auto; padding-top: 24px; padding-left: 1.4em; font-size: 24px; color: var(--muted); }
+.content > .footnotes li { margin: 0; }
+.content > .footnotes + .logos { margin-top: 0; }
+
 /* Logo row ("logos:" in the slide header): sits at the bottom of the content area */
 .content > .logos { margin-top: auto; padding-top: 32px; display: flex; gap: 56px; align-items: center; flex-wrap: wrap; }
 .logos img { height: 72px; max-width: 280px; object-fit: contain; }

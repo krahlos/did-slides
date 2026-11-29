@@ -1,16 +1,21 @@
 ---
 layout: default
-source: eudi-wallet.gov.de; Bundestag
+steps: true
+source: eudi-wallet.gov.de; Bundestag; Architekturdokumentation (openCoDE)
 logos: d-you
 ---
-## d-you: die Wallet des Bundes
+## So kommt ihr an d-you
 
-- **Ab 2. Januar 2027** für Android und iOS geplant
 - **Freiwillig und kostenlos**, ersetzt keinen Ausweis
-- **Anbieter**: Common Codes GmbH im Auftrag des Digitalministeriums
-- **Private Wallets** sollen später ebenfalls zugelassen werden
+- **Einrichten**: Personalausweis per NFC ans Handy halten, eID-PIN eingeben
+- **Eigene Wallet-PIN** festlegen, fertig
+- **Tipp**: Wer die eID-PIN des Ausweises nicht kennt, sollte sie jetzt besorgen
 
 Note:
-Name und Logo am 09.09.2026 von Digitalminister Karsten Wildberger vorgestellt. „d“ steht laut BMDS u. a. für digital und Deutschland, „you“ für Nutzerorientierung.
+Anbieter: Common Codes GmbH im Auftrag des Digitalministeriums (mehr dazu im Kapitel „Wer baut das?“). Private Wallets sollen später ebenfalls zugelassen werden.
+
+Einrichtung: Vorher App installieren und Bildschirmsperre aktivieren. Geht auch mit elektronischem Aufenthaltstitel (Nicht-EU-Bürger). Technisch über das AusweisApp-SDK. Ausgabe in zwei Formaten (SD-JWT VC und ISO mdoc).
+
+Brücke zum nächsten Kapitel: Die Wallet-PIN schützt Schlüssel im d-you-Backend, nicht auf dem Handy. Was das heißt, kommt gleich bei „Wie sicher ist das?“.
 
 PRÜFEN: Nutzungshinweise zum d-you-Logo lesen, bevor es eingesetzt wird.

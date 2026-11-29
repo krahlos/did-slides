@@ -1,10 +1,19 @@
 ---
 layout: statement
+question: Was kostet das?
 source: Drs. 21/7319
 ---
 ## 214 Mio. €
 
-Kosten des Bundes 2023 bis 2028, netto – ohne Kosten für Aussteller und Akzeptanzstellen
+Entwicklung und Betrieb 2023 bis 2028. Nicht enthalten: Kosten für Aussteller, Akzeptanzstellen und PIN‑Rücksetzdienst
+
+Grob gerechnet rund 2,65 € pro Einwohner
 
 Note:
-79,3 Mio. € für 2023–2026 und 135,0 Mio. € für 2027–2028, jeweils netto, laut Antwort der Bundesregierung (Drs. 21/7319).
+Laut Antwort der Bundesregierung (Drs. 21/7319, Frage 25) „verbraucht bzw. vorgesehen“ für Entwicklung und Betrieb der staatlichen Wallet und des Ökosystems: 79,34 Mio. € für 2023–2026 und 135,01 Mio. € für 2027–2028, jeweils zzgl. Umsatzsteuer. Zusammen 214,35 Mio. €.
+
+Ein Großteil ist erst eingeplant: Bis 31.05.2026 waren laut Einzelaufstellung (Frage 24) rund 33,6 Mio. € ausgegeben (2023: 0,17 Mio. €; 2024: 10,4 Mio. €; 2025: 14,6 Mio. €; 2026 bis Mai: 8,5 Mio. €). Die 135 Mio. € für 2027 und 2028 betreffen die Zeit nach dem Start, also vor allem den Betrieb.
+
+Von den Ausgaben 2024 bis Mai 2026 gingen rund 55 % an externe Dienstleistungen und Beratung (18,5 von 33,4 Mio. €). Die Kosten des Funke-Wettbewerbs stecken im Posten „technische Entwicklung“. Als Fakt nennen, nicht bewerten.
+
+Pro Einwohner: 214,35 Mio. € geteilt durch angenommene 81 Mio. Einwohner ergibt rund 2,65 €. Die 81 Mio. sind eine runde Annahme, keine amtliche Zahl; mündlich dazusagen. Beträge ohne Umsatzsteuer. Die Rechnung verteilt Kosten bis 2028 auf eine feste Zahl, sie ist nur eine Größenordnung.

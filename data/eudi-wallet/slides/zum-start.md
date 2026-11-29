@@ -1,5 +1,6 @@
 ---
 layout: default
+steps: true
 source: BMDS-PM 53/2026; Börsen-Zeitung, 06.11.2026; Deutsche Post; Drs. 21/7319
 ---
 ## Was zum Start gehen soll

@@ -1,6 +1,5 @@
 ---
 layout: default
-steps: true
 source: VO (EU) 2024/1183, ErwG 7, Art. 5f
 logos: EU
 ---

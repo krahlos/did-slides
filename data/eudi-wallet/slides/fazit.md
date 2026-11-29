@@ -1,15 +1,16 @@
 ---
 layout: default
-source: eudi-wallet.gov.de; Drs. 21/7319
+source: eudi-wallet.gov.de; Drs. 21/7319; VO (EU) 2024/1183
 ---
-## Was am 2. Januar wirklich geht
+## Drei Dinge zum Mitnehmen
 
-- **Ausweis einmal einlesen** statt Foto-Upload und Video-Ident – bei den teilnehmenden Partnern
-- **2027 beobachten**: Führerschein, Pseudonyme, neue Nachweise
-- **Ende 2027**: Annahmepflicht für Banken, Energie, Telekom, Plattformen
-- d-you läuft nur auf **Android und iOS**
+- **Nutzen**: wächst mit den Partnern, ab Ende 2027 gilt die Annahmepflicht
+- **Datenschutz und Sicherheit**: vieles eingebaut, manches kommt erst später
+- **Unabhängigkeit**: d‑you läuft nur auf Android und iOS
 
 Note:
-Bogen zum Anfang: Das Ausweisfoto könnte für viele Fälle verschwinden – wenn die Partner mitziehen.
+Die drei Punkte spiegeln das Kapitel „Was wird kritisiert?“: Datenschutz, Sicherheit, Unabhängigkeit, dazu der Nutzen aus Kapitel 3.
+
+„Manches kommt erst später“: Pseudonyme und Zero-Knowledge-Proofs (Drs. 21/7319, Frage 4 und 9), volle Zertifizierung nach TR-03189 (Frage 18). 2027 beobachten: Führerschein, neue Nachweise aus Behördenregistern.
 
 Brücke zum DI.DAY: Wie unabhängig wir digital sind, entscheidet sich auch beim Betriebssystem. Gleich im Anschluss: Hilfe beim Umstieg auf Linux Mint.

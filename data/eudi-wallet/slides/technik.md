@@ -7,10 +7,14 @@ source: Architekturdokumentation; Drs. 21/7319; PC Games Hardware
 | | Android | iOS |
 | --- | --- | --- |
 | System | Android 14 bis 17 | iOS 18 oder 26 |
-| Schlüsselspeicher | TEE oder StrongBox | Secure Enclave |
+| Schlüsselspeicher | TEE[^tee] oder StrongBox[^sb] | Secure Enclave[^se] |
 | Außerdem | NFC, Internet, Bildschirmsperre | Internet, Bildschirmsperre |
 
 **GrapheneOS, /e/OS, LineageOS**: zum Start nicht unterstützt, später laut Regierung möglich
+
+[^tee]: Trusted Execution Environment: abgeschotteter Bereich im Prozessor
+[^sb]: Eigener Sicherheitschip in manchen Android-Handys
+[^se]: Sicherheitschip in iPhones
 
 Note:
 Stand Juli 2026 laut Architekturdokumentation; Mindest-Patchstände dort noch offen.

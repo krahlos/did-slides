@@ -5,11 +5,14 @@ qr: https://bmi.usercontent.opencode.de/eudi-wallet/wallet-development-documenta
 ---
 ## Wo die Schlüssel liegen
 
-- **Im Handy**: Geräteschlüssel im Sicherheitschip
-- **Im d‑you‑Backend**: Ausweis-Schlüssel in HSM
+- **Im Handy**: Geräteschlüssel im Sicherheitschip[^chip]
+- **Im d‑you‑Backend**: Ausweis-Schlüssel in HSM[^hsm]
 - **Zwei Faktoren**: Handy und 6-stellige PIN
 - **Fehlversuche zählt der Server**
 - **Der Server kennt nur ein Pseudonym**
+
+[^chip]: Eigener, abgeschotteter Bereich im Handy-Prozessor (TEE, StrongBox, Secure Enclave)
+[^hsm]: Hardware-Sicherheitsmodul: Spezialgerät, aus dem sich Schlüssel nicht auslesen lassen
 
 Note:
 Auf der Folie gekürzt: Der Geräteschlüssel ist nicht auslesbar. HSM = Hardware-Sicherheitsmodule. Die zwei Faktoren gelten für jede Vorlage des Ausweises. Der Server kennt weder Namen noch Ausweisdaten.

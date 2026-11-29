@@ -31,6 +31,7 @@
 //   source: Drs. 21/7319   (short source for the footer, inline Markdown allowed)
 //   steps: true            (reveal list items, or procon columns and cards, one by one)
 //   chapter: Short name    (section only: chapter name for the footer, defaults to the heading)
+//   question: Und was …?   (statement only: small line above the statement, e.g. to repeat the question it answers)
 //   image: img/x.png       (image only, relative to data/<talk>/) · alt: … · credit: …
 //   logos: BMDS, SPRIND    (row of small logos at the bottom; file data/<talk>/img/logos/<slug>.svg|png|webp,
 //                           e.g. "Common Codes" -> common-codes.svg; a missing file shows a placeholder)
@@ -212,6 +213,7 @@ function build(talk) {
       chapter = s.meta.chapter || headingText(s.body);
       pre = `<div class="no">${String(chapterNo).padStart(2, '0')}</div>`;
     }
+    if (L === 'statement' && s.meta.question) pre = `<p class="question">${marked.parseInline(s.meta.question)}</p>`;
     const footer = L === 'title' || L === 'section' ? '' :
       `<footer><span>${chapterNo ? `${chapterNo} · ${esc(chapter)}` : ''}</span>` +
       `<span>${s.meta.source ? marked.parseInline(s.meta.source) : ''}</span>` +

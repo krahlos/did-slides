@@ -15,3 +15,6 @@ logos: Lorem, Ipsum Dolor
 
 Note:
 Musterfolie **default**. `logos: Lorem, Ipsum Dolor` zeigt unten eine Logo-Reihe; fehlt die Datei in `img/logos/`, erscheint ein Platzhalter. `[^lorem]` setzt eine Fußnote; die Zeile `[^lorem]: …` darunter liefert den Text.
+
+Details:
+Hintergrund zum Nachschlagen: Alles nach `Details:` ist in der Referentenansicht erst mit der Taste D zu sehen, unter der Notiz.

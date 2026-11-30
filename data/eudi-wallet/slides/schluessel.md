@@ -27,10 +27,10 @@ HSM: Cluster aus zertifizierten Standard-HSM mit gemeinsamem Hauptschlüssel. Di
 
 Zwei Faktoren: Besitz = Schlüssel im Sicherheitschip; Wissen = Wallet-PIN. Aus der PIN leitet die App bei jeder Eingabe einen Schlüssel ab und speichert ihn nicht. Das Handy hält keine Daten, mit denen man PIN-Versuche prüfen könnte, und den Fehlversuchszähler führt der Server. Deshalb hilft es nicht, das Handy auszulesen, um die PIN zu erraten (Kapitel 5, „Protection of the Knowledge Factor“).
 
-Pseudonym: „The RWSCA neither learns nor stores the name or any other personal attributes of the user“ (Kapitel 5).
+Pseudonym: „The RWSCA neither learns nor stores the name or any other personal attributes of the user“ (Kapitel 5). Aber: Bei jeder Nutzung des Ausweises fallen auf dem Server Verbindungsdaten an, „etwa Zeitpunkt, pseudonyme Daten … und die IP-Adresse der Anfrage. Eine Nutzungshistorie wird nicht gespeichert.“ (eudi-wallet.gov.de, Faktencheck, 02.11.2026)
 
-Geräteprüfung: Ein Dienst im d-you-Backend (MDVM) prüft das Handy bei der Anmeldung auf bekannte Schwachstellen. Bei nicht behebbaren Lücken eines Gerätetyps kann Common Codes die betroffenen Wallets sperren (Kapitel 3.1.3 und 6). Brücke zur nächsten Folie.
+Geräteprüfung: Ein Dienst im d-you-Backend (MDVM) prüft das Handy bei der Anmeldung auf bekannte Schwachstellen. Bei bekannten Lücken einer Geräteklasse kann Common Codes als Wallet Provider (Rolle „Mobile Security Analyst“, Kapitel 2.1) die betroffenen Wallets sperren (Kapitel 3.1.3 und 6). Brücke zur nächsten Folie.
 
-Unterschied zur App-Sperre: Die App selbst öffnet man mit der Bildschirmsperre bzw. Biometrie; für das Vorzeigen des Ausweises fragt sie die Wallet-PIN ab (Kapitel 3.2.2, ein Mal pro Vorgang).
+Unterschied zur App-Sperre: Die App selbst öffnet man mit der Bildschirmsperre bzw. Biometrie; für das Vorzeigen des Ausweises fragt sie die Wallet-PIN ab, ein Mal pro Vorgang (Kapitel 3.1.1, 3.1.3 und 5). In der App heißt die Wallet-PIN „Digitaler-Ausweis-Code“ (Faktencheck).
 
-Stand: Version 0.20.0 der Architekturdokumentation, abgerufen 29.11.2026. PRÜFEN vor dem Vortrag, ob es eine neuere Version gibt.
+Geprüft 30.11.2026: Version 0.20.0 (Tag vom 27.11.2026) ist die neueste Version der Architekturdokumentation (openCoDE, Tags). Am Vortragstag noch einmal ansehen.

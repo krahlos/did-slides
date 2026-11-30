@@ -20,12 +20,12 @@ Seit dem SPRIND-Freiheitsgesetz (22.12.2023, BGBl. 2023 I Nr. 415) ist SPRIND ge
 
 Beispiele: Challenges auf sprind.org/en/actions/challenges, abgerufen 29.11.2026 (Quantensensorik „Measuring with Entanglement“, „AI-Native Chip Design“, „Next Frontier Robotics“). Vor dem Vortrag kurz prüfen, ob sie noch aktuell gelistet sind.
 
-Auftrag: Architektur- und Konsultationsprozess „on behalf of the Federal Ministry of the Interior“ (SPRIND, Overview „EUDI Wallet Prototypes“, 07/2024). Heute: „Im Auftrag des BMDS entwickelt SPRIND die staatliche EUDI-Wallet“ (eudi-wallet.gov.de). Das BMDS ist seit 05/2025 zuständig.
+Auftrag: Architektur- und Konsultationsprozess „on behalf of the Federal Ministry of the Interior and Community (BMI)“ (SPRIND, Overview „EUDI Wallet Prototypes“, 07/2024). Heute: „Im Auftrag des Bundesministeriums für Digitales und Staatsmodernisierung (BMDS) entwickelt die Bundesagentur für Sprunginnovationen (SPRIND) die staatliche EUDI-Wallet.“ (eudi-wallet.gov.de). Heute ist das BMDS zuständig (gegründet 05/2025), vorher das BMI. Ein Datum der Übernahme ist nicht belegt: Der Organisationserlass vom 6. Mai 2025 (BGBl. 2025 I Nr. 131) nimmt „Pass- und Ausweiswesen sowie Identitätsmanagement“ von der Übertragung an das BMDS aus.
 
-PRÜFEN: Wann und mit welchem Dokument das BMI SPRIND mit der Entwicklung der App selbst (nicht nur dem Architekturkonzept) beauftragt hat.
+Geprüft 30.11.2026: Ein eigenes Auftragsdokument ist nicht öffentlich. Belegt ist die Entscheidung der Bundesregierung: „Eine entsprechende Entscheidung hat die Bundesregierung nun gefällt.“ und „Unter der Federführung des Bundesministeriums des Innern und für Heimat (BMI) arbeiten die Bundesagentur für Sprunginnovationen (SPRIND) und das Bundesamt für Sicherheit in der Informationstechnik (BSI) gemeinsam an der Umsetzung.“ (BMI-Pressemitteilung, 30.09.2024). Die Entwicklung „wurde im Sommer 2024 aufgenommen“ (Drs. 21/7319, Frage 2). Rechtsrahmen: SPRIND erfüllt Aufgaben „als Auftragnehmerin des Bundes“ (§ 1 Abs. 6 SPRINDFG).
 
-Common Codes: Gründung als „Orchestrator“ im Mai 2026 (Drs. 21/7319), laut Stellenanzeigen Tochter von SPRIND. Anbieter der Wallet im Auftrag des BMDS.
+Common Codes: Gründung als „Orchestrator“ im Mai 2026 (Drs. 21/7319), aus SPRIND abgespalten (Handelsregister, Eintragung 17.09.2026, über North Data). Anbieter der Wallet im Auftrag des BMDS.
 
-PRÜFEN: „Tochter von SPRIND“ bisher nur aus Stellenanzeigen; Primärquelle (Handelsregister HRB 288219 B, Gesellschafter) suchen.
+Geprüft 30.11.2026: Common Codes GmbH, AG Charlottenburg HRB 288219 B; Gesellschaftsvertrag und Gesellschafterliste 05.05.2026, Eintragung 10.06.2026; Spaltung aus der SPRIND GmbH, wirksam mit Eintragung am 17.09.2026 (Handelsregister-Bekanntmachungen, über North Data). Der Name der Gesellschafterin ist dort nicht frei einsehbar; „Tochter-GmbH der Sprind“ schreibt nur netzpolitik.org (FAQ 2026). Daher „abgespalten“, nicht „Tochter“.
 
 Sachlich einordnen: Dass eine Innovationsagentur dauerhaft zu betreibende Infrastruktur entwickelt, ist ungewöhnlich. Die Übergabe an Common Codes ist die Antwort des Projekts auf die Betriebsfrage.

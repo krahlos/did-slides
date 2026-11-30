@@ -1,6 +1,6 @@
 ---
 layout: default
-source: VO (EU) 2024/1183, ErwG 7, 54, 55
+source: VO (EU) 2024/1183, ErwG 7, 54, 55, Art. 5a Abs. 4, 5; eudi-wallet.gov.de/faq
 logos: EU
 ---
 ## Was in der Wallet liegen soll
@@ -10,4 +10,4 @@ logos: EU
 - **Unterschrift**: qualifizierte elektronische Signatur, für Private kostenlos
 
 Note:
-PID = Personenidentifizierungsdaten, EAA = elektronische Attributsbescheinigungen. Die kostenlose qualifizierte Signatur gilt für nicht-berufliche Zwecke (Art. 5a Abs. 5 lit. g).
+PID = Personenidentifizierungsdaten, EAA = elektronische Attributsbescheinigungen. Die qualifizierte Signatur ist für alle natürlichen Personen kostenlos; die Staaten dürfen das auf nichtgewerbliche Zwecke beschränken (Art. 5a Abs. 4 lit. e, Abs. 5 lit. g). Die PID wird in Deutschland vom Personalausweis oder elektronischen Aufenthaltstitel abgeleitet (eudi-wallet.gov.de/faq). In d‑you kommt die Signatur erst im Laufe des Jahres 2027 (FAQ).

@@ -1,27 +1,30 @@
 ---
 layout: default
 steps: true
-source: BMDS-PM 53/2026; Börsen-Zeitung, 06.11.2026; Deutsche Post; Drs. 21/7319
+source: BMDS-PM 53/2026; d-you.gov.de; A-Trust-PM, 10.09.2026; Deutsche Post; Drs. 21/7319; Börsen-Zeitung, 06.11.2026
 ---
 ## Was zum Start gehen soll
 
-- **Banken**: Konto und Depot eröffnen, z. B. Sparkassen, Volks- und Raiffeisenbanken
+- **Banken**: Konto und Depot eröffnen bei Sparkassen, Volksbanken ab Q2/2027
 - **Postident**: Firmen, die Postident nutzen, können d-you als Verfahren freischalten
-- **Krankenkassen**: Anmeldung bei der Gesundheits-ID (ePA, E-Rezept)
+- **Krankenkassen**: Anmeldung bei der Gesundheits-ID, z. B. Techniker
 - **A-Trust**: qualifizierte Signatur, für begrenzte Zeit kostenlos
-- **Rossmann, Vodafone, E.ON** u. a.: dabei, aber noch nicht öffentlich, wofür
+- **Vodafone**: SIM-Karte kaufen; **E.ON**: verifizierte Daten nutzen
 
 Note:
 Rund 40 Launch-Partner „mit eigenen Anwendungen“ laut BMDS-Pressemitteilung 53/2026 (09.09.2026). Die Liste enthält Namen, aber keine Angaben, was der einzelne Partner anbietet. Allgemein nennt das BMDS zum Start: Alter nachweisen, Verträge abschließen, Konto eröffnen.
 
 Was öffentlich bekannt ist:
 - Sparkassen: zehn Identifizierungsprozesse, z. B. Konto- und Depoteröffnung, Spar- und Wertpapierprodukte; Filialen ab Sommer 2027 (Börsen-Zeitung, 06.11.2026).
-- Volks- und Raiffeisenbanken: zuerst Onboarding und Kontoeröffnung (ebd.).
+- Volks- und Raiffeisenbanken: zuerst Onboarding und Kontoeröffnung; Anwendungen über den IT-Dienstleister Atruvia gehen „im zweiten Quartal 2027 produktiv“ (ebd.). Konto eröffnen generell: „Ja, sobald d-you dafür zertifiziert ist“ (d-you.gov.de/faq).
 - Deutsche Post: EUDI-Wallet als weiteres Verfahren im Postident-Portfolio, Bestandskunden aktivieren es über die bestehende Schnittstelle (deutschepost.de, Postident für Geschäftskunden). Das ist der indirekte Hebel: d-you geht überall dort, wo eine Firma Postident nutzt und das Verfahren freischaltet.
-- Krankenkassen: PID als zusätzliches Identifizierungsmittel für die Gesundheits-ID ab Start (Drs. 21/7319).
+- Krankenkassen: PID als zusätzliches Identifizierungsmittel für die Gesundheits-ID ab Start (Drs. 21/7319). Die Techniker Krankenkasse steht auf der Partnerseite: „Identität als versicherte Person verifizieren“ (d-you.gov.de/funktionen). Wofür die Gesundheits-ID genutzt wird (z. B. ePA, E-Rezept), steht nicht in diesen Quellen.
+- A-Trust: „für einen begrenzten Zeitraum“ kostenlose QES nach Identifikation über d-you (A-Trust-PM, 10.09.2026).
 - Rentenversicherung: arbeitet an der A1-Bescheinigung in der Wallet; Login im Kundenportal „angedacht“, kein Termin (DRV-Meldung vom 10.09.2026).
 - KfW: „Meine KfW“ ab Q1/2027, siehe nächste Folie.
 
-Frage „Was bringt mir das bei Rossmann?“: Ehrliche Antwort: Das ist nicht öffentlich. Rossmann steht auf der Partnerliste, hat aber nichts zum Anwendungsfall veröffentlicht. Dasselbe gilt für Vodafone und E.ON. Nicht spekulieren. Einordnen: Telekom- und Energieanbieter müssen die Wallet ab Ende 2027 ohnehin akzeptieren (Annahmepflicht).
+Vodafone: „Identität beim SIM-Karten-Kauf verifizieren“; E.ON: „Verifizierte Daten einfach verwenden“ (d-you.gov.de/funktionen). Die Partnerseite nennt keine Termine je Partner. Dort stehen auch Partner, die nicht in der PM 53/2026 stehen, z. B. Telekom („Mobilfunkvertrag online abschließen“).
 
-PRÜFEN: Partnerliste und Startumfang kurz vor dem Vortrag. netzpolitik.org berichtete im September, zunächst sei nur der Ausweis nutzbar.
+Frage „Was bringt mir das bei Rossmann?“: Rossmann steht in der PM 53/2026, aber nicht auf der Partnerseite von d-you.gov.de. Laut Medienbericht plant Rossmann die Alterskontrolle an Selbstbedienungskassen (iBusiness); nur als Bericht nennen, nicht als Ankündigung. Einordnen: Telekom- und Energieanbieter müssen die Wallet ab 24.12.2027 akzeptieren, wo sie gesetzlich oder vertraglich starke Authentifizierung verlangen, Kleinst- und Kleinunternehmen ausgenommen (Art. 5f Abs. 2 VO (EU) 2024/1183).
+
+Geprüft 30.11.2026: Startumfang laut d-you.gov.de/faq: „Zum Start kannst du dich digital ausweisen und Nachweise speichern.“ Der Führerschein soll ab Start kommen (ebd.); netzpolitik.org berichtete im September noch „nur der Ausweis“. Die Partnerseite d-you.gov.de/funktionen zeigt rund 80 Partner, ohne Termine; A-Trust, Rossmann, BVR, KfW und DRV fehlen dort.

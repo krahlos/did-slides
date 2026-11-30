@@ -24,6 +24,8 @@ Ohne Rückfrage: Laut Drs. 21/7319 (Antwort zu Frage 9) ist jeder Nachweis mit E
 
 Ein Besitznachweis (Proof of Possession) zeigt dem Dienst, dass der Nachweis wirklich in diese Wallet ausgestellt wurde. Das soll Diebstahl und Weitergabe verhindern.
 
-Vor Ort: Übertragung per QR-Code und Bluetooth, das Handy bleibt in der eigenen Hand (Projektseite). Zum Start laut Architekturdokumentation nur online auf demselben Gerät („same-device flow“); PRÜFEN, ab wann vor Ort.
+Vor Ort: Übertragung per QR-Code und Bluetooth, das Handy bleibt in der eigenen Hand (Projektseite). Den Ausweis zeigt man zum Start laut Architekturdokumentation nur online auf demselben Gerät vor („same-device flow“, Kapitel 3.2.2); andere Nachweise auch über ein zweites Gerät (Kapitel 3.3.2).
+
+Geprüft 30.11.2026: Für „vor Ort“ gibt es keinen Termin, und die offiziellen Quellen sind nicht einheitlich. Die FAQ nennt Nachweise „im Internet wie auch vor Ort“. Der Faktencheck (eudi-wallet.gov.de, 02.11.2026) sagt: „Zum Start lässt sich d-you bei einer Polizeikontrolle noch nicht als Ausweis vorzeigen“, der digitale Ausweis enthält zum Start kein Lichtbild.
 
 Die Signatur ist auch der Kern der Kritik auf der Folie „Datenschutz“ im Kapitel „Was wird kritisiert?“.

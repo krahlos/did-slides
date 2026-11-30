@@ -1,13 +1,13 @@
 ---
 layout: table
-source: netzpolitik.org; heise; ZDFheute; Behörden Spiegel
+source: netzpolitik.org; heise; Tagesspiegel Background; ZDFheute; Behörden Spiegel; Lebensmittel Zeitung
 ---
 ## Wie berichtet wird
 
 | Medien | Tenor |
 | --- | --- |
 | Fachpresse (netzpolitik.org, heise, Tagesspiegel Background) | überwiegend kritisch: Sicherheit, Datenschutz, Zeitplan |
-| Allgemein und Wirtschaft (ZDFheute, Behörden Spiegel, Lebensmittel Zeitung) | eher Start, Nutzen, Partner |
+| Allgemein und Wirtschaft (ZDFheute, Behörden Spiegel, Lebensmittel Zeitung) | eher Start, Nutzen, Partner; ZDFheute mit Zweifeln am Zeitplan |
 
 Note:
-netzpolitik.org versteht sich als Medium für digitale Grundrechte; Tagesspiegel Background ist ein Fachdienst hinter Bezahlschranke – beides offen benennen. Kommentarspalten sind nicht repräsentativ.
+netzpolitik.org über sich: „Wir kämpfen für digitale Freiheitsrechte und eine offene, solidarische Gesellschaft.“ Der heise-Kommentar (17.10.2026) ist kritisch in der Sache, aber wohlwollend gerahmt („besser als ihr Ruf“). Die Lebensmittel Zeitung steht hinter einer Bezahlschranke, nur der Anriss ist gelesen; Tagesspiegel Background ist ein Fachdienst hinter Bezahlschranke – beides offen benennen. Kommentarspalten sind nicht repräsentativ.

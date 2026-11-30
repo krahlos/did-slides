@@ -4,7 +4,7 @@ source: eudi-wallet.gov.de; Drs. 21/7319; VO (EU) 2024/1183
 ---
 ## Drei Dinge zum Mitnehmen
 
-- **Nutzen**: wächst mit den Partnern, ab Ende 2027 gilt die Annahmepflicht
+- **Nutzen**: wächst mit den Partnern, ab Ende 2027 müssen viele Firmen sie annehmen
 - **Datenschutz und Sicherheit**: vieles eingebaut, manches kommt erst später
 - **Unabhängigkeit**: d‑you läuft nur auf Android und iOS
 

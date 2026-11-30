@@ -1,7 +1,7 @@
 ---
 layout: procon
 steps: true
-source: Architekturdokumentation (openCoDE); eudi-wallet.gov.de; Einordnung nach BMDS
+source: Architekturdokumentation (openCoDE); eudi-wallet.gov.de; d-you.gov.de/faq; Drs. 21/7319
 ---
 ## Ausweisen: heute und mit d-you
 
@@ -22,8 +22,8 @@ Rückbezug auf die Einstiegsfrage: „Wer hat schon mal ein Ausweisfoto hochgela
 
 Den Namen beiläufig einführen: „d-you, die Wallet des Bundes, startet am 2. Januar.“ Mehr zur App am Ende des Kapitels.
 
-Heute: Foto-Upload und Video-Ident sind die Verfahren, die d-you zum Start vor allem ersetzen soll (Einordnung nach BMDS, siehe Folie „Der Nutzen wächst mit“). Dass man dabei den ganzen Ausweis zeigt, steht als Problem schon auf Folie „Vier Probleme, die die EU lösen will“ (Problem 3).
+Heute: Foto-Upload und Video-Ident sind die Verfahren, die d-you zum Start vor allem ersetzen soll (Einordnung nach eudi-wallet.gov.de/app und d-you.gov.de, siehe Folie „Der Nutzen wächst mit“). Dass man dabei den ganzen Ausweis zeigt, steht als Problem schon auf Folie „Vier Probleme, die die EU lösen will“ (Problem 3).
 
-Mit d-you: Einlesen mit Personalausweis und eID-PIN (Architekturdokumentation, PID Issuance). Beim Vorzeigen zeigt die Wallet den Dienst und die angefragten Angaben und fragt die Wallet-PIN ab (Architekturdokumentation 3.2.2; Projektseite eudi-wallet.gov.de). Es gehen nur die angefragten Angaben raus (selektive Offenlegung, Drs. 21/7319, Antwort zu Frage 9).
+Mit d-you: Einlesen mit Personalausweis und eID-PIN (Architekturdokumentation, PID Issuance). Beim Vorzeigen zeigt die Wallet den Dienst und die angefragten Angaben und fragt die Wallet-PIN ab (Architekturdokumentation 3.2.2; Projektseite eudi-wallet.gov.de). In der App heißt die Wallet-PIN „Digitaler-Ausweis-Code“, die eID-PIN „Karten-PIN“ (d-you.gov.de/faq). Es gehen nur die angefragten Angaben raus (selektive Offenlegung, Drs. 21/7319, Antwort zu Frage 9).
 
 Einschränkung: Das geht nur bei Diensten, die d-you annehmen; welche das zum Start sind, zeigt die nächste Folie.

@@ -1,12 +1,12 @@
 ---
 layout: procon
-source: Tagesspiegel Background; netzpolitik.org; Bundestag; Drs. 21/7319; Architekturdokumentation
+source: Tagesspiegel Background; netzpolitik.org; Bundestag; Drs. 21/7319; Architekturdokumentation; eudi-wallet.gov.de
 ---
 ## Sicherheit
 
 ### Kritik
 
-- Die Sicherheitsrichtlinie des BSI ist erst kurz vor dem Start fertig
+- Die Sicherheitsrichtlinie des BSI ist kurz vor dem Start noch nicht veröffentlicht
 - Die Sicherheitsberatung wurde spät ausgeschrieben
 - Viele Smartphones bekommen keine aktuellen Updates
 
@@ -14,15 +14,17 @@ source: Tagesspiegel Background; netzpolitik.org; Bundestag; Drs. 21/7319; Archi
 
 - Zum Start eine Sicherheitseinschätzung, volle Zertifizierung erst mit allen Funktionen
 - Pentests, Bug-Bounty, offener Quellcode; Start „unter Berücksichtigung eventueller Restrisiken“
-- Bekannte Lücken eines Gerätetyps können dessen Wallets sperren
+- Bei bekannten Lücken einer Geräteklasse werden deren Wallets gesperrt
 
 Note:
 Drei Paare, jeweils Kritik und Antwort in derselben Zeile.
 
-Antwort 1 und 2: Drs. 21/7319, Frage 18 (Sicherheitseinschätzungen nach TR-03189 und TR-03107 zum Go-Live, beschleunigte Zertifizierung für App und WSCA angestrebt, volle TR-03189-Zertifizierung später; Start „unter Berücksichtigung eventueller Restrisiken“). Antwort 3: Geräteprüfung (MDVM) im d-you-Backend; bei nicht behebbaren Lücken eines Gerätetyps kann Common Codes die betroffenen Wallets sperren (Architekturdokumentation, Kapitel 3.1.3 und 6), siehe Folie „Wo die Schlüssel liegen“.
+Antwort 1 und 2: Drs. 21/7319, Fragen 2 und 18 (Pentests: „Start der ersten Runde der Pentests im Rahmen der … BSZ (06/2026)“, Frage 2; OWASP-Audit, Bug-Bounty und offener Quellcode, Frage 18; Sicherheitseinschätzungen nach TR-03189 und TR-03107 zum Go-Live, beschleunigte Zertifizierung für App und WSCA angestrebt, volle TR-03189-Zertifizierung später; Start „unter Berücksichtigung eventueller Restrisiken“). Antwort 3: Geräteprüfung (MDVM) im d-you-Backend; bei bekannten Lücken einer Geräteklasse sperrt Common Codes als Wallet Provider (Rolle „Mobile Security Analyst“) die betroffenen Wallets (Architekturdokumentation, Kapitel 2.1, 3.1.3 und 6; Wallet Provider laut eudi-wallet.gov.de, Bug-Bounty-Meldung), siehe Folie „Wo die Schlüssel liegen“.
 
-BSI-Richtlinie TR-03189 erst Ende 2026; Sicherheitsberatung spät ausgeschrieben (Bianca Kastl via Tagesspiegel Background und netzpolitik.org); Smartphones ohne Updates (Jiska Classen in der Anhörung). Zitat der Regierung aus Drs. 21/7319.
+BSI-Richtlinie TR-03189: „Eine erste Veröffentlichung … ist zum Ende dieses Jahrs geplant“ (BSI laut netzpolitik.org); Sicherheitsberatung spät ausgeschrieben (Bianca Kastl via Tagesspiegel Background und netzpolitik.org); Smartphones ohne Updates (Jiska Classen in der Anhörung). Zitat der Regierung aus Drs. 21/7319.
 
-Gemeint ist die Technische Richtlinie TR-03189, nach der EUDI-Wallets zertifiziert werden. Laut Suchergebnissen kommentierte Bitkom noch im Mai 2026 die Entwurfsfassung 0.9.1 (bitkom.org, nicht selbst geöffnet). PRÜFEN: Ist eine finale Fassung erschienen?
+Gemeint ist die Technische Richtlinie TR-03189, nach der EUDI-Wallets zertifiziert werden. Bitkom kommentierte im Mai 2026 die Entwurfsfassung 0.9.1 (bitkom.org, Stellungnahme).
+
+Geprüft 30.11.2026: Keine finale Fassung. „Aktuell ist die TR-03189 noch in Erstellung und ist daher nicht öffentlich verfügbar“ (DIF-AG-Seite auf openCoDE, Stand 19.11.2026).
 
 Tagesspiegel Background ist hinter Bezahlschranke – nur der Anriss wurde gelesen.

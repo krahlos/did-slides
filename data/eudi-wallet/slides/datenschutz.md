@@ -1,6 +1,6 @@
 ---
 layout: table
-source: Drs. 21/7319, Antwort zu Frage 9 und 10
+source: Drs. 21/7319, Antwort zu Frage 9 und 10; Architekturdokumentation; eudi-wallet.gov.de (Faktencheck)
 qr: https://github.com/german-national-wallet
 ---
 ## Was wo gespeichert wird
@@ -8,7 +8,7 @@ qr: https://github.com/german-national-wallet
 | Wo | Was |
 | --- | --- |
 | Auf dem Handy | Ausweis, Nachweise, Protokoll |
-| Im d‑you‑Backend | Pseudonyme Kennung, Status, Schlüssel, Sperrcode, Gerätemodell, System- und App-Version |
+| Im d‑you‑Backend | Pseudonyme Kennung, Status, Schlüssel, Sperrcode-Hash, Gerätemodell, Versionen; bei Ausweisnutzung Zeit und IP |
 | Beim Dienst | Nur die freigegebenen Angaben, nur für den registrierten Zweck |
 
 **Keine zentrale Speicherung** von Ausweisdaten, Nachweisen oder Nutzungsverlauf
@@ -20,7 +20,9 @@ Bewusst als Angaben der Bundesregierung formuliert. Die Kritik dazu kommt im Kap
 
 Drs. 21/7319, Antwort zu Frage 10b: „In diesen Komponenten werden keine Transaktions- oder Nutzungsdaten erhoben. Identitäts- und Nachweisdaten werden nicht zentral gespeichert.“ Gespeichert werden laut Antwort nur Verwaltungsdaten; sie „enthalten keine Klarnamen, keine Nachweisinhalte und keine Nutzungshistorie“. Der EUDI-Hub speichert zusätzlich die Registrierungsdaten der Dienste und Aussteller.
 
-Sperrcode: Laut Architekturdokumentation speichert das d-you-Backend nur einen Hash davon.
+Sperrcode: Laut Architekturdokumentation speichert das d-you-Backend nur einen Hash davon („The WPB stores the hash of wpb_wi_revocation_secret“, Kapitel 3.1.3).
+
+Verbindungsdaten: „Weil der Server bei jeder Nutzung des digitalen Ausweises beteiligt ist, fallen dort technische Verbindungsdaten an, etwa Zeitpunkt, pseudonyme Daten … und die IP-Adresse der Anfrage. Eine Nutzungshistorie wird nicht gespeichert.“ (eudi-wallet.gov.de, Faktencheck, 02.11.2026). Drs. 21/7319 (10b) sagt verkürzt „keine Transaktions- oder Nutzungsdaten“.
 
 Beim Dienst: Antwort zu Frage 9c. Dienste dürfen die Daten nur für den im EUDI-Hub registrierten Zweck verarbeiten; im Übrigen gilt die DSGVO.
 

@@ -1,6 +1,6 @@
 ---
 layout: procon
-source: heise online; Drs. 21/7319
+source: heise online; Drs. 21/7319; Drs. 21/8625
 ---
 ## Unabhängigkeit
 
@@ -17,6 +17,6 @@ source: heise online; Drs. 21/7319
 Note:
 Titel bewusst „Unabhängigkeit“: das Thema des DI.DAY. Konkret geht es um die Abhängigkeit von Apple und Google.
 
-heise lobte im Kommentar vom 17.10.2026 den Verzicht auf Play Integrity, bemängelte aber eine nicht offengelegte Schutzkomponente. Kritik auch im Linke-Antrag und in Fachblogs.
+heise lobte im Kommentar vom 17.10.2026 die Integritätsprüfung ohne Google-Play-Dienste („Ob Googles Play Integrity API ganz rausfliegt, ist aber noch nicht sicher.“) und bemängelte die nicht offengelegte Schutzkomponente (RASP). heise, 16.11.2026: Play-Integrity-Attestierungen „wieder entfernt“, Support für Custom ROMs geplant. Kritik auch im Linke-Antrag (Drs. 21/8625, Nr. 6).
 
 Brücke zum Schluss: Unabhängigkeit entscheidet sich auch beim Betriebssystem.

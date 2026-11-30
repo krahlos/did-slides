@@ -12,7 +12,7 @@ logos: EU
 - **Transparent**: Protokoll aller Abfragen in der App
 
 Note:
-Rechtsgrundlage: Verordnung (EU) 2024/1183, oft „eIDAS 2.0“. Fundstellen: Pflicht Art. 5a Abs. 1; Anbieter Abs. 2; Open Source Abs. 3; kostenlos Abs. 13; Freiwilligkeit Abs. 15; Datensparsamkeit Abs. 4 und 16; Dashboard Abs. 4 lit. d.
+Rechtsgrundlage: Verordnung (EU) 2024/1183, oft „eIDAS 2.0“. Fundstellen: Pflicht Art. 5a Abs. 1; Anbieter Abs. 2; Open Source Abs. 3 (gilt für die App-Komponenten; Serverteile dürfen in begründeten Fällen geschlossen bleiben); kostenlos Abs. 13; Freiwilligkeit Abs. 15; Datensparsamkeit Abs. 4 und 16; Dashboard Abs. 4 lit. d.
 
 Dienste, die Daten abfragen wollen, müssen sich registrieren und angeben, welche Daten sie wozu verlangen (Art. 5b).
 

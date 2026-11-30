@@ -1,6 +1,6 @@
 ---
 layout: default
-source: VO (EU) 2024/1183, Art. 5f
+source: VO (EU) 2024/1183, Art. 5f; DVO (EU) 2024/2979, 2024/2981
 logos: EU
 ---
 ## Wer die Wallet akzeptieren muss
@@ -10,6 +10,6 @@ logos: EU
 - **Sehr große Online-Plattformen**
 
 Note:
-Frist für Private: spätestens 36 Monate nach Inkrafttreten der Durchführungsrechtsakte, laut Gliederung ab 24.12.2027.
+Frist für Private: spätestens 36 Monate nach Inkrafttreten der Durchführungsrechtsakte (Art. 5f Abs. 2). DVO 2024/2979 und 2024/2981 erschienen am 4.12.2024 und traten am zwanzigsten Tag danach in Kraft, also am 24.12.2024; Frist damit 24.12.2027. Ausgenommen sind Kleinst- und Kleinunternehmen; die Wallet wird nur angenommen, wenn der Nutzer es wünscht. Behörden und sehr große Plattformen haben keine eigene Frist: Ihre Pflicht gilt, sobald Wallets bereitstehen (Art. 5f Abs. 1 und 3).
 
 Das ist der Hebel, der die Wallet im Alltag nützlich machen dürfte – darauf kommen wir bei „Was bringt mir das?“ zurück.

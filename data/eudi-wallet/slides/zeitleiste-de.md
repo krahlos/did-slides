@@ -1,20 +1,20 @@
 ---
 layout: timeline
 steps: true
-source: Drs. 21/7319; SPRIND; Bundestag; eudi-wallet.gov.de
+source: Drs. 21/7319; openCoDE; SPRIND; BGBl. 2025 I Nr. 131; Bundestag; Bundesrat; eudi-wallet.gov.de
 ---
 ## Deutschland
 
-- **07/2023** Offener Konsultationsprozess startet
+- **07/2023** Kick‑off des Konsultationsprozesses
 - **04/2024** SPRIND-Wettbewerb für Prototypen
-- **05/2025** Digitalministerium übernimmt
+- **05/2025** Neues Digitalministerium (BMDS)
 - **09/2026** Name „d-you“, rund 40 Partner
 - **10/2026** Bundestag beschließt das DIdG
 - **01/2027** Geplanter Start
 
 Note:
-Kick-off 31.07.2023 (BMI, Dokumente auf openCoDE); Funke-Wettbewerb ab 11.04.2024; Okt. 2024 Architekturentscheidung „signierte Daten“; BMDS seit 06.05.2025 federführend; Name am 09.09.2026; Digitale Identitätengesetz am 15.10.2026; Start 02.01.2027.
+Kick-off 31.07.2023 (BMI, Dokumente auf openCoDE); Funke-Wettbewerb ab 11.04.2024; 09.10.2024 Vorstellung der PID-Optionsanalyse (openCoDE, Open Online Consultation #10); die Architekturentscheidung „signierte Daten“ durch das BMI ist belegt (Drs. 21/7319), ihr Datum nicht; BMDS per Organisationserlass vom 06.05.2025 gebildet (BGBl. 2025 I Nr. 131), der Erlass nimmt aber „Pass- und Ausweiswesen sowie Identitätsmanagement“ aus – die Übernahme der Wallet bestätigt Drs. 21/7319 ohne Datum, Haufe (Presse, 14.05.2025) meldet sie für Mai 2025; Name am 09.09.2026; Digitale Identitätengesetz am 15.10.2026; Start 02.01.2027.
 
 Pointe: Die EU-Frist endet rechnerisch Ende Dezember 2026, der Start ist für den 2. Januar geplant. Die Bundesregierung nennt den Start fristgerecht – das als ihre Aussage kennzeichnen.
 
-PRÜFEN: Stand im Bundesrat zum DIdG.
+Geprüft 30.11.2026: Der Bundesrat hat dem DIdG am 20.11.2026 einstimmig zugestimmt (bundesrat.de, 1070. Sitzung, TOP 3). Es tritt am Tag nach der Verkündung in Kraft; verkündet ist es noch nicht (bmds.bund.de, Gesetzgebungsverfahren: „Noch nicht erfolgt“).

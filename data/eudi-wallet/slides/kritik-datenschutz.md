@@ -17,6 +17,12 @@ source: netzpolitik.org; vzbv; heise; Bundestag; Drs. 21/7319; Drs. 21/8625
 - Eine Prüfung, ob Daten nötig sind, sieht das EU-Recht nicht vor
 
 Note:
+- Drei Paare, Kritik und Antwort in derselben Zeile.
+- Signierte Daten: Architekturentscheidung des BMI, „unter Zustimmung des BSI“.
+- Pseudonyme und Zero-Knowledge-Proof fehlen zum Start; Bundestag fordert Nachlieferung.
+- Registrierung: „Cookie-Banner 2.0“; eine Angemessenheitsprüfung sieht das EU-Recht nicht vor.
+
+Details:
 Drei Paare, jeweils Kritik und Antwort in derselben Zeile.
 
 1. Signierte Daten: Kritik laut netzpolitik.org von BSI, BfDI und Forschenden, dazu ein Gutachten für den vzbv. Gegenposition aus Drs. 21/7319: Ein „authentifizierter Kanal“ würde den Aussteller bei jeder Nutzung einbinden; Architekturentscheidung des BMI nach Optionsanalyse von Fachleuten „aus SPRIND, BSI, BMI und BfDI“, „unter Zustimmung des BSI“. Das Datum Oktober 2024 nennt netzpolitik.org, nicht die Drucksache. netzpolitik.org zur Kritik: signierte Daten seien „quasi ein Echtheitssiegel – auch lange nach der Übermittlung“.

@@ -11,6 +11,13 @@ logos: d-you
 - **Eigene Wallet-PIN** festlegen, fertig
 
 Note:
+
+- Anbieter: Common Codes GmbH im Auftrag des Digitalministeriums. Ersetzt keinen Ausweis.
+- Einrichtung: App installieren, Bildschirmsperre aktivieren; geht auch mit elektronischem Aufenthaltstitel.
+- Überleitung: Die Wallet-PIN schützt Schlüssel im d-you-Backend, nicht auf dem Handy. Mehr bei „Wie sicher ist das?“.
+
+Details:
+
 Anbieter: Common Codes GmbH im Auftrag des Digitalministeriums, „Wallet Provider und zentraler Orchestrator des Ökosystems“ (eudi-wallet.gov.de, Bug-Bounty-Meldung vom 13.10.2026; Drs. 21/7319). Mehr dazu im Kapitel „Wer baut das?“. Private Wallets sollen später ebenfalls zugelassen werden (eudi-wallet.gov.de/ueber). Ersetzt keinen Ausweis: bestehende Identifizierungsmittel „würden nicht ersetzt“ (Bundestag, 15.10.2026).
 
 Einrichtung: Vorher App installieren und Bildschirmsperre aktivieren (Architekturdokumentation 2.5: „Lock Screen Required“). Geht auch mit elektronischem Aufenthaltstitel (Nicht-EU-Bürger). Technisch über das AusweisApp-SDK. Ausgabe in zwei Formaten (SD-JWT VC und ISO mdoc).

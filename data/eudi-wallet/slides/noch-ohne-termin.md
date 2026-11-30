@@ -12,6 +12,14 @@ source: Drs. 21/7319; VO (EU) 2024/1183, Art. 5a, 5b, 5f; VO (EU) Nr. 910/2014, 
 - **Im EU-Ausland ausweisen**, sobald Behörden und Firmen dort EU-Wallets annehmen
 
 Note:
+
+- Signatur, Pseudonyme, Zahlungsfreigabe und Wallet-zu-Wallet: kein Termin, EU-Durchführungsrechtsakte fehlen.
+- Alter geht schon zum Start per selektiver Offenlegung, ohne Geburtsdatum.
+- Pseudonym: Dienste ohne gesetzliche Identifizierungspflicht dürfen es nicht ablehnen.
+- Kein Bezahldienst, keine „TAN-App für alle Banken“ versprechen.
+
+Details:
+
 Laut Bundesregierung kommen qualifizierte Signatur, Pseudonyme und Zahlungsautorisierung „abhängig von der Ausgestaltung der entsprechenden europäischen Durchführungsrechtsakte in späteren Entwicklungsstufen“; Termine legt die weitere Roadmap fest. Für Pseudonyme und Wallet-zu-Wallet fehlen die EU-Spezifikationen noch (Drs. 21/7319, Vorbemerkung und Antwort zu Frage 4). ZKP-Verfahren sind auf EU-Ebene noch nicht festgelegt; „Ein konkreter Zeitpunkt … kann daher noch nicht benannt werden“ (Drs. 21/7319, Frage 9). Der Bundestag fordert, die Pseudonymfunktion „möglichst schnell“ nachzuliefern (Entschließung vom 15.10.2026).
 
 Alter zum Start: Ohne ZKP geht es schon per selektiver Offenlegung: bestätigen, dass man „über 18“ ist, „ohne aber das Geburtsdatum oder sogar den Namen und die Adresse mitzusenden“ (d-you.gov.de). Nachweise können „auch anonym“ geteilt werden (Drs. 21/7319, Frage 9). ZKP schützt zusätzlich gegen Verknüpfung über die Signatur.

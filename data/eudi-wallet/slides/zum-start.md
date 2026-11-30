@@ -12,6 +12,14 @@ source: BMDS-PM 53/2026; d-you.gov.de; A-Trust-PM, 10.09.2026; Deutsche Post; Dr
 - **Vodafone**: SIM-Karte kaufen; **E.ON**: verifizierte Daten nutzen
 
 Note:
+
+- Rund 40 Launch-Partner laut BMDS, Partnerseite rund 80, ohne Termine. Zum Start: Alter nachweisen, Verträge abschließen, Konto eröffnen.
+- Beispiele: Sparkassen (Kontoeröffnung), Postident als indirekter Hebel, Krankenkassen (Gesundheits-ID), A-Trust (QES).
+- Frage Rossmann: nur Medienbericht. Pflicht für Telekom und Energie ab 24.12.2027.
+- Überleitung: KfW auf der nächsten Folie.
+
+Details:
+
 Rund 40 Launch-Partner „mit eigenen Anwendungen“ laut BMDS-Pressemitteilung 53/2026 (09.09.2026). Die Liste enthält Namen, aber keine Angaben, was der einzelne Partner anbietet. Allgemein nennt das BMDS zum Start: Alter nachweisen, Verträge abschließen, Konto eröffnen.
 
 Was öffentlich bekannt ist:

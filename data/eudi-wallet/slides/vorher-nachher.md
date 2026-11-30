@@ -18,6 +18,14 @@ source: Architekturdokumentation (openCoDE); eudi-wallet.gov.de; d-you.gov.de/fa
 - Mit PIN freigeben, nur die angefragten Angaben
 
 Note:
+
+- Rückbezug: „Wer hat schon mal ein Ausweisfoto hochgeladen?“ Antwort in einem Satz: kein Foto, kein Video-Call, nur noch freigeben.
+- Name beiläufig: „d-you, die Wallet des Bundes, startet am 2. Januar.“
+- Einmal mit Ausweis und eID-PIN einlesen, dann mit Wallet-PIN freigeben; nur die angefragten Angaben gehen raus.
+- Nur bei Diensten, die d-you annehmen: nächste Folie.
+
+Details:
+
 Rückbezug auf die Einstiegsfrage: „Wer hat schon mal ein Ausweisfoto hochgeladen?“ Hier ist die Antwort auf „Was bringt mir das?“ in einem Satz: kein Foto, kein Video-Call, nur noch freigeben.
 
 Den Namen beiläufig einführen: „d-you, die Wallet des Bundes, startet am 2. Januar.“ Mehr zur App am Ende des Kapitels.

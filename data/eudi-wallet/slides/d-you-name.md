@@ -9,6 +9,13 @@ logo: d-you
 Start geplant: 2. Januar 2027, Android und iOS
 
 Note:
+
+- Nur den Namen setzen, nicht erklären. Gleich danach die Antwort auf die Kapitelfrage zeigen.
+- Vorgestellt am 09.09.2026 von Karsten Wildberger. „d“ u. a. für digital und Deutschland, „you“ für Nutzerorientierung.
+- Start nach Planung 2. Januar 2027, Android und iOS; Verschiebung bei kritischen IT-Sicherheitsrisiken möglich.
+
+Details:
+
 Nur den Namen setzen, nicht erklären. Gleich danach die Antwort auf die Kapitelfrage zeigen; wie man an die App kommt, kommt am Ende des Kapitels.
 
 Name und Logo am 09.09.2026 von Digitalminister Karsten Wildberger vorgestellt. „d“ steht laut BMDS u. a. für digital und Deutschland, „you“ für Nutzerorientierung.

@@ -14,6 +14,13 @@ qr: https://github.com/german-national-wallet
 **Keine zentrale Speicherung** von Ausweisdaten, Nachweisen oder Nutzungsverlauf
 
 Note:
+
+- Als Angaben der Bundesregierung formulieren; Kritik im Kapitel „Was wird kritisiert?“.
+- Keine zentrale Speicherung von Identitäts- und Nachweisdaten, keine Nutzungshistorie.
+- Aber: Verbindungsdaten wie Zeitpunkt und IP-Adresse fallen an.
+- Dienste dürfen Daten nur für den registrierten Zweck nutzen.
+
+Details:
 Betreiber des d-you-Backends ist Common Codes (Wallet Provider), siehe Kapitel „Wer baut das?“.
 
 Bewusst als Angaben der Bundesregierung formuliert. Die Kritik dazu kommt im Kapitel „Was wird kritisiert?“.

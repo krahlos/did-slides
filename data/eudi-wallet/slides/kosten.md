@@ -10,6 +10,12 @@ Entwicklung und Betrieb von 2023 bis 2028. Für die Jahre danach nennt die Regie
 Grob gerechnet rund 2,60 € pro Einwohner
 
 Note:
+- Mündlich sagen: Der Betrieb endet nicht 2028. Die Drucksache beziffert nur die Jahre bis 2028.
+- 79,34 Mio. € (2023–2026) plus 135,01 Mio. € (2027–2028), zzgl. Umsatzsteuer. Bis 31.05.2026 erst rund 33,6 Mio. € ausgegeben.
+- Nicht enthalten: Aussteller, Akzeptanzstellen, PIN-Rücksetzdienst.
+- 2,60 € pro Einwohner ist nur eine Größenordnung.
+
+Details:
 Nicht enthalten: Kosten für Aussteller, Akzeptanzstellen und PIN-Rücksetzdienst (Drs. 21/7319, Frage 25).
 
 Der Betrieb endet nicht 2028: Die Wallet ist dauerhafte Infrastruktur, die Drucksache beziffert nur die Jahre bis 2028. Das mündlich sagen, damit „bis 2028“ nicht als Laufzeit verstanden wird.

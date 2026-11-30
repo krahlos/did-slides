@@ -14,6 +14,11 @@ logos: Common Codes
 [^beispiele]: Aktuelle SPRIND-Challenges „Measuring with Entanglement“, „AI-Native Chip Design“ und „Next Frontier Robotics“ (sprind.org, Stand 29.11.2026)
 
 Note:
+- Spannung des Kapitels: Eine Agentur für Neues baut etwas, das jahrelang stabil laufen muss. Sachlich bleiben, nicht werten.
+- Auftrag heute vom BMDS (gegründet 05/2025), vorher BMI. Entwicklung seit Sommer 2024.
+- Common Codes: im Mai 2026 gegründet, aus SPRIND abgespalten (nicht „Tochter“). Die Antwort des Projekts auf die Betriebsfrage.
+
+Details:
 Die Spannung des Kapitels: Eine Agentur für Neues baut etwas, das jahrelang stabil laufen muss. Sachlich bleiben, nicht werten. Die Übergabe an Common Codes ist die Antwort des Projekts auf die Betriebsfrage.
 
 Seit dem SPRIND-Freiheitsgesetz (22.12.2023, BGBl. 2023 I Nr. 415) ist SPRIND gesetzlich mit Förderaufgaben betraut (§ 1 SPRINDFG), mit flexibleren Haushaltsregeln. Gründung: Eintragung ins Handelsregister am 16.12.2019 (Amtsgericht Leipzig, HRB 36977); alleinige Gesellschafterin ist die Bundesrepublik, vertreten durch das Forschungsministerium (SPRIND, PCGK-Bericht 2024). Der Gesetzentwurf (BR-Drs. 370/23) nennt ebenfalls Dezember 2019.

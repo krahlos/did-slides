@@ -11,6 +11,13 @@ source: Architekturdokumentation (openCoDE); eudi-wallet.gov.de
 - **PIN vergessen**: Ausweis in der Wallet löschen und neu ausstellen lassen
 
 Note:
+
+- Verlust allein ist kein Sicherheitsproblem: Bildschirmsperre und Wallet-PIN schützen.
+- Ans Publikum: Sperrcode (öffentlich „Löschschlüssel“) bei der Einrichtung sicher ablegen.
+- Nach der Sperre wird der Ausweis nicht mehr anerkannt; die App löscht sich, spätestens nach einem Monat.
+- PIN vergessen: Ausweis neu ausstellen, z. B. mit der eID-Karte.
+
+Details:
 Architekturdokumentation 3.1.3 (Wallet Revocation): Der Verlust allein sei kein Sicherheitsproblem, weil die Bildschirmsperre die App und die Wallet-PIN zusätzlich den Ausweis schützt. Die Sperre ist für den Fall gedacht, dass Bildschirmsperre oder PIN bekannt sind.
 
 Sperrcode: Wird bei der Einrichtung erzeugt. Die App bietet an, ihn zu kopieren, als PDF mit Link und QR-Code zu speichern oder im Passwortmanager abzulegen. Das d-you-Backend speichert nur einen Hash. Den Code kann man in den Einstellungen wieder anzeigen, aber derzeit nicht ändern. Wichtig fürs Publikum: Sperrcode bei der Einrichtung sicher ablegen.

@@ -13,6 +13,12 @@ source: Regierungsseiten von DK, IT, RO, FR, FI, SE, LV, EE, NL; EU-Kommission
 - **Baltikum, Niederlande**: offen (Lettland plant 12/2026)
 
 Note:
+- Stand 30.11.2026. Keine amtliche Zählung, keine Liste zertifizierter Wallets.
+- Dänemark und Italien: staatliche Wallet-App für alle, aber keine zertifizierte EUDI-Wallet.
+- Deutschland startet nach der Frist (24.12.2026), aber früher als viele Nachbarn.
+- Nicht als Rangliste verkaufen. Kurz vor dem Vortrag noch einmal prüfen.
+
+Details:
 Stand 30.11.2026. Eine amtliche Zählung gibt es nicht; die EU-Kommission sagt nur, die Staaten müssen „by the end of 2026“ Wallets anbieten (digital-strategy.ec.europa.eu, EUDI Regulation). Eine Liste zertifizierter Wallets nach Art. 5d war nicht auffindbar. Damit ist bisher keine App amtlich als zertifizierte EUDI-Wallet gelistet, auch nicht AltID oder IT-Wallet.
 
 Frist: 24 Monate nach Inkrafttreten der Durchführungsrechtsakte (Art. 5a Abs. 1); diese traten 20 Tage nach dem Amtsblatt vom 04.12.2024 in Kraft, also am 24.12.2024. Frist damit 24.12.2026 (eigene Rechnung).

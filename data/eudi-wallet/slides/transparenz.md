@@ -11,6 +11,11 @@ layout: default
 - **Faktenprüfung**: 30. November 2026, durch Claude gegen die Quellen
 
 Note:
+- Recherche und Texte: Opus 5.5; einzelne Hilfsagenten zum Lesen von Webseiten: Haiku 5.5.
+- Initialer Prompt (3.11.2026): Vortrag zu EUDI-Wallet und d-you, nur primäre Quellen, korrekt und nüchtern.
+- Faktenprüfung 30.11.2026 durch sechs Claude-Agenten. Nicht von einem Menschen gegengeprüft – so sagen, falls jemand fragt.
+
+Details:
 „Vor allem Opus 5.5“: Einzelne Hilfsagenten zum Lesen von Webseiten liefen mit Claude Haiku 5.5; Recherche und Texte stammen von Opus 5.5.
 
 Initialer Prompt der Recherche (3.11.2026, wörtlich; auch in data/eudi-wallet/quellen.md):

@@ -16,6 +16,13 @@ flowchart TB
 - Der Dienst prüft die Signatur selbst, ohne Rückfrage beim Aussteller
 
 Note:
+
+- Die Wallet prüft jede Anfrage gegen den registrierten Zweck; passt sie nicht, lehnt sie automatisch ab.
+- Echtheit per Signatur ohne „Phone Home“: Der Aussteller erfährt nicht, wo man den Ausweis zeigt.
+- Vor Ort: QR-Code und Bluetooth. Zum Start kein Ausweis bei der Polizeikontrolle, kein Lichtbild.
+- Die Signatur ist Kern der Kritik (Folie „Datenschutz“).
+
+Details:
 Ablauf laut Projektseite „Mit digitalen Nachweisen einfach, sicher und datensparsam durch den Alltag“ (eudi-wallet.gov.de, 15.09.2026), Beispiel dort: Autovermietung fragt Fahrzeugklassen und Gültigkeit aus dem Führerschein ab.
 
 Vor der Anzeige prüft die Wallet, ob die Anfrage zum registrierten Anwendungsfall des Dienstes passt; sonst lehnt sie die Anfrage automatisch ab.

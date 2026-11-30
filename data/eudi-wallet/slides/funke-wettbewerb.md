@@ -11,6 +11,11 @@ source: SPRIND; netzpolitik.org, 30.05., 07.06. und 12.12.2024
 - Die Erkenntnisse flossen in das Konzept von d-you
 
 Note:
+- Kritik kurz mündlich: Google durfte trotz Bedenken eines Jurymitglieds teilnehmen. netzpolitik.org kritisierte, dass nur Unternehmen teilnehmen durften.
+- Google und Samsung schieden nach Stufe 2 aus.
+- Finale: Animo und Ubique gefördert, Lissi und wwWallet ohne Förderung. SPRIND trat nicht selbst an.
+
+Details:
 Kritik am Wettbewerb kurz mündlich: Google durfte teilnehmen, obwohl ein Jurymitglied Datenschutz- und Wettbewerbsbedenken hatte; die Jury-Mehrheit ließ das Team zu, weil es alle Kriterien erfüllte, und wollte nach Stufe 1 neu bewerten. netzpolitik.org kritisierte im Kommentar vom 07.06.2024 außerdem, dass „ausschließlich Unternehmen“ teilnehmen durften; den Begriff „Pseudo-Beteiligung“ verwendet der Artikel vom 12.12.2024. Die 58 Bewerbungen nennt netzpolitik.org am 07.06.2024. Google schied nach Stufe 2 aus. Ausführlich in der Reservefolie kritik-wettbewerb.md (nicht im Vortrag).
 
 „Funke“ ist SPRINDs eigenes Wettbewerbsformat. Start der Ausschreibung 11.04.2024, Abschlusskonferenz 14.10.2025.

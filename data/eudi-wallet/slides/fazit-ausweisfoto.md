@@ -9,6 +9,11 @@ source: eudi-wallet.gov.de; VO (EU) 2024/1183, Art. 5f
 Ab 2. Januar: einmal einlesen, dann nur noch freigeben – überall, wo d‑you angenommen wird.
 
 Note:
+- Zuerst wie Folie 2; Klick 1 streicht die Frage durch, Klick 2 zeigt die Antwort. Kurz wirken lassen.
+- Mündlich: Ab Ende 2027 müssen auch viele Unternehmen die Wallet annehmen.
+- „Einmal einlesen“: Ausweis einmal per NFC in d-you, danach nur noch freigeben.
+
+Details:
 Spiegel der Einstiegsfolie: zuerst genau Folie 2 (ohne Unterzeile), Klick 1 streicht die Frage durch, Klick 2 zeigt die Antwort. Kurz wirken lassen.
 
 Mündlich ergänzen: Ab Ende 2027 müssen auch viele Unternehmen die Wallet annehmen.

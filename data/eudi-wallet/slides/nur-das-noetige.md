@@ -11,6 +11,13 @@ source: Drs. 21/7319; eudi-wallet.gov.de; Architekturdokumentation
 - **Noch kein Zero-Knowledge-Proof** zum Start
 
 Note:
+
+- Selektive Freigabe: nur die angefragten Felder. Einmal-Nachweise: jeder Nachweis nur einmal genutzt.
+- Grenze: Wer den Namen teilt, bleibt über den Namen erkennbar.
+- Der Registrar prüft nicht, ob die Angaben nötig sind (Folie „Datenschutz“).
+- Zero-Knowledge-Proofs gibt es zum Start noch nicht, kein Termin.
+
+Details:
 Drs. 21/7319, Antwort zu Frage 9: „Datenminimierung wird über Selektive Freigabe erreicht. Die Nichtverknüpfbarkeit wird über Einmal-Nachweise (im Kontext der Ausstellung eines Bündels von Einmal-Nachweisen) erreicht.“ Technisch: Die Wallet erhält einen ganzen Satz Nachweise („batch issuance“) und nutzt jeden nur einmal („one-time policy“, Architekturdokumentation 3.2.2).
 
 Einschränkung: Die Projektseite sagt, zwei Antworten seien nicht verknüpfbar, „sofern die Attribute es nicht zulassen“. Wer seinen Namen teilt, ist über den Namen wiedererkennbar. Die Einmal-Nachweise verhindern nur die Verknüpfung über die Signatur.

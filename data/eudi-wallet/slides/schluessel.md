@@ -15,6 +15,13 @@ qr: https://bmi.usercontent.opencode.de/eudi-wallet/wallet-development-documenta
 [^hsm]: Hardware-Sicherheitsmodul: Spezialgerät, aus dem sich Schlüssel nicht auslesen lassen
 
 Note:
+
+- Zwei Faktoren bei jeder Vorlage des Ausweises: Schlüssel im Sicherheitschip (Besitz) und Wallet-PIN (Wissen).
+- Den Fehlversuchszähler führt der Server: Handy auslesen hilft nicht beim PIN-Raten.
+- Der Server kennt keine Namen, sieht aber Verbindungsdaten wie Zeitpunkt und IP-Adresse.
+- Brücke: Geräteprüfung und Sperre betroffener Wallets.
+
+Details:
 Auf der Folie gekürzt: Der Geräteschlüssel ist nicht auslesbar. HSM = Hardware-Sicherheitsmodule. Die zwei Faktoren gelten für jede Vorlage des Ausweises. Der Server kennt weder Namen noch Ausweisdaten.
 
 Betreiber des d-you-Backends ist Common Codes (Wallet Provider), siehe Kapitel „Wer baut das?“.

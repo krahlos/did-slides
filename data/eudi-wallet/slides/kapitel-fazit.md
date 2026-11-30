@@ -5,4 +5,4 @@ chapter: Fazit
 ## Zurück zum Ausweisfoto
 
 Note:
-Ca. 2 Minuten.
+- Ca. 2 Minuten.

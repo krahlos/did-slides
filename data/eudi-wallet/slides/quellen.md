@@ -30,6 +30,5 @@ qr: https://github.com/krahlos/did-slides/blob/main/data/eudi-wallet/quellen.md
 - vzbv (Stellungnahme)
 
 Note:
-Alle Quellen mit Links: QR-Code oder data/eudi-wallet/quellen.md im Repo.
-
-Der QR-Code zeigt auf main; er funktioniert, sobald dieser Branch mit data/eudi-wallet/quellen.md gemergt ist.
+- Alle Quellen mit Links: QR-Code oder data/eudi-wallet/quellen.md im Repo.
+- Der QR-Code zeigt auf main; er funktioniert, sobald dieser Branch gemergt ist.

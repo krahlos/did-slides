@@ -10,4 +10,10 @@ logos: EU
 - **Unterschrift**: qualifizierte elektronische Signatur, für Private kostenlos
 
 Note:
+- PID = Personenidentifizierungsdaten, EAA = elektronische Attributsbescheinigungen.
+- PID in Deutschland aus Personalausweis oder elektronischem Aufenthaltstitel.
+- Signatur für alle natürlichen Personen kostenlos; Staaten dürfen das auf nichtgewerbliche Zwecke beschränken.
+- In d‑you kommt die Signatur erst im Laufe des Jahres 2027.
+
+Details:
 PID = Personenidentifizierungsdaten, EAA = elektronische Attributsbescheinigungen. Die qualifizierte Signatur ist für alle natürlichen Personen kostenlos; die Staaten dürfen das auf nichtgewerbliche Zwecke beschränken (Art. 5a Abs. 4 lit. e, Abs. 5 lit. g). Die PID wird in Deutschland vom Personalausweis oder elektronischen Aufenthaltstitel abgeleitet (eudi-wallet.gov.de/faq). In d‑you kommt die Signatur erst im Laufe des Jahres 2027 (FAQ).

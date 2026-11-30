@@ -1,5 +1,5 @@
 // Slide controller. Runs via double-click (file://): no modules, no fetch.
-// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · F fullscreen · P reset timer
+// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · P reset timer
 //       Shift+E / Shift+G / Shift+D = theme eu / gruene / did (src/<theme>.style.css)
 //       digits + Enter = jump to slide (1 5 Enter -> slide 15), Esc cancels, Backspace deletes a digit
 // On-screen labels stay German: they are part of the talk.
@@ -78,8 +78,9 @@
     const [ni, ns] = step < stepsOf(idx) ? [idx, step + 1] : [idx + 1, 0];
     document.querySelector('.pv-next').classList.toggle('end', ni > last);
     if (ni <= last) show(nextDeck, ni, ns);
-    const n = slides[idx].querySelector('.notes');
-    document.querySelector('.pv-notes').innerHTML = n ? n.innerHTML : '<p class="none">Keine Notizen</p>';
+    const n = slides[idx].querySelector('.notes'), d = slides[idx].querySelector('.details');
+    document.querySelector('.pv-notes').innerHTML = (n ? n.innerHTML : '<p class="none">Keine Notizen</p>') +
+      (d && document.body.classList.contains('show-details') ? `<div class="pv-details">${d.innerHTML}</div>` : '');
     document.querySelector('.pv-count').textContent = `Folie ${idx + 1} / ${slides.length}` +
       (stepsOf(idx) ? ` · Schritt ${step} / ${stepsOf(idx)}` : '');
   }
@@ -95,7 +96,7 @@
     document.title = 'Referentenansicht – ' + document.title;
     document.body.insertAdjacentHTML('afterbegin',
       '<div class="pv"><div class="pv-bar"><span class="pv-time"></span><span class="pv-count"></span>' +
-      '<span class="pv-keys">→ / ← blättern · P Timer zurück</span></div>' +
+      '<span class="pv-keys">→ / ← blättern · D Details · P Timer zurück</span></div>' +
       '<div class="pv-cur"></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
     document.querySelector('.pv-cur').append(deck);
     nextDeck = deck.cloneNode(true);
@@ -150,6 +151,7 @@
     else if (k === 'Home') go(0, 0);
     else if (k === 'End') go(last, stepsOf(last));
     else if (k === 'n') document.body.classList.toggle('show-notes');
+    else if (k === 'd' && presenter) { document.body.classList.toggle('show-details'); updatePresenter(); }
     else if (k === 's' && !presenter) other = open(location.href.split(/[?#]/)[0] + '?presenter', 'presenter', 'width=1400,height=850');
     else if (k === 'f') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
     else if (k === 'p') resetTimer();

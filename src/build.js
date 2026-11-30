@@ -44,7 +44,8 @@
 //   ---
 // Footnotes: [^id] in the slide text, "[^id]: explanation" on its own line below; numbered per slide,
 // shown small above the footer. A marker without a definition stays as text and warns.
-// Everything after a line "Note:" is speaker notes.
+// Everything after a line "Note:" is speaker notes. A later line "Details:" starts background notes:
+// hidden like the notes, shown below them in the presenter view with the D key.
 // Files in slides/ that deck.toml does not list are skipped with a warning (parked slides).
 'use strict';
 const fs = require('fs');
@@ -101,7 +102,7 @@ marked.use({ renderer: {
 const esc = (s = '') => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const headingText = body => (body.match(/^#{1,3} (.+)$/m) || [, ''])[1].trim();
 
-// One slide file: header block of "key: value" lines between two ---, then body, then "Note:".
+// One slide file: header block of "key: value" lines between two ---, then body, then "Note:", then "Details:".
 function parseSlide(md, file) {
   const m = md.replace(/\r\n/g, '\n').match(/^---\n((?:[\w-]+:.*\n)*)---\n([\s\S]*)$/);
   if (!m) throw new Error(`${file}: must start with a ---/--- header block`);
@@ -111,7 +112,8 @@ function parseSlide(md, file) {
     meta[line.slice(0, k).trim()] = line.slice(k + 1).trim();
   }
   const [body, notes = ''] = m[2].split(/^Note:\s*$/m);
-  return { meta, body: body.trim(), notes: notes.trim() };
+  const [short, details = ''] = notes.split(/^Details:\s*$/m);
+  return { meta, body: body.trim(), notes: short.trim(), details: details.trim() };
 }
 
 function titleSlide(deck) {
@@ -241,7 +243,8 @@ function build(talk) {
       `<footer><span>${appendix ? 'Anhang' : chapterNo ? `${chapterNo} · ${esc(chapter)}` : ''}</span>` +
       `<span>${s.meta.source ? marked.parseInline(s.meta.source) : ''}</span>` +
       `<span>${i + 1} / ${slides.length}</span></footer>`;
-    const notes = s.notes ? `<aside class="notes">${marked.parse(s.notes)}</aside>` : '';
+    const notes = (s.notes ? `<aside class="notes">${marked.parse(s.notes)}</aside>` : '') +
+      (s.details ? `<aside class="details">${marked.parse(s.details)}</aside>` : '');
     const steps = s.meta.steps === 'true' ? ' data-steps' : '';
     const qr = s.meta.qr ? qrBlock(s.meta.qr) : '';
     // GitHub links get the official Invertocat (allowed "to link to your GitHub project", see LICENSES/)

@@ -1,14 +1,14 @@
 ---
 layout: default
-source: SPRIND; SPRIND-Freiheitsgesetz; PCGK-Bericht 2024; eudi-wallet.gov.de; Drs. 21/7319
-logos: Common Codes
+source: SPRIND; SPRINDFG; PCGK-Bericht 2024; Drs. 21/7319; Common Codes
+logos: SPRIND
 ---
-## Eine Innovationsagentur baut eine App
+## Von SPRIND zu Common Codes
 
 - **SPRIND** ist die „Bundesagentur für Sprunginnovationen“[^gruendung]
 - **Normalerweise** fördert SPRIND radikal neue Technologien, z. B. Quantensensorik, KI‑Chipdesign oder Robotik[^beispiele]
-- **Bei d-you** entwickelt SPRIND selbst, im Auftrag des Digitalministeriums
-- **Für den Dauerbetrieb** gibt es eine eigene Firma: **Common Codes** (gegründet 05/2026)
+- **Bei d-you** begann SPRIND 2024 selbst mit der Entwicklung, im Auftrag des Bundes
+- **Heute baut und betreibt** die SPRIND-Tochter **Common Codes** d‑you (gegründet 05/2026)
 
 [^gruendung]: GmbH, gegründet am 16.12.2019 in Leipzig, alleinige Gesellschafterin ist die Bundesrepublik; seit dem SPRIND-Freiheitsgesetz vom 22.12.2023 gesetzlich mit Förderaufgaben betraut
 [^beispiele]: Aktuelle SPRIND-Challenges „Measuring with Entanglement“, „AI-Native Chip Design“ und „Next Frontier Robotics“ (sprind.org, Stand 29.11.2026)
@@ -16,7 +16,7 @@ logos: Common Codes
 Note:
 - Spannung des Kapitels: Eine Agentur für Neues baut etwas, das jahrelang stabil laufen muss. Sachlich bleiben, nicht werten.
 - Auftrag heute vom BMDS (gegründet 05/2025), vorher BMI. Entwicklung seit Sommer 2024.
-- Common Codes: im Mai 2026 gegründet, aus SPRIND abgespalten (nicht „Tochter“). Die Antwort des Projekts auf die Betriebsfrage.
+- Common Codes: im Mai 2026 gegründet, Tochter von SPRIND. Baut und betreibt d‑you und das EUDI Hub DE.
 
 Details:
 Die Spannung des Kapitels: Eine Agentur für Neues baut etwas, das jahrelang stabil laufen muss. Sachlich bleiben, nicht werten. Die Übergabe an Common Codes ist die Antwort des Projekts auf die Betriebsfrage.
@@ -29,8 +29,8 @@ Auftrag: Architektur- und Konsultationsprozess „on behalf of the Federal Minis
 
 Geprüft 30.11.2026: Ein eigenes Auftragsdokument ist nicht öffentlich. Belegt ist die Entscheidung der Bundesregierung: „Eine entsprechende Entscheidung hat die Bundesregierung nun gefällt.“ und „Unter der Federführung des Bundesministeriums des Innern und für Heimat (BMI) arbeiten die Bundesagentur für Sprunginnovationen (SPRIND) und das Bundesamt für Sicherheit in der Informationstechnik (BSI) gemeinsam an der Umsetzung.“ (BMI-Pressemitteilung, 30.09.2024). Die Entwicklung „wurde im Sommer 2024 aufgenommen“ (Drs. 21/7319, Frage 2). Rechtsrahmen: SPRIND erfüllt Aufgaben „als Auftragnehmerin des Bundes“ (§ 1 Abs. 6 SPRINDFG).
 
-Common Codes: Gründung als „Orchestrator“ im Mai 2026 (Drs. 21/7319), aus SPRIND abgespalten (Handelsregister, Eintragung 17.09.2026, über North Data). Anbieter der Wallet im Auftrag des BMDS.
+Common Codes: Gründung als „Orchestrator“ im Mai 2026 (Drs. 21/7319), Tochter von SPRIND, baut d-you sowie das EUDI Hub DE und betreibt beides (Common Codes, E-Mail an den Autor vom 02.12.2026). Handelsregister: Spaltung aus SPRIND, Eintragung 17.09.2026 (über North Data). Anbieter der Wallet im Auftrag des BMDS.
 
-Geprüft 30.11.2026: Common Codes GmbH, AG Charlottenburg HRB 288219 B; Gesellschaftsvertrag und Gesellschafterliste 05.05.2026, Eintragung 10.06.2026; Spaltung aus der SPRIND GmbH, wirksam mit Eintragung am 17.09.2026 (Handelsregister-Bekanntmachungen, über North Data). Der Name der Gesellschafterin ist dort nicht frei einsehbar; „Tochter-GmbH der Sprind“ schreibt nur netzpolitik.org (FAQ 2026). Daher „abgespalten“, nicht „Tochter“.
+Geprüft 30.11.2026: Common Codes GmbH, AG Charlottenburg HRB 288219 B; Gesellschaftsvertrag und Gesellschafterliste 05.05.2026, Eintragung 10.06.2026; Spaltung aus der SPRIND GmbH, wirksam mit Eintragung am 17.09.2026 (Handelsregister-Bekanntmachungen, über North Data). Der Name der Gesellschafterin ist dort nicht frei einsehbar; „Tochter-GmbH der Sprind“ schreibt netzpolitik.org (FAQ 2026); Common Codes bestätigt „Tochter der SPRIND“ (E-Mail an den Autor vom 02.12.2026).
 
 Sachlich einordnen: Dass eine Innovationsagentur dauerhaft zu betreibende Infrastruktur entwickelt, ist ungewöhnlich. Die Übergabe an Common Codes ist die Antwort des Projekts auf die Betriebsfrage.

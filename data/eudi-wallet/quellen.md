@@ -80,6 +80,7 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 - [Hochschule Zittau/Görlitz: d-you im Hochschulalltag](https://www.hszg.de/en/news/hszg-bringt-d-you-in-den-hochschulalltag)
 - [A-Trust-Pressemitteilung, 10.09.2026](https://www.a-trust.at/downloads/documents/Pressemeldungen/PM_A-Trust_Launchpartner_EUDI-Wallet_DE.pdf)
 - [Bitkom: Kommentierung der TR-03189 v0.9.1, Mai 2026](https://www.bitkom.org/sites/main/files/2026-06/bitkom-stellungnahme-kommentierung-entwurfsfassung-tr-03189-zertifizierung-eudi-wallet-v-0-9-1.pdf)
+- Common Codes GmbH, E-Mail an den Autor vom 02.12.2026 (Rolle von Common Codes, Startumfang, Logos; nicht öffentlich)
 - [North Data: Common Codes GmbH, HRB 288219 B (Handelsregister-Bekanntmachungen)](https://www.northdata.de/Common+Codes+GmbH,+Berlin)
 
 ## Medien und Stellungnahmen

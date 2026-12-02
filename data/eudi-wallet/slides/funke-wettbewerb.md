@@ -24,7 +24,7 @@ Teams: sechs gefördert in Stufe 1 (Sphereon, Animo, Ubique, Tice, Authada, Gove
 
 Wörtlich aus der Ausschreibung: „The result of the Funke will not decide anything in relation to technical designs, technology used, operating models, or providers of one or more future EUDI wallets in Germany.“ (SPRIND, Overview „EUDI Wallet Prototypes“, 07/2024)
 
-Achtung: netzpolitik.org schrieb 2024 noch, der „Gewinner“ werde im Mai 2025 gekürt. Ein Gewinner, der d-you baut, ist daraus nicht geworden; d-you entwickelt SPRIND selbst.
+Achtung: netzpolitik.org schrieb 2024 noch, der „Gewinner“ werde im Mai 2025 gekürt. Ein Gewinner, der d-you baut, ist daraus nicht geworden; d-you begann SPRIND selbst zu entwickeln; heute baut es die SPRIND-Tochter Common Codes (E-Mail an den Autor vom 02.12.2026).
 
 SPRIND trat nicht selbst an.
 

@@ -4,7 +4,7 @@ event = "DI.DAY · 6. Dezember 2026 · Ludwigsburg"
 duration = 42
 notes = """
 - Stand der Fakten: Recherche vom 3.11.2026, Faktenprüfung am 30.11.2026 („Geprüft 30.11.2026“ in den Details).
-- Offen: PRÜFEN zu Logo-Rechten.
+- Logos: EU, SPRIND, Common Codes und d-you freigegeben; BMDS ohne Antwort, BNetzA abgelehnt.
 """
 
 slides = [
@@ -37,7 +37,7 @@ slides = [
   "sicherheitspruefung",
   "datenschutz",
   "kapitel-akteure",
-  "sprind-name",
+  "common-codes-name",
   "sprind",
   "funke-wettbewerb",
   "akteure",

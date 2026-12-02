@@ -1,11 +1,10 @@
 ---
 layout: default
 steps: true
-source: BMDS-PM 53/2026; d-you.gov.de; A-Trust-PM, 10.09.2026; Deutsche Post; Drs. 21/7319; Börsen-Zeitung, 06.11.2026
+source: BMDS-PM 53/2026; d-you.gov.de; A-Trust; Deutsche Post; Drs. 21/7319; Common Codes
 ---
 ## Was zum Start gehen soll
 
-- **Banken**: Konto und Depot eröffnen bei Sparkassen, Volksbanken ab Q2/2027
 - **Postident**: Firmen, die Postident nutzen, können d-you als Verfahren freischalten
 - **Krankenkassen**: Anmeldung bei der Gesundheits-ID, z. B. Techniker
 - **A-Trust**: qualifizierte Signatur, für begrenzte Zeit kostenlos
@@ -13,14 +12,17 @@ source: BMDS-PM 53/2026; d-you.gov.de; A-Trust-PM, 10.09.2026; Deutsche Post; Dr
 
 Note:
 
-- Rund 40 Launch-Partner laut BMDS, Partnerseite rund 80, ohne Termine. Zum Start: Alter nachweisen, Verträge abschließen, Konto eröffnen.
-- Beispiele: Sparkassen (Kontoeröffnung), Postident als indirekter Hebel, Krankenkassen (Gesundheits-ID), A-Trust (QES).
+- Rund 40 Launch-Partner laut BMDS, Partnerseite rund 80, ohne Termine. Zum Start: Alter nachweisen, Verträge abschließen.
+- Beispiele: Postident als indirekter Hebel, Krankenkassen (Gesundheits-ID), A-Trust (QES).
+- Banken nicht zum Start (Common Codes); Sparkassen und Volksbanken kommen 2027, nächste Folie.
 - Frage Rossmann: nur Medienbericht. Pflicht für Telekom und Energie ab 24.12.2027.
 - Überleitung: KfW auf der nächsten Folie.
 
 Details:
 
 Rund 40 Launch-Partner „mit eigenen Anwendungen“ laut BMDS-Pressemitteilung 53/2026 (09.09.2026). Die Liste enthält Namen, aber keine Angaben, was der einzelne Partner anbietet. Allgemein nennt das BMDS zum Start: Alter nachweisen, Verträge abschließen, Konto eröffnen.
+
+Banken: Common Codes bittet, Banken für den Start herauszunehmen (E-Mail an den Autor vom 02.12.2026). Die Angaben unten aus der Börsen-Zeitung bleiben als Hintergrund; nicht als Startangebot nennen.
 
 Was öffentlich bekannt ist:
 - Sparkassen: zehn Identifizierungsprozesse, z. B. Konto- und Depoteröffnung, Spar- und Wertpapierprodukte; Filialen ab Sommer 2027 (Börsen-Zeitung, 06.11.2026).

@@ -1,8 +1,8 @@
 ---
 layout: section
-chapter: Was bringt d-you?
+chapter: Was kann d‑you?
 ---
-## Und was bringt mir das?
+## Was kann d‑you?
 
 Note:
 - Herzstück des Vortrags, ca. 10 Minuten.

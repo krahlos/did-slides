@@ -26,7 +26,7 @@ Note:
 
 Details:
 
-Rückbezug auf die Einstiegsfrage: „Wer hat schon mal ein Ausweisfoto hochgeladen?“ Hier ist die Antwort auf „Was bringt mir das?“ in einem Satz: kein Foto, kein Video-Call, nur noch freigeben.
+Rückbezug auf die Einstiegsfrage: „Wer hat schon mal ein Ausweisfoto hochgeladen?“ Hier ist die Antwort auf „Was kann d-you?“ in einem Satz: kein Foto, kein Video-Call, nur noch freigeben.
 
 Den Namen beiläufig einführen: „d-you, die Wallet des Bundes, startet am 2. Januar.“ Mehr zur App am Ende des Kapitels.
 

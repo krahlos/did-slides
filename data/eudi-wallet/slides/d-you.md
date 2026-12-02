@@ -1,7 +1,7 @@
 ---
 layout: default
 steps: true
-source: eudi-wallet.gov.de; d-you.gov.de/faq; Bundestag, 15.10.2026; Drs. 21/7319; Architekturdokumentation (openCoDE)
+source: eudi-wallet.gov.de; d-you.gov.de/faq; Bundestag; Drs. 21/7319; openCoDE
 logos: d-you
 ---
 ## So kommt ihr an d-you
@@ -12,7 +12,7 @@ logos: d-you
 
 Note:
 
-- Anbieter: Common Codes GmbH im Auftrag des Digitalministeriums. Ersetzt keinen Ausweis.
+- Anbieter: Common Codes GmbH, Tochter von SPRIND; baut und betreibt d‑you im Auftrag des Digitalministeriums. Ersetzt keinen Ausweis.
 - Einrichtung: App installieren, Bildschirmsperre aktivieren; geht auch mit elektronischem Aufenthaltstitel.
 - Überleitung: Die Wallet-PIN schützt Schlüssel im d-you-Backend, nicht auf dem Handy. Mehr bei „Wie sicher ist das?“.
 
@@ -24,4 +24,4 @@ Einrichtung: Vorher App installieren und Bildschirmsperre aktivieren (Architektu
 
 Brücke zum nächsten Kapitel: Die Wallet-PIN schützt Schlüssel im d-you-Backend, nicht auf dem Handy. Was das heißt, kommt gleich bei „Wie sicher ist das?“.
 
-PRÜFEN: Nutzungshinweise zum d-you-Logo lesen, bevor es eingesetzt wird.
+Logo: Common Codes hat das d-you-Logo am 02.12.2026 per E-Mail für den Vortrag geschickt (Antwort auf die Frage nach der Nutzung).

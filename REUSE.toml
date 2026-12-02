@@ -66,6 +66,15 @@ path = "data/eudi-wallet/img/logos/sprind.svg"
 SPDX-FileCopyrightText = "SPRIND GmbH"
 SPDX-License-Identifier = "LicenseRef-SPRIND-Logo"
 
+# Permission by email from Common Codes GmbH, 2 Dec 2026 (see license file).
+[[annotations]]
+path = [
+  "data/eudi-wallet/img/logos/common-codes.png",
+  "data/eudi-wallet/img/logos/d-you.png",
+]
+SPDX-FileCopyrightText = "Common Codes GmbH"
+SPDX-License-Identifier = "LicenseRef-Common-Codes-Logos"
+
 [[annotations]]
 path = "data/linux/img/tux.png"
 SPDX-FileCopyrightText = [

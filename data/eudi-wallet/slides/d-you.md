@@ -18,7 +18,7 @@ Note:
 - Einrichtung: App installieren, Bildschirmsperre aktivieren; geht auch mit elektronischem Aufenthaltstitel.
 - Zwei PINs: eID-PIN nur beim Einrichten (und nach „PIN vergessen“), Wallet-PIN bei jeder Vorlage des Ausweises; Namen in der App laut d-you.gov.de/faq.
 - Die Wallet-PIN schützt Schlüssel im d-you-Backend, nicht auf dem Handy. Mehr bei „Wie sicher ist das?“.
-- Überleitung: „Eingerichtet – und was kann man damit machen?“
+- Überleitung: „Und welches Handy braucht man dafür?“
 
 Details:
 

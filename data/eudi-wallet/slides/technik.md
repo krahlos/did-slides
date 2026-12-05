@@ -14,11 +14,12 @@ source: Architekturdokumentation v0.20.1; Drs. 21/7319; eudi-wallet.gov.de (FAQ)
 
 Note:
 
-- Schlüsselspeicher (TEE, StrongBox, Secure Enclave) nicht mehr auf der Folie, siehe „Wo die Schlüssel liegen und wie sie geschützt sind“.
+- Schlüsselspeicher (TEE, StrongBox, Secure Enclave) nicht auf der Folie, kommt bei „Wo die Schlüssel liegen und wie sie geschützt sind“.
 - Mindestens Android 14 bzw. iOS 26.4, NFC nötig.
 - Kein Google- oder Apple-Konto, keine Play Integrity API.
 - GrapheneOS und andere alternative Systeme zum Start nicht unterstützt; „wird geprüft“, kein Termin.
 - Brücke: Forderung der Grünen (Folie „Die Position der Grünen“). Zum Kürzen: Folie weglassen.
+- Überleitung: „Eingerichtet – und was kann man damit machen?“
 
 Details:
 Stand: Architekturdokumentation v0.20.1 (04.12.2026), Kapitel 2.5, unverändert seit v0.20.0: „Android 14 or later“, „iOS 26.4 or later … required to comply with BSI TLS requirements“, Sicherheitspatches „not older than 7 months“ (seit v0.19.0 vom 09.11.2026). NFC gilt für beide Systeme (eID-Karte lesen).

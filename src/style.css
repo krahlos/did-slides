@@ -247,6 +247,50 @@ body.presenter { background: #1b1f27; color: #e8ebf0; }
 /* Presenter sees every step; the ones the audience does not see yet are dimmed */
 .presenter .step { opacity: .35; }
 .presenter .step.shown { opacity: 1; }
+/* ---- Phones and small tablets in portrait: reading mode ----
+   A 16:9 slide scaled to a portrait screen is too small to read. Here the slides stack and the
+   page scrolls; zoom shrinks the 1920 px design sizes to phone sizes. Same query as READING in
+   deck.js. Every step is shown, notes stay hidden. */
+@media screen and (orientation: portrait) and (max-width: 900px) {
+  html:has(body:not(.presenter)), body:not(.presenter) { height: auto; overflow: visible; }
+  body:not(.presenter) .deck { position: static; width: auto; height: auto; transform: none !important; }
+  body:not(.presenter) .slide { position: relative; opacity: 1; visibility: visible; transition: none; zoom: .45; margin-bottom: 16px; }
+  body:not(.presenter) .content { position: static; padding: 80px 56px 48px; }
+  body:not(.presenter) .slide.has-qr .content { padding-bottom: 32px; }
+  body:not(.presenter) footer { position: static; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; margin: 0 56px; padding-bottom: 40px; font-size: 30px; }
+  body:not(.presenter) footer span:nth-child(2) { order: 3; flex-basis: 100%; text-align: left; }
+  body:not(.presenter) .step { opacity: 1; }
+  body:not(.presenter) .layout-statement del.step { background-size: 100% .07em; }
+  body:not(.presenter) .notes, body:not(.presenter) .details, body:not(.presenter) .progress { display: none !important; }
+
+  body:not(.presenter) h1, body:not(.presenter) .layout-title h1 { font-size: 88px; }
+  body:not(.presenter) .layout-statement h1, body:not(.presenter) .layout-statement h2 { font-size: 120px; }
+  body:not(.presenter) .layout-statement .logo-heading img { height: 200px; }
+  body:not(.presenter) .title-link { position: static; padding: 0 56px 48px; }
+  body:not(.presenter) .qr { position: static; margin: 0 auto 48px; }
+
+  /* one column instead of side by side */
+  body:not(.presenter) .layout-procon .cols, body:not(.presenter) .layout-cards .cols, body:not(.presenter) .layout-sources .cols,
+  body:not(.presenter) .layout-transparency .cols, body:not(.presenter) .layout-image .content,
+  body:not(.presenter) .layout-diagram .split, body:not(.presenter) .layout-code .split {
+    grid-template-columns: minmax(0, 1fr) !important; grid-auto-flow: row; gap: 48px; }
+  body:not(.presenter) .layout-sources .content > ul { columns: 1; }
+  body:not(.presenter) .layout-diagram pre.mermaid { height: auto; overflow-x: auto; justify-content: flex-start; }
+  body:not(.presenter) .layout-diagram pre.mermaid svg { height: auto; min-width: var(--w, 0); margin: 0 auto; }
+  /* Mermaid measures labels unzoomed (see deck.js); zoomed text runs a bit wider, so let it overflow */
+  body:not(.presenter) .deck.measure .slide { zoom: 1; }
+  body:not(.presenter) pre.mermaid foreignObject { overflow: visible; }
+  body:not(.presenter) .layout-code .split > pre, body:not(.presenter) .algo pre, body:not(.presenter) .layout-table .content { max-height: none; overflow-x: auto; }
+
+  /* timeline runs top to bottom: each dot draws the line down to the next one */
+  body:not(.presenter) .layout-timeline .content > ul { grid-auto-flow: row; }
+  body:not(.presenter) .layout-timeline .content > ul > li { padding: 0 0 0 calc(var(--dot) + 40px); text-align: left; }
+  body:not(.presenter) .layout-timeline .content > ul > li::before { left: 0; transform: none; }
+  body:not(.presenter) .layout-timeline .content > ul > li:not(:last-child)::after { content: ""; position: absolute; top: calc(var(--dot) / 2);
+    left: calc((var(--dot) - var(--line)) / 2); right: auto; width: var(--line); height: calc(100% + var(--gap)); background: var(--rule); }
+  body:not(.presenter) .layout-timeline .content > ul > li:last-child::after { content: none; }
+}
+
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 /* Print / "Save as PDF": one slide per 16:9 page (1920×1080 CSS px), every step revealed, no notes

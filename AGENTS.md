@@ -46,6 +46,8 @@ presenting, build, repo layout, hooks and licenses are there and not repeated he
 - Run `prek run --all-files` before larger commits.
 - PR text: fill in `.github/pull_request_template.md`, it becomes the squash commit body.
   Stack or base notes go in a PR comment, not the PR text.
+- Credit the agent only with a `Co-Authored-By` trailer in each commit. No "Generated with …"
+  lines or other tool notes in commit messages or PR texts.
 - Agent hooks live in `.agents/hooks/` (linked for Claude as `.claude/hooks`).
 - No codespell or other English spell fixer: it corrupts German text.
 - Do not delete files with `rm`; use `git rm` for tracked files, otherwise ask the user.

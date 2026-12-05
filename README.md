@@ -51,6 +51,10 @@ connection needed — it runs in any current browser.
 
 Jump to a slide with its number in the URL, e.g. `eudi-wallet.index.html#5`.
 
+On a touchscreen, swipe left/right or tap the right/left part of the slide to go forward/back.
+Phones in portrait show one slide per screen, with every step revealed: swipe up/down or left/right
+to change slides.
+
 PDF: print the deck (<kbd>Ctrl</kbd>+<kbd>P</kbd>) and save as PDF. Every slide becomes one 16:9 page with
 all steps revealed and without speaker notes; if colored backgrounds are missing, enable "Background graphics".
 

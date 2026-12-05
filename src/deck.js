@@ -1,4 +1,5 @@
 // Slide controller. Runs via double-click (file://): no modules, no fetch.
+// Touch: swipe or tap right/left = next/back. Phones in portrait: slides stack and scroll (reading mode).
 // Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · P reset timer
 //       Shift+E / Shift+G / Shift+D = theme eu / gruene / did (src/<theme>.style.css)
 //       digits + Enter = jump to slide (1 5 Enter -> slide 15), Esc cancels, Backspace deletes a digit
@@ -8,6 +9,9 @@
   const W = 1920, H = 1080;
   const TARGET_MIN = Number(document.body.dataset.duration) || 0; // from "duration" in deck.toml, 0 = no target
   const presenter = new URLSearchParams(location.search).has('presenter');
+  // Reading mode (phones in portrait): slides stack and scroll, see style.css. Same media query there.
+  const READING = matchMedia('screen and (orientation: portrait) and (max-width: 900px)');
+  const reading = () => !presenter && READING.matches;
   const deck = document.querySelector('.deck');
   const slides = [...deck.children];
   const last = slides.length - 1;
@@ -33,9 +37,14 @@
       primaryColor: v('--panel'), primaryTextColor: v('--ink'), primaryBorderColor: v('--accent'), textColor: v('--ink'),
       lineColor: v('--muted'), clusterBkg: v('--bg'), clusterBorder: v('--rule'), edgeLabelBackground: v('--bg') } });
     nodes.forEach(d => { d.removeAttribute('data-processed'); d.textContent = d.dataset.src; });
-    // Mermaid measures labels on screen: render unscaled, or boxes come out too small in small windows
-    [deck, nextDeck].forEach(d => { if (d) d.style.transform = 'none'; });
-    mermaid.run({ nodes }).finally(fitAll);
+    // Mermaid measures labels on screen: render unscaled and unzoomed, or boxes come out too small
+    [deck, nextDeck].forEach(d => { if (d) { d.style.transform = 'none'; d.classList.add('measure'); } });
+    return mermaid.run({ nodes }).finally(() => {
+      [deck, nextDeck].forEach(d => d && d.classList.remove('measure'));
+      // natural width for reading mode: wide diagrams scroll sideways instead of shrinking
+      document.querySelectorAll('pre.mermaid svg').forEach(s => s.style.setProperty('--w', s.viewBox.baseVal.width + 'px'));
+      fitAll();
+    });
   }
 
   const stepsOf = i => (slides[i] ? slides[i].querySelectorAll('.step').length : 0);
@@ -159,9 +168,39 @@
     e.preventDefault();
   });
 
-  addEventListener('hashchange', () => go(parseInt(location.hash.slice(1), 10) - 1 || 0, 0, { nav: false }));
+  // Touch: swipe left/right or tap the right/left part of the screen. Not when zoomed in.
+  // Reading mode: swipe left/right jumps one slide (up/down scrolls, see style.css); taps do nothing,
+  // and a swipe on something that scrolls sideways (code, table, wide diagram) scrolls it instead.
+  let touch = null;
+  addEventListener('touchstart', e => { touch = e.touches.length === 1 ? e.touches[0] : null; }, { passive: true });
+  addEventListener('touchend', e => {
+    const t0 = touch; touch = null;
+    if (!t0 || e.touches.length || (window.visualViewport && visualViewport.scale > 1.01) || e.target.closest('a')) return;
+    const t = e.changedTouches[0], dx = t.clientX - t0.clientX, dy = t.clientY - t0.clientY;
+    const swipe = Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy);
+    if (reading()) {
+      for (let el = e.target; el && el !== document.body; el = el.parentElement) if (el.scrollWidth > el.clientWidth + 1) return;
+      const k = idx + (dx < 0 ? 1 : -1);
+      if (swipe && slides[k]) slides[k].scrollIntoView({ behavior: 'smooth' });
+    }
+    else if (swipe) dx < 0 ? next() : prev();
+    else if (Math.abs(dx) < 10 && Math.abs(dy) < 10) t.clientX > innerWidth / 3 ? next() : prev();
+  });
+
+  // Reading mode: the slide at the middle of the screen is the current one (URL hash, slide after rotating)
+  const toView = () => { if (reading()) slides[idx].scrollIntoView(); };
+  // (the deck is the scroller there, see style.css)
+  deck.addEventListener('scroll', () => {
+    const s = reading() && document.elementFromPoint(innerWidth / 2, innerHeight / 2);
+    const k = s ? slides.indexOf(s.closest('.slide')) : -1;
+    if (k >= 0 && k !== idx) go(k, stepsOf(k), { nav: false });
+  }, { passive: true });
+  READING.addEventListener('change', () => { fitAll(); toView(); });
+
+  addEventListener('hashchange', () => { go(parseInt(location.hash.slice(1), 10) - 1 || 0, 0, { nav: false }); toView(); });
   addEventListener('resize', fitAll);
   fitAll();
   go((parseInt(location.hash.slice(1), 10) || 1) - 1, 0, { nav: false });
-  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { fitAll(); renderDiagrams(); });
+  toView();
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { fitAll(); return renderDiagrams(); }).then(toView);
 })();

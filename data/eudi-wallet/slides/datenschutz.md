@@ -8,8 +8,7 @@ qr: https://github.com/german-national-wallet
 | Wo | Was |
 | --- | --- |
 | Auf dem Handy | Ausweis, Nachweise, Protokoll |
-| Im d‑you‑Backend | Pseudonyme Kennung, Status, Schlüssel, Sperrcode-Hash, Gerätemodell, Versionen; bei Ausweisnutzung Zeit und IP |
-| Beim Dienst | Nur die freigegebenen Angaben, nur für den registrierten Zweck |
+| Im d‑you‑Backend | Pseudonyme Kennung, Status, Sperrcode-Hash, Gerätemodell, Versionen; bei Ausweisnutzung Zeit und IP |
 
 **Keine zentrale Speicherung** von Ausweisdaten, Nachweisen oder Nutzungsverlauf
 
@@ -18,7 +17,8 @@ Note:
 - Als Angaben der Bundesregierung formulieren; Kritik im Kapitel „Was wird kritisiert?“.
 - Keine zentrale Speicherung von Identitäts- und Nachweisdaten, keine Nutzungshistorie.
 - Aber: Verbindungsdaten wie Zeitpunkt und IP-Adresse fallen an.
-- Dienste dürfen Daten nur für den registrierten Zweck nutzen.
+- Beim Dienst: nur freigegebene Angaben (vorige Folie).
+- Brücke: Wie die Schlüssel geschützt sind.
 
 Details:
 Betreiber des d-you-Backends ist Common Codes (Wallet Provider), siehe Kapitel „Wer baut das?“.
@@ -31,7 +31,7 @@ Sperrcode: Laut Architekturdokumentation speichert das d-you-Backend nur einen H
 
 Verbindungsdaten: „Weil der Server bei jeder Nutzung des digitalen Ausweises beteiligt ist, fallen dort technische Verbindungsdaten an, etwa Zeitpunkt, pseudonyme Daten … und die IP-Adresse der Anfrage. Eine Nutzungshistorie wird nicht gespeichert.“ (eudi-wallet.gov.de, Faktencheck, 02.11.2026). Drs. 21/7319 (10b) sagt verkürzt „keine Transaktions- oder Nutzungsdaten“.
 
-Beim Dienst: Antwort zu Frage 9c. Dienste dürfen die Daten nur für den im EUDI-Hub registrierten Zweck verarbeiten; im Übrigen gilt die DSGVO.
+Beim Dienst (nicht mehr auf der Folie, siehe „Nur das Nötige zeigen“): Antwort zu Frage 9c. Dienste dürfen die Daten nur für den im EUDI-Hub registrierten Zweck verarbeiten; im Übrigen gilt die DSGVO.
 
 Aussteller (Antwort zu Frage 10c) verarbeiten nur die Daten, die sie ohnehin haben, z. B. der PID-Provider die Daten aus dem Personalausweis.
 

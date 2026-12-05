@@ -1,6 +1,6 @@
 ---
 layout: diagram
-source: eudi-wallet.gov.de; Drs. 21/7319
+source: eudi-wallet.gov.de; Drs. 21/7319; Architekturdokumentation v0.20.0
 ---
 ## Wie ein Nachweis weitergegeben wird
 
@@ -13,7 +13,7 @@ flowchart TB
 - Der Aussteller signiert den Nachweis
 - Die Wallet zeigt, wer fragt und was
 - Erst nach Zustimmung gehen die Daten direkt an den Dienst
-- Der Dienst prüft die Signatur selbst, ohne Rückfrage beim Aussteller
+- Der Dienst prüft die Signatur mit dem öffentlichen Schlüssel des Ausstellers
 
 Note:
 
@@ -29,7 +29,11 @@ Vor der Anzeige prüft die Wallet, ob die Anfrage zum registrierten Anwendungsfa
 
 Ohne Rückfrage: Laut Drs. 21/7319 (Antwort zu Frage 9) ist jeder Nachweis mit ECDSA signiert. Das erlaubt die Prüfung auf Echtheit, „ohne dass ein ‚Rückruf‘ an den Aussteller (‚Phone Home‘) erforderlich ist“. Der Aussteller erfährt also nicht, wo man den Ausweis vorzeigt.
 
-Ein Besitznachweis (Proof of Possession) zeigt dem Dienst, dass der Nachweis wirklich in diese Wallet ausgestellt wurde. Das soll Diebstahl und Weitergabe verhindern.
+Wie der Dienst prüft (Architekturdokumentation v0.20.0, geprüft 5.12.2026): Der PID-Provider signiert den Ausweis-Nachweis mit seinem privaten Schlüssel (pp_pid_auth_prvk); der Dienst prüft ihn mit dem passenden öffentlichen Schlüssel (pp_pid_auth_pubk), Kapitel 2.2 und 3.2.2, Schritt 040–041. Öffentliche Schlüssel werden laut Kapitel 2.3 „through PKIs, trust lists, or directly“ verteilt; für den PID-Schlüssel nennt die Dokumentation keinen bestimmten Weg, also nicht mehr behaupten.
+
+Selektive Offenlegung trotz Signatur: Formate sind SD-JWT VC und mdoc (ISO/IEC 18013-5). Die Wallet entfernt nicht angefragte Angaben (bei SD-JWT VC die „Disclosures“, bei mdoc die „IssuerSignedItemBytes“), Kapitel 3.2.2, Schritt 018. Die Signatur des Ausstellers bleibt dabei gültig.
+
+Ein Besitznachweis (Proof of Possession) zeigt dem Dienst, dass der Nachweis wirklich in diese Wallet ausgestellt wurde. Das soll Diebstahl und Weitergabe verhindern. Technisch signiert die Wallet dazu eine Zufallszahl des Dienstes (Nonce, im „Key Binding JWT“ bzw. „DeviceAuthentication“); beim Ausweis liegt dieser Schlüssel im d-you-Backend (Remote WSCA), Kapitel 3.2.2.
 
 Vor Ort: Übertragung per QR-Code und Bluetooth, das Handy bleibt in der eigenen Hand (Projektseite). Den Ausweis zeigt man zum Start laut Architekturdokumentation nur online auf demselben Gerät vor („same-device flow“, Kapitel 3.2.2); andere Nachweise auch über ein zweites Gerät (Kapitel 3.3.2).
 

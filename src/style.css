@@ -252,6 +252,9 @@ body.presenter { background: #1b1f27; color: #e8ebf0; }
 .pv-next.end::after { content: "Ende"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 28px; opacity: .6; }
 .pv-notes { overflow: auto; font-size: 24px; line-height: 1.45; background: #262b35; padding: 16px 24px; }
 .pv-notes .none { opacity: .5; }
+body.black:not(.presenter)::after { content: ""; position: fixed; inset: 0; z-index: 100; background: #000; cursor: none; }
+.presenter.black .pv-cur .deck { opacity: .3; }
+.presenter.black .pv-cur::after { content: "Publikum sieht: schwarz (B)"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 28px; font-weight: 700; }
 /* Bullets in notes: the global list reset hides them, so wrapped points would run together */
 .notes ul, .pv-notes ul { list-style: disc; padding-left: 1.2em; }
 .pv-notes strong { color: #9db8ff; }

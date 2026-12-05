@@ -1,6 +1,6 @@
 // Slide controller. Runs via double-click (file://): no modules, no fetch.
 // Touch: swipe or tap right/left = next/back. Phones in portrait: slides stack and scroll (reading mode).
-// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer · Z time per slide
+// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer · Z time per slide · B or . black screen
 //       Shift+E / Shift+G / Shift+D = theme eu / gruene / did (src/<theme>.style.css)
 //       digits + Enter = jump to slide (1 5 Enter -> slide 15), Esc cancels, Backspace deletes a digit
 // On-screen labels stay German: they are part of the talk.
@@ -101,6 +101,11 @@
     if (presenter) tick();
     if (!remote && other && !other.closed) other.postMessage({ noSlideTime: off }, '*');
   }
+  // Black screen (B or ., the "blank" button of most clickers): the audience sees black, the presenter view goes on
+  function setBlack(on, remote) {
+    document.body.classList.toggle('black', on);
+    if (!remote && other && !other.closed) other.postMessage({ black: on }, '*');
+  }
   const resetTimer = () => setTimer({ acc: 0, since: null });
   const toggleTimer = () => setTimer(timer.since === null ? { acc: timer.acc, since: Date.now() } : { acc: elapsed(), since: null });
 
@@ -159,7 +164,7 @@
     document.title = 'Referentenansicht – ' + document.title;
     document.body.insertAdjacentHTML('afterbegin',
       '<div class="pv"><div class="pv-bar"><span class="pv-time"></span><span class="pv-end"></span>' +
-      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie</span>' +
+      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie · B schwarz</span>' +
       `<div class="pv-chapters">${chapterBar()}<i class="pv-plan" title="laut Zeit"></i><i class="pv-here" title="aktuelle Folie"></i></div></div>` +
       '<div class="pv-cur"><div class="pv-label"><span></span><span class="pv-st"></span></div></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
     document.querySelector('.pv-cur').append(deck);
@@ -186,9 +191,10 @@
     if (m.theme) setTheme(m.theme, true);
     if (m.timer) setTimer(m.timer, true);
     if ('noSlideTime' in m) setSlideTime(m.noSlideTime, true);
+    if ('black' in m) setBlack(m.black, true);
     if (m.hello) {
       other = e.source;
-      other.postMessage({ idx, step, timer, noSlideTime: document.body.classList.contains('no-slide-time'), theme: document.documentElement.dataset.theme }, '*');
+      other.postMessage({ idx, step, timer, noSlideTime: document.body.classList.contains('no-slide-time'), black: document.body.classList.contains('black'), theme: document.documentElement.dataset.theme }, '*');
     }
     else if ('idx' in m) go(m.idx, m.step, { remote: true });
   });
@@ -224,6 +230,7 @@
     else if (k === 't') toggleTimer();
     else if (k === 'p') resetTimer();
     else if (k === 'z') setSlideTime(!document.body.classList.contains('no-slide-time'));
+    else if (k === 'b' || k === '.') setBlack(!document.body.classList.contains('black'));
     else return;
     e.preventDefault();
   });

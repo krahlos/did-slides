@@ -266,6 +266,11 @@
   READING.addEventListener('change', () => { fitAll(); toView(); });
 
   addEventListener('hashchange', () => { go(parseInt(location.hash.slice(1), 10) - 1 || 0, 0); toView(); });
+  // Keep the screen on during the talk, e.g. a long discussion on one slide (Screen Wake Lock API; skipped where
+  // unsupported). The browser drops the lock when the window is hidden, so ask again when it is visible.
+  const wake = () => { if (navigator.wakeLock && document.visibilityState === 'visible') navigator.wakeLock.request('screen').catch(() => {}); };
+  wake();
+  document.addEventListener('visibilitychange', wake);
   addEventListener('resize', fitAll);
   fitAll();
   go((parseInt(location.hash.slice(1), 10) || 1) - 1, 0, { remote: true }); // presenter: wait for the slides window's position

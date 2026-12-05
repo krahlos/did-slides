@@ -189,12 +189,12 @@
 
   // Reading mode: the slide at the middle of the screen is the current one (URL hash, slide after rotating)
   const toView = () => { if (reading()) slides[idx].scrollIntoView(); };
-  if (!presenter && window.IntersectionObserver) {
-    const io = new IntersectionObserver(es => es.forEach(en => {
-      if (en.isIntersecting && reading()) { const k = slides.indexOf(en.target); go(k, stepsOf(k), { nav: false }); }
-    }), { rootMargin: '-50% 0px -50% 0px' });
-    slides.forEach(s => io.observe(s));
-  }
+  // (the deck is the scroller there, see style.css)
+  deck.addEventListener('scroll', () => {
+    const s = reading() && document.elementFromPoint(innerWidth / 2, innerHeight / 2);
+    const k = s ? slides.indexOf(s.closest('.slide')) : -1;
+    if (k >= 0 && k !== idx) go(k, stepsOf(k), { nav: false });
+  }, { passive: true });
   READING.addEventListener('change', () => { fitAll(); toView(); });
 
   addEventListener('hashchange', () => { go(parseInt(location.hash.slice(1), 10) - 1 || 0, 0, { nav: false }); toView(); });

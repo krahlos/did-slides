@@ -249,15 +249,16 @@ body.presenter { background: #1b1f27; color: #e8ebf0; }
 .presenter .step.shown { opacity: 1; }
 /* ---- Phones and small tablets in portrait: reading mode ----
    A 16:9 slide scaled to a portrait screen is too small to read. Here every slide fills the
-   screen, the slides stack and the page snaps from slide to slide when it scrolls; zoom shrinks
+   screen, the slides stack and the deck snaps from slide to slide when it scrolls; zoom shrinks
    the 1920 px design sizes to phone sizes. Same query as READING in deck.js. Every step is
    shown, notes stay hidden. */
 @media screen and (orientation: portrait) and (max-width: 900px) {
-  html:has(body:not(.presenter)), body:not(.presenter) { height: auto; overflow: visible; }
-  html:has(body:not(.presenter)) { scroll-snap-type: y mandatory; }
-  body:not(.presenter) .deck { position: static; width: auto; height: auto; transform: none !important; }
+  /* The deck, not the page, scrolls: a fixed box is always exactly the visible screen, also while
+     the browser bars come and go, so one slide fills it and the next one never peeks in. */
+  body:not(.presenter) .deck { position: fixed; inset: 0; width: auto; height: auto; transform: none !important;
+    overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior-y: contain; }
   body:not(.presenter) .slide { position: relative; opacity: 1; visibility: visible; transition: none; display: flex; flex-direction: column;
-    min-height: 100vh; min-height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; }
+    min-height: 100%; scroll-snap-align: start; scroll-snap-stop: always; }
   body:not(.presenter) .slide > * { zoom: .45; }
   body:not(.presenter) .content { position: static; flex: 1 0 auto; padding: 80px 56px 48px; }
   body:not(.presenter) .layout-title { border-left-width: 14px; }

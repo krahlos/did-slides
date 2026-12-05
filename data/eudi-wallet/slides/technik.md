@@ -7,17 +7,14 @@ source: Architekturdokumentation v0.20.0; Drs. 21/7319; eudi-wallet.gov.de (FAQ)
 | | Android | iOS |
 | --- | --- | --- |
 | System | Android ab 14 | iOS ab 26.4 |
-| Schlüsselspeicher | TEE[^tee] oder StrongBox[^sb] | Secure Enclave[^se] |
 | Außerdem | NFC, Internet, Bildschirmsperre | NFC, Internet, Bildschirmsperre |
 
 **GrapheneOS, /e/OS, LineageOS**: zum Start nicht unterstützt, Unterstützung wird geprüft
 
-[^tee]: Trusted Execution Environment: abgeschotteter Bereich im Prozessor
-[^sb]: Eigener Sicherheitschip in manchen Android-Handys
-[^se]: Sicherheitschip in iPhones
 
 Note:
 
+- Schlüsselspeicher (TEE, StrongBox, Secure Enclave) nicht mehr auf der Folie, siehe „Wo die Schlüssel liegen und wie sie geschützt sind“.
 - Mindestens Android 14 bzw. iOS 26.4, NFC nötig.
 - Kein Google- oder Apple-Konto, keine Play Integrity API.
 - GrapheneOS und andere alternative Systeme zum Start nicht unterstützt; „wird geprüft“, kein Termin.

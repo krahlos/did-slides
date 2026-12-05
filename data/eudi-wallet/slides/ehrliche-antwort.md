@@ -5,7 +5,7 @@ source: Einordnung nach eudi-wallet.gov.de, d-you.gov.de und Drs. 21/7319
 ---
 ## Der Nutzen wächst mit
 
-Zum Start ersetzt d-you vor allem Foto-Upload und Video‑Ident. Was dazukommt, hängt davon ab, wer mitmacht.
+Zum Start ersetzt d-you vor allem Foto-Upload und Video‑Ident. Anders als beim Online-Ausweis hält man die Karte nur einmal ans Handy. Was dazukommt, hängt davon ab, wer mitmacht.
 
 Note:
 - Den Ausweis liest man einmal ein, statt ihn jedes Mal ans Handy zu halten.

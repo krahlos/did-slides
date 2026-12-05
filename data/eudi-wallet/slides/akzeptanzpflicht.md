@@ -6,8 +6,10 @@ logos: EU
 ## Wer die Wallet akzeptieren muss
 
 - **Behörden**, die online identifizieren
-- **Private mit starker Authentifizierung**: Banken, Energie, Telekommunikation, Verkehr – ab Ende 2027
+- **Private mit starker Authentifizierung**[^sca]: Banken, Energie, Telekommunikation, Verkehr – ab Ende 2027
 - **Sehr große Online-Plattformen**
+
+[^sca]: Firmen, die per Gesetz oder Vertrag eine besonders sichere Anmeldung verlangen, z. B. Online-Banking
 
 Note:
 - Private: spätestens ab 24.12.2027; nicht Kleinst- und Kleinunternehmen.

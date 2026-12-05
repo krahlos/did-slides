@@ -5,7 +5,7 @@ source: HS Zittau/Görlitz; Drs. 21/7319; VO (EU) 2024/1183, Art. 5f; DVO (EU) 2
 ---
 ## Was danach kommen soll
 
-- **Q1/2027** Studierendenausweis, KfW
+- **Q1/2027** Studierendenausweis, KfW (Förderbank)
 - **Q2/2027** erste Nachweise aus Behördenregistern
 - **Sommer 2027** Sparkassen: d-you auch in der Filiale
 - **24.12.2027** Annahmepflicht für Banken, Energie, Telekom u. a.

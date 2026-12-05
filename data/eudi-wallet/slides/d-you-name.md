@@ -6,7 +6,7 @@ logo: d-you
 ---
 ## d-you
 
-Start geplant: 2. Januar 2027, Android und iOS
+die deutsche EUDI-Wallet. Start geplant: 2. Januar 2027, Android und iOS
 
 Note:
 

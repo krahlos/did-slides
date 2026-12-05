@@ -9,7 +9,7 @@ source: Drs. 21/7319; openCoDE; SPRIND; BGBl. 2025 I Nr. 131; Bundestag; Bundesr
 - **04/2024** SPRIND-Wettbewerb für Prototypen
 - **05/2025** Neues Digitalministerium (BMDS)
 - **09/2026** Name „d-you“, rund 40 Partner
-- **10/2026** Bundestag beschließt das DIdG
+- **10/2026** Bundestag beschließt das Wallet-Gesetz (DIdG)
 - **01/2027** Geplanter Start
 
 Note:

@@ -4,14 +4,15 @@ source: Drs. 21/7319; eudi-wallet.gov.de
 ---
 ## Wer prüft die Sicherheit?
 
-- **BSI**: Sicherheitseinschätzung nach TR-03189 und TR-03107 zum Start
+- **BSI**: zum Start eine Sicherheitseinschätzung nach seinen Richtlinien
 - **Beschleunigte Zertifizierung** für App und Schlüsseldienst angestrebt
-- **Volle Zertifizierung** nach TR-03189 erst mit allen Funktionen
-- **Code-Audit** nach OWASP und **offener Quellcode**
-- **Bug-Bounty** seit Mitte September 2026, bis 40.000 US-Dollar
+- **Volle Zertifizierung** erst mit allen Funktionen
+- **Prüfung des Codes** und **offener Quellcode**
+- **Prämien für gefundene Lücken** (Bug-Bounty) seit Mitte September 2026, bis 40.000 US-Dollar
 
 Note:
 
+- Auf der Folie vereinfacht: Richtlinien = TR‑03189 und TR‑03107; Code-Prüfung nach OWASP.
 - Zum Go-Live Anfang Januar 2027: Sicherheitseinschätzungen nach TR‑03189 und TR‑03107; Zertifizierung erst später.
 - Bug-Bounty über HackerOne, bis 40.000 US-Dollar.
 - Quellcode offen auf GitHub, Architektur auf openCoDE.

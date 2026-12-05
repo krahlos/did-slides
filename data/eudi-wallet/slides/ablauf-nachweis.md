@@ -10,7 +10,7 @@ flowchart TB
   b -->|nur freigegebene Angaben| c["<b>Dienst</b><br>z. B. Bank"]
 ```
 
-- Der Aussteller signiert den Nachweis
+- Der Aussteller signiert den Nachweis, wie ein Siegel: Jeder kann es prüfen, nur der Aussteller kann es setzen
 - Die Wallet zeigt, wer fragt und was
 - Erst nach Zustimmung gehen die Daten direkt an den Dienst
 - Der Dienst prüft die Signatur mit dem öffentlichen Schlüssel des Ausstellers

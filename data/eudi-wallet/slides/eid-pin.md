@@ -6,7 +6,7 @@ source: Architekturdokumentation (openCoDE); eudi-wallet.gov.de/faq; d-you.gov.d
 ---
 ## die eigene eID‑PIN?
 
-Ohne sie geht der digitale Ausweis nicht – wer sie nicht kennt, sollte sie jetzt besorgen.
+Ohne sie geht der digitale Ausweis nicht – wer sie nicht kennt, sollte sie jetzt besorgen: Rücksetzbrief online oder beim Bürgeramt.
 
 Note:
 

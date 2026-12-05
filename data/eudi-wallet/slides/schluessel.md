@@ -3,11 +3,11 @@ layout: default
 source: Architekturdokumentation (openCoDE), v0.20.0
 qr: https://bmi.usercontent.opencode.de/eudi-wallet/wallet-development-documentation-public/latest/
 ---
-## Wo die Schlüssel liegen
+## Wo die Schlüssel liegen und wie sie geschützt sind
 
 - **Im Handy**: Geräteschlüssel im Sicherheitschip[^chip]
-- **Im d‑you‑Backend**: Ausweis-Schlüssel in HSM[^hsm]
-- **Zwei Faktoren**: Handy und 6-stellige PIN
+- **Auf dem d‑you‑Server**: Ausweis-Schlüssel in HSM[^hsm]
+- **Zwei Faktoren**: Handy und 6-stellige Wallet-PIN
 - **Fehlversuche zählt der Server**
 
 [^chip]: Eigener, abgeschotteter Bereich im Handy-Prozessor (TEE, StrongBox, Secure Enclave)
@@ -17,6 +17,7 @@ Note:
 
 - Zwei Faktoren bei jeder Vorlage des Ausweises: Schlüssel im Sicherheitschip (Besitz) und Wallet-PIN (Wissen).
 - Den Fehlversuchszähler führt der Server: Handy auslesen hilft nicht beim PIN-Raten.
+- Warum auf dem Server? Die Dokumentation nennt keinen ausdrücklichen Grund; nicht spekulieren (Details).
 - Brücke: Geräteprüfung und Sperre betroffener Wallets.
 
 Details:
@@ -31,6 +32,8 @@ HSM: Cluster aus zertifizierten Standard-HSM mit gemeinsamem Hauptschlüssel. Di
 Zwei Faktoren: Besitz = Schlüssel im Sicherheitschip; Wissen = Wallet-PIN. Aus der PIN leitet die App bei jeder Eingabe einen Schlüssel ab und speichert ihn nicht. Das Handy hält keine Daten, mit denen man PIN-Versuche prüfen könnte, und den Fehlversuchszähler führt der Server. Deshalb hilft es nicht, das Handy auszulesen, um die PIN zu erraten (Kapitel 5, „Protection of the Knowledge Factor“).
 
 Pseudonym: „The RWSCA neither learns nor stores the name or any other personal attributes of the user“ (Kapitel 5). Verbindungsdaten wie Zeitpunkt und IP-Adresse stehen auf der Folie „Was wo gespeichert wird“.
+
+Warum der Ausweis-Schlüssel auf dem Server liegt: Die Architekturdokumentation v0.20.0 begründet das nicht ausdrücklich (geprüft 5.12.2026). Belegt ist nur: Der Ausweis setzt die höchste Schutzstufe für Schlüsselspeicher und Nutzerprüfung voraus (Wert „iso_18045_high“ in der Wallet Trust Evidence, Kapitel 5), und die Architektur heißt „Signed Credential with Cloud Support“ (Kapitel 1). Nicht behaupten, Handys seien dafür zu unsicher.
 
 Geräteprüfung: Ein Dienst im d-you-Backend (MDVM) prüft das Handy bei der Anmeldung auf bekannte Schwachstellen. Bei bekannten Lücken einer Geräteklasse kann Common Codes als Wallet Provider (Rolle „Mobile Security Analyst“, Kapitel 2.1) die betroffenen Wallets sperren (Kapitel 3.1.3 und 6). Brücke zur nächsten Folie.
 

@@ -7,7 +7,7 @@ source: BMDS-PM 53/2026; d-you.gov.de; A-Trust; Deutsche Post; Drs. 21/7319; Com
 
 - **Postident**: Firmen, die Postident nutzen, können d-you als Verfahren freischalten
 - **Krankenkassen**: Anmeldung bei der Gesundheits-ID, z. B. Techniker
-- **A-Trust**: qualifizierte Signatur, für begrenzte Zeit kostenlos
+- **A-Trust**: rechtsgültig digital unterschreiben, für begrenzte Zeit kostenlos
 - **Vodafone**: SIM-Karte kaufen; **E.ON**: verifizierte Daten nutzen
 
 Note:

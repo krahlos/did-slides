@@ -15,7 +15,7 @@ source: Architekturdokumentation (openCoDE); eudi-wallet.gov.de; d-you.gov.de/fa
 
 - Ausweis einmal in die App einlesen
 - Die App zeigt, wer fragt und was
-- Mit PIN freigeben, nur die angefragten Angaben
+- Mit Wallet-PIN freigeben, nur die angefragten Angaben
 
 Note:
 

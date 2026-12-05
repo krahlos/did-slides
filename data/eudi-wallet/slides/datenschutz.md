@@ -7,8 +7,8 @@ qr: https://github.com/german-national-wallet
 
 | Wo | Was |
 | --- | --- |
-| Auf dem Handy | Ausweis, Nachweise, Protokoll |
-| Im d‑you‑Backend | Pseudonyme Kennung, Status, Sperrcode-Hash, Gerätemodell, Versionen; bei Ausweisnutzung Zeit und IP |
+| Handy | Ausweis, Nachweise, Protokoll |
+| d‑you‑Server | Pseudonyme Kennung, Status, Prüfsumme des Sperrcodes, Gerätemodell, Versionen; bei Ausweisnutzung Zeit und IP-Adresse |
 
 **Keine zentrale Speicherung** von Ausweisdaten, Nachweisen oder Nutzungsverlauf
 
@@ -17,6 +17,7 @@ Note:
 - Als Angaben der Bundesregierung formulieren; Kritik im Kapitel „Was wird kritisiert?“.
 - Keine zentrale Speicherung von Identitäts- und Nachweisdaten, keine Nutzungshistorie.
 - Aber: Verbindungsdaten wie Zeitpunkt und IP-Adresse fallen an.
+- Frage „Sieht der Server, wo ich mich ausweise?“: Der Schlüsseldienst unterschreibt nur eine Prüfsumme und kennt den Inhalt nicht (Details).
 - Beim Dienst: nur freigegebene Angaben (vorige Folie).
 - Brücke: Wie die Schlüssel geschützt sind.
 
@@ -36,5 +37,7 @@ Beim Dienst (nicht mehr auf der Folie, siehe „Nur das Nötige zeigen“): Antw
 Aussteller (Antwort zu Frage 10c) verarbeiten nur die Daten, die sie ohnehin haben, z. B. der PID-Provider die Daten aus dem Personalausweis.
 
 QR-Code: Quellcode von d-you auf GitHub (Apps unter EUPL-1.2, Bibliotheken und Backend unter Apache-2.0, geprüft 29.11.2026). Die Architektur steht offen auf openCoDE: https://bmi.usercontent.opencode.de/eudi-wallet/wallet-development-documentation-public/latest/
+
+Sieht der Server den Dienst? Beim Vorzeigen des Ausweises schickt die App dem Schlüsseldienst (Remote WSCA) nur eine Prüfsumme; er signiert sie „without knowing the payload“ (Architekturdokumentation v0.20.0, 3.2.2, Schritt 020–026). Er „learns nothing about the user and the use of its keys beyond what the authentication requires“ (Kapitel 5). Geprüft 5.12.2026. Nicht auf alle Server von d-you verallgemeinern: Zeit und IP-Adresse fallen trotzdem an (Faktencheck).
 
 Aufbewahrungs- und Löschfristen werden laut Antwort noch in den Betriebskonzepten und der Datenschutz-Folgenabschätzung festgelegt.

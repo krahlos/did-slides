@@ -5,8 +5,8 @@ logos: EU
 ---
 ## Was in der Wallet liegen soll
 
-- **Identität (PID)**: abgeleitet aus dem staatlichen Ausweis
-- **Nachweise (EAA)**: z. B. Führerschein, Zeugnisse, Berechtigungen
+- **Identität**: abgeleitet aus dem staatlichen Ausweis
+- **Nachweise**: z. B. Führerschein, Zeugnisse, Berechtigungen
 - **Unterschrift**: qualifizierte elektronische Signatur, für Private kostenlos
 
 Note:

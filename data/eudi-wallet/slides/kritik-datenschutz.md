@@ -6,13 +6,13 @@ source: netzpolitik.org; vzbv; heise; Bundestag; Drs. 21/7319; Drs. 21/8625
 
 ### Kritik
 
-- Signierte Daten bleiben lange als echt nachweisbar, wertvoll für Datenhandel
+- Signierte Daten bleiben auch beim Dienst lange als echt nachweisbar, wertvoll für Datenhandel
 - Zum Start keine Pseudonyme und kein Zero-Knowledge-Altersnachweis
 - Niemand prüft vorab, ob die abgefragten Daten nötig sind
 
 ### Regierung / Projekt
 
-- Signierte Daten schützen besser vor Beobachtung; das BSI hat zugestimmt
+- Die Alternative würde den Aussteller bei jeder Nutzung einbinden; das BSI hat zugestimmt
 - Die EU-Vorgaben fehlen noch; Nachlieferung Schritt für Schritt
 - Eine Prüfung, ob Daten nötig sind, sieht das EU-Recht nicht vor
 

@@ -11,7 +11,7 @@ source: heise online; Drs. 21/7319; Drs. 21/8625
 
 ### Regierung / Projekt
 
-- Kein Google- oder Apple-Konto nötig, keine Play Integrity
+- Kein Google- oder Apple-Konto nötig, keine Prüfung über Googles Play Integrity
 - Alternative App-Stores „angestrebt“
 
 Note:

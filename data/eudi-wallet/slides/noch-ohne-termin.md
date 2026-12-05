@@ -1,15 +1,15 @@
 ---
 layout: default
-source: Drs. 21/7319; VO (EU) 2024/1183, Art. 5a, 5b, 5f; VO (EU) Nr. 910/2014, Art. 25; d-you.gov.de; Bundestag, 15.10.2026; BGB §§ 126, 126a, 623, 766
+source: Drs. 21/7319; VO (EU) 2024/1183; d-you.gov.de; BGB
 ---
 ## Noch ohne Termin
 
-- **Mit Pseudonym anmelden**: Facebook und Co. dürften es nicht ablehnen, Eurosky u. a. freiwillig
-- **Alter per Zero-Knowledge-Proof** (zum Start: selektive Offenlegung)
-- **Digital unterschreiben**: qualifizierte Signatur, rechtlich gültig wie eine handschriftliche
-- **Zahlungen freigeben**: Ob und bei welchen Banken, ist noch offen
-- **Von Handy zu Handy**: Nachweise direkt mit einer anderen Person austauschen
-- **Im EU-Ausland ausweisen**, sobald Behörden und Firmen dort EU-Wallets annehmen
+- **Mit Pseudonym anmelden**, z. B. bei sozialen Netzwerken
+- **Alter per Zero-Knowledge-Proof**, ohne signierte Daten
+- **Direkt in d-you unterschreiben** (zum Start nur über Partner)
+- **Zahlungen freigeben**
+- **Von Handy zu Handy** Nachweise austauschen
+- **Im EU-Ausland ausweisen**
 
 Note:
 

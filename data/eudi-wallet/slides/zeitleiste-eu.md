@@ -6,10 +6,10 @@ source: EP Legislative Train; EUR-Lex; EU-Kommission
 ## Europa
 
 - **06/2021** Kommission legt den Vorschlag vor
-- **06/2023** Politische Einigung im Trilog
+- **06/2023** Einigung von Parlament, Rat und Kommission
 - **05/2024** Verordnung tritt in Kraft
-- **11/2024** Technische Durchführungsrechtsakte
-- **12/2026** Frist für die Mitgliedstaaten
+- **11/2024** Erste technische Regeln (Durchführungsrechtsakte)
+- **12/2026** Frist: Wallets müssen bereitstehen
 
 Note:
 - Vorschlag 03.06.2021, Inkrafttreten 20.05.2024.

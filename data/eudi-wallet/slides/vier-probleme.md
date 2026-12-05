@@ -8,7 +8,7 @@ logos: EU
 1. **Ausweise enden an der Grenze**: nationale eIDs funktionieren kaum EU-weit
 2. **Nur Identität, keine Nachweise**: Führerschein, Zeugnis, Alter – meist Papier, Foto oder Scan
 3. **Zu viele Daten**: Wer per Foto sein Alter zeigt, zeigt auch Name, Adresse, Ausweisnummer
-4. **Big Tech am Login**: Anmelden über große soziale Netzwerke
+4. **Login über große Plattformen**: Die Knöpfe „Anmelden mit …“ der großen sozialen Netzwerke stärken deren Marktmacht
 
 Note:
 - eIDAS 2014: keine Pflicht zur eID; nur 59 % der EU-Bevölkerung mit notifizierter eID.

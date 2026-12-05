@@ -1,6 +1,6 @@
 // Slide controller. Runs via double-click (file://): no modules, no fetch.
 // Touch: swipe or tap right/left = next/back. Phones in portrait: slides stack and scroll (reading mode).
-// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer
+// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer · Z time per slide
 //       Shift+E / Shift+G / Shift+D = theme eu / gruene / did (src/<theme>.style.css)
 //       digits + Enter = jump to slide (1 5 Enter -> slide 15), Esc cancels, Backspace deletes a digit
 // On-screen labels stay German: they are part of the talk.
@@ -56,6 +56,7 @@
   let timer = { acc: 0, since: null };
   const idle = () => timer.acc === 0 && timer.since === null;
   const elapsed = () => timer.acc + (timer.since === null ? 0 : Date.now() - timer.since);
+  let slideStart = 0; // elapsed() when the current slide was entered: time per slide, paused with the timer
 
   function show(d, i, st) {
     [...d.children].forEach((s, k) => {
@@ -66,13 +67,16 @@
 
   function fit(d) {
     const r = d.parentElement.getBoundingClientRect();
-    const s = Math.min(r.width / W, r.height / H);
-    d.style.transform = `translate(${(r.width - W * s) / 2}px, ${(r.height - H * s) / 2}px) scale(${s})`;
+    const top = presenter ? 26 : -1; // presenter: both slides at the top, below their labels, level
+    const s = Math.min(r.width / W, (r.height - Math.max(0, top)) / H);
+    d.style.transform = `translate(${(r.width - W * s) / 2}px, ${top < 0 ? (r.height - H * s) / 2 : top}px) scale(${s})`;
   }
   const fitAll = () => { fit(deck); if (nextDeck) fit(nextDeck); };
 
   function go(i, st, { remote = false } = {}) {
+    const from = idx;
     idx = Math.max(0, Math.min(last, i));
+    if (idx !== from) slideStart = elapsed();
     step = Math.max(0, Math.min(stepsOf(idx), st));
     show(deck, idx, step);
     document.querySelector('.progress span').style.width = `${(idx / Math.max(1, last)) * 100}%`;
@@ -88,8 +92,14 @@
   const prev = () => { if (step > 0) go(idx, step - 1); else if (idx > 0) go(idx - 1, stepsOf(idx - 1)); };
   function setTimer(t, remote) {
     timer = t;
+    if (idle()) slideStart = 0;
     if (presenter) tick();
     if (!remote && other && !other.closed) other.postMessage({ timer }, '*');
+  }
+  function setSlideTime(off, remote) { // opt-out: Z hides the time per slide, mirrored to the other window
+    document.body.classList.toggle('no-slide-time', off);
+    if (presenter) tick();
+    if (!remote && other && !other.closed) other.postMessage({ noSlideTime: off }, '*');
   }
   const resetTimer = () => setTimer({ acc: 0, since: null });
   const toggleTimer = () => setTimer(timer.since === null ? { acc: timer.acc, since: Date.now() } : { acc: elapsed(), since: null });
@@ -102,9 +112,10 @@
     const n = slides[idx].querySelector('.notes'), d = slides[idx].querySelector('.details');
     document.querySelector('.pv-notes').innerHTML = (n ? n.innerHTML : '<p class="none">Keine Notizen</p>') +
       (d && document.body.classList.contains('show-details') ? `<div class="pv-details">${d.innerHTML}</div>` : '');
-    document.querySelector('.pv-count').textContent = `Folie ${idx + 1} / ${slides.length}` +
-      (stepsOf(idx) ? ` · Schritt ${step} / ${stepsOf(idx)}` : '');
+    slideLabel = `Folie ${idx + 1} / ${slides.length}` + (stepsOf(idx) ? ` · Schritt ${step} / ${stepsOf(idx)}` : '');
+    tick();
   }
+  let slideLabel = '';
   function tick() {
     const sec = Math.floor(elapsed() / 1000);
     const mm = s => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
@@ -112,15 +123,21 @@
     const paused = timer.since === null && !idle();
     el.textContent = (paused ? '⏸ ' : '') + (TARGET_MIN ? `${mm(sec)} / ${mm(TARGET_MIN * 60)}` : mm(sec));
     el.classList.toggle('paused', paused);
+    const SLIDE_MAX = 120; // ponytail: rule of thumb, 2 min per slide; a deck.toml key if a talk needs another value
+    const onSlide = Math.floor((elapsed() - slideStart) / 1000);
+    document.querySelector('.pv-label').firstChild.textContent = slideLabel;
+    const st = document.querySelector('.pv-st'); // time on this slide, orange after 2 min
+    st.textContent = document.body.classList.contains('no-slide-time') ? '' : ` · ${mm(onSlide)} / ${mm(SLIDE_MAX)}`;
+    st.classList.toggle('slow', onSlide > SLIDE_MAX);
     el.classList.toggle('over', TARGET_MIN > 0 && sec > TARGET_MIN * 60);
   }
   if (presenter) {
     document.body.classList.add('presenter');
     document.title = 'Referentenansicht – ' + document.title;
     document.body.insertAdjacentHTML('afterbegin',
-      '<div class="pv"><div class="pv-bar"><span class="pv-time"></span><span class="pv-count"></span>' +
-      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück</span></div>' +
-      '<div class="pv-cur"></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
+      '<div class="pv"><div class="pv-bar"><span class="pv-time"></span>' +
+      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie</span></div>' +
+      '<div class="pv-cur"><div class="pv-label"><span></span><span class="pv-st"></span></div></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
     document.querySelector('.pv-cur').append(deck);
     document.querySelector('.pv-time').addEventListener('click', toggleTimer);
     nextDeck = deck.cloneNode(true);
@@ -143,9 +160,10 @@
     const m = e.data || {};
     if (m.theme) setTheme(m.theme, true);
     if (m.timer) setTimer(m.timer, true);
+    if ('noSlideTime' in m) setSlideTime(m.noSlideTime, true);
     if (m.hello) {
       other = e.source;
-      other.postMessage({ idx, step, timer, theme: document.documentElement.dataset.theme }, '*');
+      other.postMessage({ idx, step, timer, noSlideTime: document.body.classList.contains('no-slide-time'), theme: document.documentElement.dataset.theme }, '*');
     }
     else if ('idx' in m) go(m.idx, m.step, { remote: true });
   });
@@ -180,6 +198,7 @@
     else if (k === 'f') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
     else if (k === 't') toggleTimer();
     else if (k === 'p') resetTimer();
+    else if (k === 'z') setSlideTime(!document.body.classList.contains('no-slide-time'));
     else return;
     e.preventDefault();
   });

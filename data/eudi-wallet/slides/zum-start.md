@@ -7,8 +7,10 @@ source: BMDS-PM 53/2026; d-you.gov.de; A-Trust; Deutsche Post; Drs. 21/7319; Com
 
 - **Postident**: Firmen, die Postident nutzen, können d-you als Verfahren freischalten
 - **Krankenkassen**: Anmeldung bei der Gesundheits-ID, z. B. Techniker
-- **A-Trust**: rechtsgültig digital unterschreiben, für begrenzte Zeit kostenlos
+- **Digital unterschreiben**: über d-you ausweisen, dann beim Signaturanbieter A-Trust[^atrust] unterschreiben, für begrenzte Zeit kostenlos
 - **Vodafone**: SIM-Karte kaufen; **E.ON**: verifizierte Daten nutzen
+
+[^atrust]: Österreichischer Anbieter für qualifizierte Signaturen, u. a. Handy-Signatur in Österreich
 
 Note:
 
@@ -29,7 +31,7 @@ Was öffentlich bekannt ist:
 - Volks- und Raiffeisenbanken: zuerst Onboarding und Kontoeröffnung; Anwendungen über den IT-Dienstleister Atruvia gehen „im zweiten Quartal 2027 produktiv“ (ebd.). Konto eröffnen generell: „Ja, sobald d-you dafür zertifiziert ist“ (d-you.gov.de/faq).
 - Deutsche Post: EUDI-Wallet als weiteres Verfahren im Postident-Portfolio, Bestandskunden aktivieren es über die bestehende Schnittstelle (deutschepost.de, Postident für Geschäftskunden). Das ist der indirekte Hebel: d-you geht überall dort, wo eine Firma Postident nutzt und das Verfahren freischaltet.
 - Krankenkassen: PID als zusätzliches Identifizierungsmittel für die Gesundheits-ID ab Start (Drs. 21/7319). Die Techniker Krankenkasse steht auf der Partnerseite: „Identität als versicherte Person verifizieren“ (d-you.gov.de/funktionen). Wofür die Gesundheits-ID genutzt wird (z. B. ePA, E-Rezept), steht nicht in diesen Quellen.
-- A-Trust: „für einen begrenzten Zeitraum“ kostenlose QES nach Identifikation über d-you (A-Trust-PM, 10.09.2026).
+- A-Trust: österreichischer qualifizierter Vertrauensdiensteanbieter (A-Trust GmbH, Wien; deutsche Tochter in Mönchengladbach), Produkte u. a. Handy-Signatur und ID Austria (Impressum a-trust.at, geprüft 5.12.2026). „für einen begrenzten Zeitraum“ kostenlose QES nach Identifikation über d-you (A-Trust-PM, 10.09.2026).
 - Rentenversicherung: arbeitet an der A1-Bescheinigung in der Wallet; Login im Kundenportal „angedacht“, kein Termin (DRV-Meldung vom 10.09.2026).
 - KfW: „Meine KfW“ ab Q1/2027, siehe nächste Folie.
 

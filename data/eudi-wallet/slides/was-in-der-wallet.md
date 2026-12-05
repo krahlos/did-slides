@@ -1,13 +1,13 @@
 ---
 layout: default
-source: VO (EU) 2024/1183, ErwG 7, 54, 55, Art. 5a Abs. 4, 5; eudi-wallet.gov.de/faq
+source: VO (EU) 2024/1183, ErwG 7, 54, 55, Art. 5a Abs. 4, 5; eudi-wallet.gov.de/faq; Drs. 21/7319
 logos: EU
 ---
 ## Was in der Wallet liegen soll
 
 - **Identität**: abgeleitet aus dem staatlichen Ausweis
 - **Nachweise**: z. B. Führerschein, Zeugnisse, Berechtigungen
-- **Unterschrift**: qualifizierte elektronische Signatur, für Private kostenlos
+- **Unterschrift**: eigene qualifizierte Signatur, für Private kostenlos – in d-you noch ohne Termin
 
 Note:
 - PID = Personenidentifizierungsdaten, EAA = elektronische Attributsbescheinigungen.

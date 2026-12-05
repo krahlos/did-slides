@@ -2,7 +2,7 @@
 layout: default
 source: SPRIND; netzpolitik.org, 30.05., 07.06. und 12.12.2024
 ---
-## Der Funke-Wettbewerb: Prototypen für die App
+## Der Wettbewerb: Firmen bauen Test-Apps
 
 - **Ausgeschrieben von SPRIND**: 58 Bewerbungen gingen ein, eine zehnköpfige Jury wählte die Teams aus
 - **Teilnehmer**: 11 Unternehmen ab 2024, darunter Google und Samsung

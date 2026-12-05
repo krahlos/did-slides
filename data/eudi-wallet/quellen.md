@@ -8,6 +8,7 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 - [Verordnung (EU) 2024/1183 (eIDAS 2.0), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1183/oj)
 - [Durchführungsverordnung (EU) 2024/2979](https://eur-lex.europa.eu/eli/reg_impl/2024/2979/oj)
 - [Durchführungsverordnung (EU) 2024/2981: Zertifizierung der Wallets](https://eur-lex.europa.eu/eli/reg_impl/2024/2981/oj)
+- [Verordnung (EU) 2022/2065 (Gesetz über digitale Dienste), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2065/oj)
 - [Verordnung (EU) Nr. 910/2014 (eIDAS)](https://eur-lex.europa.eu/eli/reg/2014/910/oj),
   [konsolidierte Fassung](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02014R0910-20241018)
 - [EU-Kommission: Vorschlag COM(2021) 281, 03.06.2021](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:52021PC0281)

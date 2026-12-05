@@ -1,16 +1,16 @@
 ---
 layout: statement
-question: Die Wallet des Bundes heißt …
+question: Vorgestellt am 09.09.2026:
 source: eudi-wallet.gov.de; BMDS-PM 53/2026; d-you.gov.de/faq; Drs. 21/7319
 logo: d-you
 ---
 ## d-you
 
-die deutsche EUDI-Wallet. Start geplant: 2. Januar 2027, Android und iOS
+die deutsche EUDI-Wallet. Start geplant: 2. Januar 2027
 
 Note:
 
-- Nur den Namen setzen, nicht erklären. Gleich danach die Antwort auf die Kapitelfrage zeigen.
+- Kurz vorstellen: Name und Logo, dann gleich zur Kapitelfrage.
 - Vorgestellt am 09.09.2026 von Karsten Wildberger. „d“ u. a. für digital und Deutschland, „you“ für Nutzerorientierung.
 - Start nach Planung 2. Januar 2027, Android und iOS; Verschiebung bei kritischen IT-Sicherheitsrisiken möglich.
 

@@ -71,6 +71,8 @@ Current and next slide, notes and the timer. Both windows stay in sync; keys wor
   orange when over the target.
 - **Clock**: time of day next to the timer, for the event schedule.
 
+Both windows keep the screen from going dark while they are visible (where the browser supports it).
+
 On a touchscreen, swipe left/right or tap the right/left part of the slide to go forward/back.
 Phones in portrait show one slide per screen, with every step revealed: swipe up/down or left/right
 to change slides.

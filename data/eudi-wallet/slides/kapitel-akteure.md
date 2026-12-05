@@ -1,8 +1,8 @@
 ---
 layout: section
-chapter: Wer baut das?
+chapter: Wer baut d-you?
 ---
-## Wer baut das?
+## Wer baut d-you?
 
 Note:
 - Ca. 5–6 Minuten.

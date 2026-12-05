@@ -396,7 +396,7 @@
 <li>Zwei PINs: eID-PIN nur beim Einrichten (und nach „PIN vergessen“), Wallet-PIN bei jeder Vorlage des Ausweises; Namen in der App laut d-you.gov.de/faq.</li>
 <li>Überleitung: Die Wallet-PIN schützt Schlüssel im d-you-Backend, nicht auf dem Handy. Mehr bei „Wie sicher ist das?“.</li>
 </ul>
-</aside><aside class="details"><p>Anbieter: Common Codes GmbH im Auftrag des Digitalministeriums, „Wallet Provider und zentraler Orchestrator des Ökosystems“ (eudi-wallet.gov.de, Bug-Bounty-Meldung vom 13.10.2026; Drs. 21/7319). Mehr dazu im Kapitel „Wer baut das?“. Private Wallets sollen später ebenfalls zugelassen werden (eudi-wallet.gov.de/ueber). Ersetzt keinen Ausweis: bestehende Identifizierungsmittel „würden nicht ersetzt“ (Bundestag, 15.10.2026).</p>
+</aside><aside class="details"><p>Anbieter: Common Codes GmbH im Auftrag des Digitalministeriums, „Wallet Provider und zentraler Orchestrator des Ökosystems“ (eudi-wallet.gov.de, Bug-Bounty-Meldung vom 13.10.2026; Drs. 21/7319). Mehr dazu im Kapitel „Wer baut d-you?“. Private Wallets sollen später ebenfalls zugelassen werden (eudi-wallet.gov.de/ueber). Ersetzt keinen Ausweis: bestehende Identifizierungsmittel „würden nicht ersetzt“ (Bundestag, 15.10.2026).</p>
 <p>Einrichtung: Vorher App installieren und Bildschirmsperre aktivieren (Architekturdokumentation 2.5: „Lock Screen Required“). Geht auch mit elektronischem Aufenthaltstitel (Nicht-EU-Bürger). Technisch über das AusweisApp-SDK. Ausgabe in zwei Formaten (SD-JWT VC und ISO mdoc).</p>
 <p>Brücke zum nächsten Kapitel: Die Wallet-PIN schützt Schlüssel im d-you-Backend, nicht auf dem Handy. Was das heißt, kommt gleich bei „Wie sicher ist das?“.</p>
 <p>Logo: Common Codes hat das d-you-Logo am 02.12.2026 per E-Mail für den Vortrag geschickt (Antwort auf die Frage nach der Nutzung).</p>
@@ -507,7 +507,7 @@
 <li>Beim Dienst: nur freigegebene Angaben (vorige Folie).</li>
 <li>Brücke: Wie die Schlüssel geschützt sind.</li>
 </ul>
-</aside><aside class="details"><p>Betreiber des d-you-Backends ist Common Codes (Wallet Provider), siehe Kapitel „Wer baut das?“.</p>
+</aside><aside class="details"><p>Betreiber des d-you-Backends ist Common Codes (Wallet Provider), siehe Kapitel „Wer baut d-you?“.</p>
 <p>Bewusst als Angaben der Bundesregierung formuliert. Die Kritik dazu kommt im Kapitel „Was wird kritisiert?“.</p>
 <p>Drs. 21/7319, Antwort zu Frage 10b: „In diesen Komponenten werden keine Transaktions- oder Nutzungsdaten erhoben. Identitäts- und Nachweisdaten werden nicht zentral gespeichert.“ Gespeichert werden laut Antwort nur Verwaltungsdaten; sie „enthalten keine Klarnamen, keine Nachweisinhalte und keine Nutzungshistorie“. Der EUDI-Hub speichert zusätzlich die Registrierungsdaten der Dienste und Aussteller.</p>
 <p>Sperrcode: Laut Architekturdokumentation speichert das d-you-Backend nur einen Hash davon („The WPB stores the hash of wpb_wi_revocation_secret“, Kapitel 3.1.3).</p>
@@ -638,7 +638,7 @@
 </aside></section>
 
 <section class="slide layout-section">
-<div class="content"><div class="no">05</div><h2>Wer baut das?</h2>
+<div class="content"><div class="no">05</div><h2>Wer baut d-you?</h2>
 </div>
 <aside class="notes"><ul>
 <li>Ca. 5–6 Minuten.</li>
@@ -650,7 +650,7 @@
 <div class="content"><p class="question">Gebaut wird d-you von …</p><h2 class="logo-heading"><img src="data/eudi-wallet/img/logos/common-codes.png" alt="Common Codes"></h2>
 <p>einer Tochter der Bundesagentur für Sprunginnovationen</p>
 </div>
-<footer><span>5 · Wer baut das?</span><span>Common Codes; eudi-wallet.gov.de; Drs. 21/7319</span><span>31 / 46</span></footer><aside class="notes"><ul>
+<footer><span>5 · Wer baut d-you?</span><span>Common Codes; eudi-wallet.gov.de; Drs. 21/7319</span><span>31 / 46</span></footer><aside class="notes"><ul>
 <li>Kurz wirken lassen.</li>
 <li>Common Codes baut und betreibt d‑you und das EUDI Hub DE, im Auftrag des BMDS.</li>
 <li>Die nächste Folie erklärt, warum die Konstellation ungewöhnlich ist.</li>
@@ -669,7 +669,7 @@
 <li><strong>Heute baut und betreibt</strong> die SPRIND-Tochter <strong>Common Codes</strong> d‑you (gegründet 05/2026)</li>
 </ul>
 <ol class="footnotes"><li>GmbH, gegründet am 16.12.2019 in Leipzig, alleinige Gesellschafterin ist die Bundesrepublik; seit dem SPRIND-Freiheitsgesetz vom 22.12.2023 gesetzlich mit Förderaufgaben betraut</li><li>Aktuelle SPRIND-Challenges „Measuring with Entanglement“, „AI-Native Chip Design“ und „Next Frontier Robotics“ (sprind.org, Stand 29.11.2026)</li></ol><div class="logos"><img src="data/eudi-wallet/img/logos/sprind.svg" alt="SPRIND"></div></div>
-<footer><span>5 · Wer baut das?</span><span>SPRIND; SPRINDFG; PCGK-Bericht 2024; Drs. 21/7319; Common Codes</span><span>32 / 46</span></footer><aside class="notes"><ul>
+<footer><span>5 · Wer baut d-you?</span><span>SPRIND; SPRINDFG; PCGK-Bericht 2024; Drs. 21/7319; Common Codes</span><span>32 / 46</span></footer><aside class="notes"><ul>
 <li>Spannung des Kapitels: Eine Agentur für Neues baut etwas, das jahrelang stabil laufen muss. Sachlich bleiben, nicht werten.</li>
 <li>Auftrag heute vom BMDS (gegründet 05/2025), vorher BMI. Entwicklung seit Sommer 2024.</li>
 <li>Common Codes: im Mai 2026 gegründet, Tochter von SPRIND. Baut und betreibt d‑you und das EUDI Hub DE.</li>
@@ -694,7 +694,7 @@
 <li>Die Erkenntnisse flossen in das Konzept von d-you</li>
 </ul>
 </div>
-<footer><span>5 · Wer baut das?</span><span>SPRIND; netzpolitik.org, 30.05., 07.06. und 12.12.2024</span><span>33 / 46</span></footer><aside class="notes"><ul>
+<footer><span>5 · Wer baut d-you?</span><span>SPRIND; netzpolitik.org, 30.05., 07.06. und 12.12.2024</span><span>33 / 46</span></footer><aside class="notes"><ul>
 <li>Kritik kurz mündlich: Google durfte trotz Bedenken eines Jurymitglieds teilnehmen. netzpolitik.org kritisierte, dass nur Unternehmen teilnehmen durften.</li>
 <li>Google und Samsung schieden nach Stufe 2 aus.</li>
 <li>Finale: Animo und Ubique gefördert, Lissi und wwWallet ohne Förderung. SPRIND trat nicht selbst an.</li>
@@ -724,7 +724,7 @@
   bounty[&quot;&lt;b&gt;Sicherheitsforschende&lt;/b&gt;&lt;br&gt;Bug-Bounty&quot;] -.-&gt;|prüfen| app
   oss[&quot;&lt;b&gt;Öffentlichkeit&lt;/b&gt;&lt;br&gt;offener Quellcode&quot;] -.-&gt;|kann prüfen| app
 </pre></div></div>
-<footer><span>5 · Wer baut das?</span><span>eudi-wallet.gov.de; Drs. 21/7319; Drs. 21/7408; GitHub; Common Codes</span><span>34 / 46</span></footer><aside class="notes"><ul>
+<footer><span>5 · Wer baut d-you?</span><span>eudi-wallet.gov.de; Drs. 21/7319; Drs. 21/7408; GitHub; Common Codes</span><span>34 / 46</span></footer><aside class="notes"><ul>
 <li>Common Codes, Tochter von SPRIND, baut und betreibt d‑you und das EUDI Hub DE, im Auftrag des BMDS (vorher BMI).</li>
 <li>Die Entwicklung begann bei SPRIND. Technischen Betrieb macht ein „Betriebspartner“.</li>
 <li>Prüfung: BSI-Verfahren TR‑03189 und TR‑03107, Bug-Bounty seit Mitte September 2026, Code auf GitHub („kann prüfen“).</li>
@@ -740,7 +740,7 @@
 <p>Entwicklung und Betrieb von 2023 bis 2028. Für die Jahre danach nennt die Regierung noch keine Zahl.</p>
 <p>Grob gerechnet rund 2,60 € pro Einwohner</p>
 </div>
-<footer><span>5 · Wer baut das?</span><span>Drs. 21/7319; Destatis</span><span>35 / 46</span></footer><aside class="notes"><ul>
+<footer><span>5 · Wer baut d-you?</span><span>Drs. 21/7319; Destatis</span><span>35 / 46</span></footer><aside class="notes"><ul>
 <li>Mündlich sagen: Der Betrieb endet nicht 2028. Die Drucksache beziffert nur die Jahre bis 2028.</li>
 <li>79,34 Mio. € (2023–2026) plus 135,01 Mio. € (2027–2028), zzgl. Umsatzsteuer. Bis 31.05.2026 erst rund 33,6 Mio. € ausgegeben.</li>
 <li>Nicht enthalten: Aussteller, Akzeptanzstellen, PIN-Rücksetzdienst.</li>

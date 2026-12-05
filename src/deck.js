@@ -1,6 +1,6 @@
 // Slide controller. Runs via double-click (file://): no modules, no fetch.
 // Touch: swipe or tap right/left = next/back. Phones in portrait: slides stack and scroll (reading mode).
-// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · P reset timer
+// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer
 //       Shift+E / Shift+G / Shift+D = theme eu / gruene / did (src/<theme>.style.css)
 //       digits + Enter = jump to slide (1 5 Enter -> slide 15), Esc cancels, Backspace deletes a digit
 // On-screen labels stay German: they are part of the talk.
@@ -49,7 +49,13 @@
 
   const stepsOf = i => (slides[i] ? slides[i].querySelectorAll('.step').length : 0);
 
-  let idx = 0, step = 0, other = null, t0 = null, nextDeck = null;
+  let idx = 0, step = 0, other = null, nextDeck = null;
+  // Timer: ms run before (acc) plus the current run since `since` (null = paused). Kept in both windows,
+  // so a reopened presenter view gets it back from the slides window. Starts on the first step forward
+  // from slide 1; jumps, back and test clicks elsewhere do not start it.
+  let timer = { acc: 0, since: null };
+  const idle = () => timer.acc === 0 && timer.since === null;
+  const elapsed = () => timer.acc + (timer.since === null ? 0 : Date.now() - timer.since);
 
   function show(d, i, st) {
     [...d.children].forEach((s, k) => {
@@ -65,22 +71,28 @@
   }
   const fitAll = () => { fit(deck); if (nextDeck) fit(nextDeck); };
 
-  function go(i, st, { remote = false, nav = true } = {}) {
+  function go(i, st, { remote = false } = {}) {
     idx = Math.max(0, Math.min(last, i));
     step = Math.max(0, Math.min(stepsOf(idx), st));
     show(deck, idx, step);
     document.querySelector('.progress span').style.width = `${(idx / Math.max(1, last)) * 100}%`;
-    if (presenter) {
-      if (nav && t0 === null) t0 = Date.now();
-      updatePresenter();
-    } else if (location.hash !== `#${idx + 1}`) {
+    if (presenter) updatePresenter();
+    else if (location.hash !== `#${idx + 1}`) {
       history.replaceState(null, '', `#${idx + 1}`);
     }
-    if (!remote && other && !other.closed) other.postMessage({ idx, step, nav }, '*');
+    if (!remote && other && !other.closed) other.postMessage({ idx, step }, '*');
   }
-  const next = () => { if (step < stepsOf(idx)) go(idx, step + 1); else if (idx < last) go(idx + 1, 0); };
+  const next = () => {
+    if (idx === 0 && idle()) toggleTimer();
+    if (step < stepsOf(idx)) go(idx, step + 1); else if (idx < last) go(idx + 1, 0); };
   const prev = () => { if (step > 0) go(idx, step - 1); else if (idx > 0) go(idx - 1, stepsOf(idx - 1)); };
-  const resetTimer = () => { t0 = null; if (!presenter && other && !other.closed) other.postMessage({ reset: true }, '*'); };
+  function setTimer(t, remote) {
+    timer = t;
+    if (presenter) tick();
+    if (!remote && other && !other.closed) other.postMessage({ timer }, '*');
+  }
+  const resetTimer = () => setTimer({ acc: 0, since: null });
+  const toggleTimer = () => setTimer(timer.since === null ? { acc: timer.acc, since: Date.now() } : { acc: elapsed(), since: null });
 
   // ---- Presenter view (same file with ?presenter, synced via postMessage) ----
   function updatePresenter() {
@@ -94,10 +106,12 @@
       (stepsOf(idx) ? ` · Schritt ${step} / ${stepsOf(idx)}` : '');
   }
   function tick() {
-    const sec = t0 === null ? 0 : Math.floor((Date.now() - t0) / 1000);
+    const sec = Math.floor(elapsed() / 1000);
     const mm = s => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
     const el = document.querySelector('.pv-time');
-    el.textContent = TARGET_MIN ? `${mm(sec)} / ${mm(TARGET_MIN * 60)}` : mm(sec);
+    const paused = timer.since === null && !idle();
+    el.textContent = (paused ? '⏸ ' : '') + (TARGET_MIN ? `${mm(sec)} / ${mm(TARGET_MIN * 60)}` : mm(sec));
+    el.classList.toggle('paused', paused);
     el.classList.toggle('over', TARGET_MIN > 0 && sec > TARGET_MIN * 60);
   }
   if (presenter) {
@@ -105,9 +119,10 @@
     document.title = 'Referentenansicht – ' + document.title;
     document.body.insertAdjacentHTML('afterbegin',
       '<div class="pv"><div class="pv-bar"><span class="pv-time"></span><span class="pv-count"></span>' +
-      '<span class="pv-keys">→ / ← blättern · D Details · P Timer zurück</span></div>' +
+      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück</span></div>' +
       '<div class="pv-cur"></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
     document.querySelector('.pv-cur').append(deck);
+    document.querySelector('.pv-time').addEventListener('click', toggleTimer);
     nextDeck = deck.cloneNode(true);
     document.querySelector('.pv-next').append(nextDeck);
     other = window.opener;
@@ -127,12 +142,12 @@
   addEventListener('message', e => {
     const m = e.data || {};
     if (m.theme) setTheme(m.theme, true);
+    if (m.timer) setTimer(m.timer, true);
     if (m.hello) {
       other = e.source;
-      other.postMessage({ idx, step, nav: false, theme: document.documentElement.dataset.theme }, '*');
+      other.postMessage({ idx, step, timer, theme: document.documentElement.dataset.theme }, '*');
     }
-    else if (m.reset) t0 = null;
-    else if ('idx' in m) go(m.idx, m.step, { remote: true, nav: m.nav });
+    else if ('idx' in m) go(m.idx, m.step, { remote: true });
   });
 
   // Jump to a slide: type its number, then Enter. Typed digits show bottom right and expire after 2 s.
@@ -163,6 +178,7 @@
     else if (k === 'd' && presenter) { document.body.classList.toggle('show-details'); updatePresenter(); }
     else if (k === 's' && !presenter) other = open(location.href.split(/[?#]/)[0] + '?presenter', 'presenter', 'width=1400,height=850');
     else if (k === 'f') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+    else if (k === 't') toggleTimer();
     else if (k === 'p') resetTimer();
     else return;
     e.preventDefault();
@@ -193,14 +209,14 @@
   deck.addEventListener('scroll', () => {
     const s = reading() && document.elementFromPoint(innerWidth / 2, innerHeight / 2);
     const k = s ? slides.indexOf(s.closest('.slide')) : -1;
-    if (k >= 0 && k !== idx) go(k, stepsOf(k), { nav: false });
+    if (k >= 0 && k !== idx) go(k, stepsOf(k));
   }, { passive: true });
   READING.addEventListener('change', () => { fitAll(); toView(); });
 
-  addEventListener('hashchange', () => { go(parseInt(location.hash.slice(1), 10) - 1 || 0, 0, { nav: false }); toView(); });
+  addEventListener('hashchange', () => { go(parseInt(location.hash.slice(1), 10) - 1 || 0, 0); toView(); });
   addEventListener('resize', fitAll);
   fitAll();
-  go((parseInt(location.hash.slice(1), 10) || 1) - 1, 0, { nav: false });
+  go((parseInt(location.hash.slice(1), 10) || 1) - 1, 0, { remote: true }); // presenter: wait for the slides window's position
   toView();
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { fitAll(); return renderDiagrams(); }).then(toView);
 })();

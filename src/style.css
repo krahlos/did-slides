@@ -229,6 +229,8 @@ body.presenter { background: #1b1f27; color: #e8ebf0; }
 .pv-bar { grid-column: 1 / -1; display: flex; gap: 40px; align-items: baseline; font-size: 22px; }
 .pv-time { font-size: 44px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .pv-time.over { color: #ff6b6b; }
+.pv-time { cursor: pointer; }
+.pv-time.paused { opacity: .5; }
 .pv-keys { margin-left: auto; opacity: .6; }
 .pv-cur { grid-row: 2 / 4; position: relative; overflow: hidden; }
 .pv-next { position: relative; overflow: hidden; }

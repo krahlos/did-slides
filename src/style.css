@@ -240,6 +240,7 @@ body.presenter { background: #1b1f27; color: #e8ebf0; }
 .pv-time.over { color: #ff6b6b; }
 .pv-end { font-variant-numeric: tabular-nums; opacity: .8; }
 .pv-end.over { color: #ffa94d; opacity: 1; }
+.pv-now { font-variant-numeric: tabular-nums; opacity: .8; }
 .pv-time { cursor: pointer; }
 .pv-time.paused { opacity: .5; }
 .pv-keys { margin-left: auto; opacity: .6; }

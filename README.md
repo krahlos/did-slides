@@ -69,6 +69,7 @@ Current and next slide, notes and the timer. Both windows stay in sync; keys wor
   says you should be (every slide counted equally).
 - **Ende ca.**: forecast of the end from the pace so far, shown after 20 % of the slides;
   orange when over the target.
+- **Clock**: time of day next to the timer, for the event schedule.
 
 On a touchscreen, swipe left/right or tap the right/left part of the slide to go forward/back.
 Phones in portrait show one slide per screen, with every step revealed: swipe up/down or left/right

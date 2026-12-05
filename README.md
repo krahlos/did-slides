@@ -4,6 +4,7 @@
 
 [![checks](https://github.com/krahlos/did-slides/actions/workflows/prek.yml/badge.svg?branch=main)](https://github.com/krahlos/did-slides/actions/workflows/prek.yml)
 [![links](https://github.com/krahlos/did-slides/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/krahlos/did-slides/actions/workflows/links.yml)
+[![pages](https://github.com/krahlos/did-slides/actions/workflows/pages.yml/badge.svg?branch=main)](https://krahlos.github.io/did-slides/)
 [![REUSE](https://img.shields.io/badge/REUSE-compliant-green.svg)](https://reuse.software)
 
 [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)

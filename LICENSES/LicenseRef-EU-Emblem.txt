@@ -1,0 +1,22 @@
+The EU emblem (European flag) is not covered by the CC BY 4.0 license of the slides.
+
+Source: official file "EU-emblem_RGB.svg" from "Normal reproduction in colour - SVG.zip",
+https://european-union.europa.eu/principles-countries-history/symbols/european-flag_en
+The file is unmodified.
+
+Terms (https://european-union.europa.eu/legal-notice_en, "Use of the EU emblem by third parties",
+based on the administrative agreement with the Council of Europe, OJ C 271, 8.9.2012, 2012/C 271/04):
+any natural or legal person may use the EU emblem without written permission as long as this use
+
+(a) does not create the impression or assumption that there is a connection between the user and
+    any EU institution, body, office, agency or organ or the Council of Europe where this connection
+    does not exist;
+(b) does not lead the public to believe that the user benefits from the support, sponsorship,
+    approval or consent of any of them where this is not the case;
+(c) is not made in connection with any objective or activity which is incompatible with the aims
+    and principles of the European Union or the Council of Europe, or is otherwise unlawful.
+
+Registration of the EU emblem, or a heraldic imitation thereof, as a trade mark or any other IP
+right is not acceptable.
+
+This talk is independent and not supported by the European Union or the Council of Europe.

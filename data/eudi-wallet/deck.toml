@@ -1,6 +1,56 @@
 title = "Die EUDI-Wallet und d-you"
-subtitle = "Untertitel – Platzhalter"
+subtitle = "Was die digitale Brieftasche ab Januar kann – und was noch nicht"
 event = "DI.DAY · 6. Dezember 2026 · Ludwigsburg"
-duration = 26
+duration = 42
+notes = """
+- Stand der Fakten: Recherche vom 3.11.2026, Faktenprüfung am 30.11.2026 („Geprüft 30.11.2026“ in den Details).
+- Logos: EU, SPRIND, Common Codes und d-you freigegeben; BMDS ohne Antwort, BNetzA abgelehnt.
+"""
 
-slides = []
+slides = [
+  "einstieg-ausweisfoto",
+  "kapitel-problem",
+  "vier-probleme",
+  "eidas-2",
+  "was-in-der-wallet",
+  "akzeptanzpflicht",
+  "kapitel-weg",
+  "fuenfeinhalb-jahre",
+  "zeitleiste-eu",
+  "zeitleiste-de",
+  "nachbarn",
+  "kapitel-nutzen",
+  "d-you-name",
+  "vorher-nachher",
+  "zum-start",
+  "was-2027-kommt",
+  "noch-ohne-termin",
+  "eid-pin",
+  "d-you",
+  "ehrliche-antwort",
+  "kapitel-sicherheit",
+  "ablauf-nachweis",
+  "nur-das-noetige",
+  "datenschutz",
+  "schluessel",
+  "technik",
+  "handy-weg",
+  "sicherheitspruefung",
+  "kapitel-akteure",
+  "common-codes-name",
+  "sprind",
+  "funke-wettbewerb",
+  "akteure",
+  "kosten",
+  "kapitel-kritik",
+  "gruene-position",
+  "kritik-datenschutz",
+  "kritik-sicherheit",
+  "kritik-unabhaengigkeit",
+  "kapitel-fazit",
+  "fazit-ausweisfoto",
+  "fazit",
+  "fragen",
+  "quellen",
+  "transparenz",
+]

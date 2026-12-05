@@ -1,0 +1,32 @@
+---
+layout: procon
+source: netzpolitik.org; vzbv; heise; Bundestag; Drs. 21/7319; Drs. 21/8625
+---
+## Datenschutz
+
+### Kritik
+
+- Signierte Daten bleiben auch beim Dienst lange als echt nachweisbar, wertvoll für Datenhandel
+- Zum Start keine Pseudonyme und kein Zero-Knowledge-Altersnachweis
+- Niemand prüft vorab, ob die abgefragten Daten nötig sind
+
+### Regierung / Projekt
+
+- Die Alternative würde den Aussteller bei jeder Nutzung einbinden; das BSI hat zugestimmt
+- Die EU-Vorgaben fehlen noch; Nachlieferung Schritt für Schritt
+- Eine Prüfung, ob Daten nötig sind, sieht das EU-Recht nicht vor
+
+Note:
+- Drei Paare, Kritik und Antwort in derselben Zeile.
+- Signierte Daten: Architekturentscheidung des BMI, „unter Zustimmung des BSI“.
+- Pseudonyme und Zero-Knowledge-Proof fehlen zum Start; Bundestag fordert Nachlieferung.
+- Registrierung: „Cookie-Banner 2.0“; eine Angemessenheitsprüfung sieht das EU-Recht nicht vor.
+
+Details:
+Drei Paare, jeweils Kritik und Antwort in derselben Zeile.
+
+1. Signierte Daten: Kritik laut netzpolitik.org von BSI, BfDI und Forschenden, dazu ein Gutachten für den vzbv. Gegenposition aus Drs. 21/7319: Ein „authentifizierter Kanal“ würde den Aussteller bei jeder Nutzung einbinden; Architekturentscheidung des BMI nach Optionsanalyse von Fachleuten „aus SPRIND, BSI, BMI und BfDI“, „unter Zustimmung des BSI“. Das Datum Oktober 2024 nennt netzpolitik.org, nicht die Drucksache. netzpolitik.org zur Kritik: signierte Daten seien „quasi ein Echtheitssiegel – auch lange nach der Übermittlung“.
+
+2. Pseudonyme und Zero-Knowledge-Proofs: Kritik von Grünen (Drs. 21/8624), Linken (Drs. 21/8625, Nr. 5a), vzbv („datensparsame Altersverifikation“) und BfDI. Die Regierung sagt, Nachweise könnten über selektive Freigabe und Einmal-Nachweise „auch anonym mit Relying Parties geteilt werden“ (Drs. 21/7319, Frage 9d); ein Zero-Knowledge-Proof fehlt zum Start. Der BfDI-Vertreter wies in der Anhörung am 06.10.2026 darauf hin, dass die erste Version nicht alle eIDAS-Funktionen erfüllt. Gegenposition: EU-Spezifikationen fehlen (Drs. 21/7319); der Bundestag hat per Entschließung gefordert, die Pseudonymfunktion schnellstmöglich nachzuliefern.
+
+3. Registrierung: Kritik von Bianca Kastl (Anhörung) und vzbv (Stellungnahme, S. 6/7): „Cookie-Banner 2.0“. heise: „bislang noch niemand vorab prüft … die Datenminimierung der DSGVO greift erst im Nachhinein“. Gegenposition aus Drs. 21/7319: Die Registrierung prüft Identität und Angaben des Dienstes; eine Angemessenheitsprüfung sieht das EU-Recht nicht vor.

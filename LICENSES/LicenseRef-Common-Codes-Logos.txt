@@ -1,0 +1,16 @@
+Common Codes and d-you logos – permission for this repository
+
+The Common Codes logo (data/eudi-wallet/img/logos/common-codes.png) and the d-you logo
+(data/eudi-wallet/img/logos/d-you.png) belong to Common Codes GmbH, Berlin. They are not
+covered by the CC BY 4.0 license of the slides.
+
+On 2 December 2026, Common Codes GmbH sent both logo files by email in reply to the request
+to use them in the talk "Die EUDI-Wallet und d-you" (DI.DAY), as requested: small, unchanged,
+next to the name, without implying that Common Codes supports the talk, stored in this
+repository.
+
+Source: files from that email ("Common-Codes_wordmark_black_RGB.png",
+"d-you_App-Icon and Wordmark Log-In_RGB.png"), empty margin trimmed and scaled down to 400 px
+height, without other changes.
+
+Any other use requires permission from Common Codes GmbH.

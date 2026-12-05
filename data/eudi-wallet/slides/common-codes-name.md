@@ -1,17 +1,16 @@
 ---
 layout: statement
-question: Gebaut wird d-you von …
+question: Heute gebaut und betrieben von …
 source: Common Codes; eudi-wallet.gov.de; Drs. 21/7319
 logo: Common Codes
 ---
 ## Common Codes
 
-einer Tochter der Bundesagentur für Sprunginnovationen
+einer Tochter von SPRIND
 
 Note:
-- Kurz wirken lassen.
-- Common Codes baut und betreibt d‑you und das EUDI Hub DE, im Auftrag des BMDS.
-- Die nächste Folie erklärt, warum die Konstellation ungewöhnlich ist.
+- Im Mai 2026 gegründet, Tochter von SPRIND. Baut und betreibt d‑you und das EUDI Hub DE, im Auftrag des BMDS.
+- Kurz wirken lassen: Aus der Agentur für Neues ist ein Betreiber geworden.
 
 Details:
 Common Codes schreibt (Common Codes, E-Mail an den Autor vom 02.12.2026): Nicht SPRIND, sondern Common Codes, die Tochter der SPRIND, baut d-you sowie das EUDI Hub DE Ökosystem und ist gleichzeitig auch Betreiber.

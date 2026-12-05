@@ -5,13 +5,14 @@ source: Architekturdokumentation (openCoDE); eudi-wallet.gov.de
 ## Handy weg – was nun?
 
 - **Erst einmal geschützt**: Bildschirmsperre und Wallet-PIN sichern App und Ausweis
-- **Sperren über eine Website**, mit dem Sperrcode aus der Einrichtung
-- **Nach der Sperre** löscht die App ihre Daten, Ausweis und kritische Nachweise werden ungültig
-- **Neu einrichten** auf dem neuen Handy, wieder mit dem Personalausweis
+- **Sperren**: über eine Website, mit dem Sperrcode aus der Einrichtung
+- **Nach der Sperre**: Die App löscht alle Nachweise, der Ausweis wird ungültig, andere Aussteller entscheiden selbst, was dann mit ihren Nachweisen geschieht
+- **Neu einrichten**: auf dem neuen Handy, wieder mit dem Personalausweis
 - **PIN vergessen**: Ausweis in der Wallet löschen und neu ausstellen lassen
 
 Note:
 
+- Pflicht ist die Sperre nur für den Ausweis; andere Aussteller entscheiden selbst.
 - Verlust allein ist kein Sicherheitsproblem: Bildschirmsperre und Wallet-PIN schützen.
 - Ans Publikum: Sperrcode (öffentlich „Löschschlüssel“) bei der Einrichtung sicher ablegen.
 - Nach der Sperre wird der Ausweis nicht mehr anerkannt; die App löscht sich, spätestens nach einem Monat.

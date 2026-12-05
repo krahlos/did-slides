@@ -2,10 +2,10 @@
 layout: default
 source: SPRIND; netzpolitik.org, 30.05., 07.06. und 12.12.2024
 ---
-## Der Funke-Wettbewerb: Prototypen für die App
+## Der Wettbewerb: Firmen bauen Test-Apps
 
 - **Ausgeschrieben von SPRIND**: 58 Bewerbungen gingen ein, eine zehnköpfige Jury wählte die Teams aus
-- **11 Unternehmen** starteten 2024, darunter Google und Samsung
+- **Teilnehmer**: 11 Unternehmen ab 2024, darunter Google und Samsung
 - **15 Monate, drei Stufen**: bis 300.000 € je Team und Stufe, im Finale bis 450.000 €
 - **Kein Auftrag als Preis**: Das Ergebnis entscheidet nicht, wer die Wallet baut
 - Die Erkenntnisse flossen in das Konzept von d-you

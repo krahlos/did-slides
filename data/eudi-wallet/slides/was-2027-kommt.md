@@ -1,7 +1,7 @@
 ---
 layout: timeline
 steps: true
-source: HS Zittau/Görlitz; Drs. 21/7319; VO (EU) 2024/1183, Art. 5f; DVO (EU) 2024/2979; d-you.gov.de/faq; Börsen-Zeitung, 06.11.2026
+source: Drs. 21/7319; VO (EU) 2024/1183; HS Zittau/Görlitz; d-you.gov.de; Börsen-Zeitung
 ---
 ## Was danach kommen soll
 

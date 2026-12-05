@@ -8,6 +8,7 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 - [Verordnung (EU) 2024/1183 (eIDAS 2.0), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1183/oj)
 - [Durchführungsverordnung (EU) 2024/2979](https://eur-lex.europa.eu/eli/reg_impl/2024/2979/oj)
 - [Durchführungsverordnung (EU) 2024/2981: Zertifizierung der Wallets](https://eur-lex.europa.eu/eli/reg_impl/2024/2981/oj)
+- [Verordnung (EU) 2022/2065 (Gesetz über digitale Dienste), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2065/oj)
 - [Verordnung (EU) Nr. 910/2014 (eIDAS)](https://eur-lex.europa.eu/eli/reg/2014/910/oj),
   [konsolidierte Fassung](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02014R0910-20241018)
 - [EU-Kommission: Vorschlag COM(2021) 281, 03.06.2021](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:52021PC0281)
@@ -65,6 +66,7 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 - [GitHub: App-Texte mit Adresse der Sperr-Website](https://github.com/german-national-wallet/de-eudi-wallet-android/blob/main/resources-logic/src/main/res/values-de/string_figma.xml)
 - [App-Seite mit Schutz bei Smartphoneverlust](https://eudi-wallet.gov.de/app)
 - [Quellcode auf GitHub (german-national-wallet)](https://github.com/german-national-wallet)
+- [BSI: Beschleunigte Sicherheitszertifizierung (BSZ)](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Zertifizierung-und-Anerkennung/Zertifizierung-von-Produkten/Beschleunigte-Sicherheitszertifizierung/beschleunigte-sicherheitszertifizierung_node.html)
 - [SPRIND: Funke EUDI Wallet Prototypes](https://www.sprind.org/en/actions/challenges/eudi-wallet-prototypes)
 - [SPRIND: Overview „EUDI Wallet Prototypes“, 09.07.2024](https://cms.system.sprind.org/uploads/EUDI_Wallet_Overview_20240709_EN_ffaec3139d.pdf)
 - [SPRIND-Pressemitteilung, 11.04.2024](https://cms.system.sprind.org/uploads/2400411_Pressemitteilung_SPRIND_Funke_EUDI_Wallet_Prototyp_long_EN_b2cc8834f2.pdf)

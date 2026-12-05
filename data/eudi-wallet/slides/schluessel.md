@@ -8,7 +8,7 @@ qr: https://bmi.usercontent.opencode.de/eudi-wallet/wallet-development-documenta
 - **Im Handy**: Geräteschlüssel im Sicherheitschip[^chip]
 - **Auf dem d‑you‑Server**: Ausweis-Schlüssel in HSM[^hsm]
 - **Zwei Faktoren**: Handy und 6-stellige Wallet-PIN
-- **Fehlversuche zählt der Server**
+- **Fehlversuche**: zählt der Server, nicht das Handy
 
 [^chip]: Eigener, abgeschotteter Bereich im Handy-Prozessor (TEE, StrongBox, Secure Enclave)
 [^hsm]: Hardware-Sicherheitsmodul: Spezialgerät, aus dem sich Schlüssel nicht auslesen lassen

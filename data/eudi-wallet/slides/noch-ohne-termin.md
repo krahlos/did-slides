@@ -4,17 +4,18 @@ source: Drs. 21/7319; VO (EU) 2024/1183; d-you.gov.de; BGB
 ---
 ## Noch ohne Termin
 
-- **Mit Pseudonym anmelden**, z. B. bei sozialen Netzwerken
-- **Alter per Zero-Knowledge-Proof**, ohne signierte Daten
-- **Direkt in d-you unterschreiben** (zum Start nur über Partner)
-- **Zahlungen freigeben**
-- **Von Handy zu Handy** Nachweise austauschen
-- **Im EU-Ausland ausweisen**
+- **Pseudonym**: anmelden, z. B. bei sozialen Netzwerken
+- **Alter per Zero-Knowledge-Proof**[^zkp]: Der Dienst sieht nur „über 18“, nicht einmal die Signatur
+- **Unterschrift**: direkt in d-you, zum Start nur über Partner
+- **Zahlungen**: in der Wallet freigeben
+- **Von Handy zu Handy**: Nachweise austauschen
+- **EU-Ausland**: dort mit d-you ausweisen
+
+[^zkp]: Beweist, dass ein gültiger Nachweis vorliegt, ohne ihn zu zeigen. Zum Start sieht der Dienst einen signierten Einmal-Nachweis.
 
 Note:
-
 - Signatur, Pseudonyme, Zahlungsfreigabe und Wallet-zu-Wallet: kein Termin, EU-Durchführungsrechtsakte fehlen.
-- Alter geht schon zum Start per selektiver Offenlegung, ohne Geburtsdatum.
+- Nur „über 18“ zeigen geht schon zum Start, per selektiver Offenlegung ohne Geburtsdatum; ZKP ist der Schritt danach.
 - Pseudonym: Dienste ohne gesetzliche Identifizierungspflicht dürfen es nicht ablehnen.
 - Kein Bezahldienst, keine „TAN-App für alle Banken“ versprechen.
 

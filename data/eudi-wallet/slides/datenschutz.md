@@ -22,7 +22,7 @@ Note:
 - Brücke: Wie die Schlüssel geschützt sind.
 
 Details:
-Betreiber des d-you-Backends ist Common Codes (Wallet Provider), siehe Kapitel „Wer baut das?“.
+Betreiber des d-you-Backends ist Common Codes (Wallet Provider), siehe Kapitel „Wer baut d-you?“.
 
 Bewusst als Angaben der Bundesregierung formuliert. Die Kritik dazu kommt im Kapitel „Was wird kritisiert?“.
 

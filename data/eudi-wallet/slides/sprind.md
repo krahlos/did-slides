@@ -3,12 +3,11 @@ layout: default
 source: SPRIND; SPRINDFG; PCGK-Bericht 2024; Drs. 21/7319; Common Codes
 logos: SPRIND
 ---
-## Von SPRIND zu Common Codes
+## SPRIND: eine Agentur für Neues
 
 - **SPRIND** ist die „Bundesagentur für Sprunginnovationen“[^gruendung]
 - **Normalerweise** fördert SPRIND radikal neue Technologien, z. B. Quantensensorik, KI‑Chipdesign oder Robotik[^beispiele]
 - **Bei d-you** begann SPRIND 2024 selbst mit der Entwicklung, im Auftrag des Bundes
-- **Heute baut und betreibt** die SPRIND-Tochter **Common Codes** d‑you (gegründet 05/2026)
 
 [^gruendung]: GmbH, gegründet am 16.12.2019 in Leipzig, alleinige Gesellschafterin ist die Bundesrepublik; seit dem SPRIND-Freiheitsgesetz vom 22.12.2023 gesetzlich mit Förderaufgaben betraut
 [^beispiele]: Aktuelle SPRIND-Challenges „Measuring with Entanglement“, „AI-Native Chip Design“ und „Next Frontier Robotics“ (sprind.org, Stand 29.11.2026)
@@ -16,7 +15,6 @@ logos: SPRIND
 Note:
 - Spannung des Kapitels: Eine Agentur für Neues baut etwas, das jahrelang stabil laufen muss. Sachlich bleiben, nicht werten.
 - Auftrag heute vom BMDS (gegründet 05/2025), vorher BMI. Entwicklung seit Sommer 2024.
-- Common Codes: im Mai 2026 gegründet, Tochter von SPRIND. Baut und betreibt d‑you und das EUDI Hub DE.
 
 Details:
 Die Spannung des Kapitels: Eine Agentur für Neues baut etwas, das jahrelang stabil laufen muss. Sachlich bleiben, nicht werten. Die Übergabe an Common Codes ist die Antwort des Projekts auf die Betriebsfrage.

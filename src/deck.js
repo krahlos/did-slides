@@ -123,9 +123,12 @@
     const paused = timer.since === null && !idle();
     el.textContent = (paused ? '⏸ ' : '') + (TARGET_MIN ? `${mm(sec)} / ${mm(TARGET_MIN * 60)}` : mm(sec));
     el.classList.toggle('paused', paused);
-    const avg = TARGET_MIN ? ` / Ø ${mm(Math.round(TARGET_MIN * 60 / slides.length))}` : '';
-    const onSlide = document.body.classList.contains('no-slide-time') ? '' : ` · ${mm(Math.floor((elapsed() - slideStart) / 1000))}${avg}`;
-    document.querySelector('.pv-cur').dataset.label = slideLabel + onSlide;
+    const SLIDE_MAX = 120; // ponytail: rule of thumb, 2 min per slide; a deck.toml key if a talk needs another value
+    const onSlide = Math.floor((elapsed() - slideStart) / 1000);
+    document.querySelector('.pv-label').firstChild.textContent = slideLabel;
+    const st = document.querySelector('.pv-st'); // time on this slide, orange after 2 min
+    st.textContent = document.body.classList.contains('no-slide-time') ? '' : ` · ${mm(onSlide)} / ${mm(SLIDE_MAX)}`;
+    st.classList.toggle('slow', onSlide > SLIDE_MAX);
     el.classList.toggle('over', TARGET_MIN > 0 && sec > TARGET_MIN * 60);
   }
   if (presenter) {
@@ -134,7 +137,7 @@
     document.body.insertAdjacentHTML('afterbegin',
       '<div class="pv"><div class="pv-bar"><span class="pv-time"></span>' +
       '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie</span></div>' +
-      '<div class="pv-cur"></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
+      '<div class="pv-cur"><div class="pv-label"><span></span><span class="pv-st"></span></div></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
     document.querySelector('.pv-cur').append(deck);
     document.querySelector('.pv-time').addEventListener('click', toggleTimer);
     nextDeck = deck.cloneNode(true);

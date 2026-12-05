@@ -5,13 +5,13 @@ source: Drs. 21/7319; VO (EU) 2024/1183; d-you.gov.de; BGB
 ## Noch ohne Termin
 
 - **Pseudonym**: anmelden, z. B. bei sozialen Netzwerken
-- **Alter per Mathe-Beweis**[^zkp]: Der Dienst sieht nur „über 18“, nicht einmal die Signatur
+- **Alter per Zero-Knowledge-Proof**[^zkp]: Der Dienst sieht nur „über 18“, nicht einmal die Signatur
 - **Unterschrift**: direkt in d-you, zum Start nur über Partner
 - **Zahlungen**: in der Wallet freigeben
 - **Von Handy zu Handy**: Nachweise austauschen
 - **EU-Ausland**: dort mit d-you ausweisen
 
-[^zkp]: Zero-Knowledge-Proof: beweist, dass ein gültiger Nachweis vorliegt, ohne ihn zu zeigen. Zum Start sieht der Dienst einen signierten Einmal-Nachweis.
+[^zkp]: Beweist, dass ein gültiger Nachweis vorliegt, ohne ihn zu zeigen. Zum Start sieht der Dienst einen signierten Einmal-Nachweis.
 
 Note:
 - Signatur, Pseudonyme, Zahlungsfreigabe und Wallet-zu-Wallet: kein Termin, EU-Durchführungsrechtsakte fehlen.

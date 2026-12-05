@@ -4,7 +4,7 @@ source: Regierungsseiten von DK, IT, RO, FR, FI, SE, LV, EE, NL; EU-Kommission
 ---
 ## Und die Nachbarn?
 
-- **Dänemark**: AltID seit 03.06.2026 (Ausweis, Alter)
+- **Dänemark**: AltID seit 03.06.2026 (Ausweis, Alter, seit 03.12. Gesundheitskarte)
 - **Italien**: IT-Wallet für alle seit 23.11.2026
 - **EU-Frist**: 24.12.2026
 - **Deutschland**: d‑you ab 02.01.2027
@@ -39,3 +39,5 @@ Quellen je Land:
 Einordnung, mündlich: Unterschied klar machen: Dänemark und Italien haben schon eine staatliche Wallet-App für alle, aber noch keine zertifizierte EUDI-Wallet. Deutschland startet nach der Frist und ist damit nicht „unter den Ersten“, aber früher als viele Nachbarn. Kaum ein Staat schafft die Frist. Nicht als Rangliste oder Zählung verkaufen.
 
 Geprüft 30.11.2026: Italien unverändert (für alle seit 23.11.2026, CIE nötig); Rumänien unverändert (Zertifizierung 22.12.2026 „tentatively“, Start 14.01.2027); Lettland: kein Start belegt; Estland: noch kein Vertrag; Dänemark: keine Zertifizierung genannt; Kommission: keine Liste zertifizierter Wallets (EUDI-Regulation-Seite, aktualisiert 24.11.2026). Kurz vor dem Vortrag noch einmal ansehen.
+
+Geprüft 5.12.2026 (Redaktionsschluss): Neu ist nur Dänemark: Seit 03.12.2026 lässt sich die Gesundheitskarte (sundhedskort) in AltID hinzufügen, neben Legitimationskort und Aldersbevis (digst.dk, „Få sundhedskortet i AltID“, 03.12.2026). Italien, Rumänien, Frankreich, Finnland, Schweden, Lettland, Estland, Niederlande und Kommission unverändert. Lettland: kein neuer Stand zur Vergabe gefunden. Finnland: Auf dvv.fi steht noch eine ältere Überschrift mit „end of 2026“; der Text sagt 2027.

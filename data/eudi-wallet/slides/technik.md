@@ -1,6 +1,6 @@
 ---
 layout: table
-source: Architekturdokumentation v0.20.0; Drs. 21/7319; eudi-wallet.gov.de (FAQ)
+source: Architekturdokumentation v0.20.1; Drs. 21/7319; eudi-wallet.gov.de (FAQ)
 ---
 ## Welches Handy man braucht
 
@@ -21,7 +21,7 @@ Note:
 - Brücke: Forderung der Grünen (Folie „Die Position der Grünen“). Zum Kürzen: Folie weglassen.
 
 Details:
-Stand: Architekturdokumentation v0.20.0 (27.11.2026), Kapitel 2.5: „Android 14 or later“, „iOS 26.4 or later … required to comply with BSI TLS requirements“, Sicherheitspatches „not older than 7 months“ (seit v0.19.0 vom 09.11.2026). NFC gilt für beide Systeme (eID-Karte lesen).
+Stand: Architekturdokumentation v0.20.1 (04.12.2026), Kapitel 2.5, unverändert seit v0.20.0: „Android 14 or later“, „iOS 26.4 or later … required to comply with BSI TLS requirements“, Sicherheitspatches „not older than 7 months“ (seit v0.19.0 vom 09.11.2026). NFC gilt für beide Systeme (eID-Karte lesen).
 
 Geprüft 30.11.2026: Drs. 21/7319 (Frage 20, Juli 2026) nennt noch „Android (ab Version 13) und iOS (ab Version 18)“ und schätzt dafür mehr als 80 Prozent der Geräte. Die neuere Architekturdokumentation gilt; für die neuen Mindestversionen gibt es keine Schätzung.
 

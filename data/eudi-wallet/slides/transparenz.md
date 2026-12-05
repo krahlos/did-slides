@@ -5,10 +5,10 @@ layout: default
 
 - **Recherche**: Claude (vor allem Opus 5.5), ab 3. November 2026
 - **Gliederung und Folienentwurf**: Claude (vor allem Opus 5.5), November 2026
-- **Überarbeitung**: mehrere Sitzungen bis 30. November 2026; Entscheidungen über Inhalt und Aufbau: krahlos
+- **Überarbeitung**: mehrere Sitzungen bis 5. Dezember 2026; Entscheidungen über Inhalt und Aufbau: krahlos
 - **Vorgaben an die KI**: nur Primärquellen, nüchtern, keine Propaganda
 - **Quellen**: auf jeder Folie, vollständig per QR-Code
-- **Faktenprüfung**: 30. November 2026, durch Claude gegen die Quellen
+- **Faktenprüfung**: 30. November 2026, Nachprüfung zum Redaktionsschluss am 5. Dezember 2026, durch Claude gegen die Quellen
 
 Note:
 - Recherche und Texte: Opus 5.5; einzelne Hilfsagenten zum Lesen von Webseiten: Haiku 5.5.

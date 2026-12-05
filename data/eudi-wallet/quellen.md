@@ -23,6 +23,7 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 ## Primärquellen: andere EU-Staaten
 
 - [Dänemark: AltID (digst.dk, 03.06.2026)](https://digst.dk/nyheder/nyhedsarkiv/2026/juni/nu-kan-du-downloade-altid/),
+- [Dänemark: Gesundheitskarte in AltID (digst.dk, 03.12.2026)](https://digst.dk/nyheder/nyhedsarkiv/2026/december/faa-sundhedskortet-i-altid/),
   [AltID für Bürger (Grundlage „lov 301“)](https://digst.dk/it-loesninger/altid/borger/)
 - [Italien: IT-Wallet (innovazione.gov.it, 23.11.2026)](https://innovazione.gov.it/notizie/articoli/it-wallet-al-via-il-portafoglio-pubblico-con-nuovi-documenti-digitali-e-maggiore-sicurezza/)
 - [Rumänien: RO Wallet](https://rowallet.gov.ro/en/despre-proiect)
@@ -57,7 +58,7 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 - [Vorstellung von d-you, 09.09.2026](https://eudi-wallet.gov.de/news/d-you-name-logo-eudi-wallet)
 - [Bug-Bounty-Programm](https://eudi-wallet.gov.de/news/d-you-wallet-bug-bounty-programm)
 - [Digitale Nachweise: einfach, sicher, datensparsam](https://eudi-wallet.gov.de/news/digitale-nachweise-einfach-sicher-datensparsam)
-- [Architekturdokumentation der staatlichen Wallet (openCoDE), v0.20.0](https://bmi.usercontent.opencode.de/eudi-wallet/wallet-development-documentation-public/latest/),
+- [Architekturdokumentation der staatlichen Wallet (openCoDE), v0.20.1](https://bmi.usercontent.opencode.de/eudi-wallet/wallet-development-documentation-public/latest/),
   [Versionen](https://gitlab.opencode.de/bmi/eudi-wallet/wallet-development-documentation-public/-/tags)
 - [openCoDE: Konsultationsprozess eIDAS 2 (Zeitleiste, Open Online Consultations)](https://gitlab.opencode.de/bmi/eudi-wallet/eidas2)
 - [openCoDE: DIF-AG, Technische Richtlinie TR-03189 (Stand 19.11.2026)](https://bmi.usercontent.opencode.de/eudi-wallet/eidas2/spotlight/difag/)

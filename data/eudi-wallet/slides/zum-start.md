@@ -14,7 +14,7 @@ source: BMDS-PM 53/2026; d-you.gov.de; A-Trust; Deutsche Post; Drs. 21/7319; Com
 
 Note:
 
-- Rund 40 Launch-Partner laut BMDS, Partnerseite rund 80, ohne Termine. Zum Start: Alter nachweisen, Verträge abschließen.
+- Rund 40 Launch-Partner laut BMDS, Partnerseite rund 45 (Stand 5.12.), ohne Termine. Zum Start: Alter nachweisen, Verträge abschließen.
 - Beispiele: Postident als indirekter Hebel, Krankenkassen (Gesundheits-ID), A-Trust (QES).
 - Banken nicht zum Start (Common Codes); Sparkassen und Volksbanken kommen 2027, nächste Folie.
 - Frage Rossmann: nur Medienbericht. Pflicht für Telekom und Energie ab 24.12.2027.
@@ -39,4 +39,6 @@ Vodafone: „Identität beim SIM-Karten-Kauf verifizieren“; E.ON: „Verifizie
 
 Frage „Was bringt mir das bei Rossmann?“: Rossmann steht in der PM 53/2026, aber nicht auf der Partnerseite von d-you.gov.de. Laut Medienbericht plant Rossmann die Alterskontrolle an Selbstbedienungskassen (iBusiness); nur als Bericht nennen, nicht als Ankündigung. Einordnen: Telekom- und Energieanbieter müssen die Wallet ab 24.12.2027 akzeptieren, wo sie gesetzlich oder vertraglich starke Authentifizierung verlangen, Kleinst- und Kleinunternehmen ausgenommen (Art. 5f Abs. 2 VO (EU) 2024/1183).
 
-Geprüft 30.11.2026: Startumfang laut d-you.gov.de/faq: „Zum Start kannst du dich digital ausweisen und Nachweise speichern.“ Der Führerschein soll ab Start kommen (ebd.); netzpolitik.org berichtete im September noch „nur der Ausweis“. Die Partnerseite d-you.gov.de/funktionen zeigt rund 80 Partner, ohne Termine; A-Trust, Rossmann, BVR, KfW und DRV fehlen dort.
+Geprüft 30.11.2026: Startumfang laut d-you.gov.de/faq: „Zum Start kannst du dich digital ausweisen und Nachweise speichern.“ Der Führerschein soll ab Start kommen (ebd.); netzpolitik.org berichtete im September noch „nur der Ausweis“. Die Partnerseite d-you.gov.de/funktionen zeigte am 30.11. rund 80 Partner, ohne Termine; A-Trust, Rossmann, BVR, KfW und DRV fehlen dort.
+
+Geprüft 5.12.2026 (Redaktionsschluss): Startumfang, Führerschein-Planung („nach aktueller Planung am 2. Januar 2027“) und Mindestversionen in der FAQ unverändert. Die Partnerseite hat jetzt 49 Einträge, rund 45 Organisationen (einige mehrfach), ohne Termine. Gelistet: Deutsche Post (POSTIDENT), Techniker Krankenkasse, Vodafone, E.ON, Sparkassen-Finanzgruppe. Nicht gelistet: A-Trust, KfW. Ob die Zahl 80 vom 30.11. ein Zählfehler war oder die Seite gekürzt wurde, ist nicht feststellbar. Keine neuen Meldungen auf eudi-wallet.gov.de/news nach dem 13.10.2026.

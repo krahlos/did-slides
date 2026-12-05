@@ -1,6 +1,6 @@
 ---
 layout: diagram
-source: eudi-wallet.gov.de; Drs. 21/7319; Architekturdokumentation v0.20.0
+source: eudi-wallet.gov.de; Drs. 21/7319; Architekturdokumentation v0.20.1
 ---
 ## Wie ein Nachweis weitergegeben wird
 
@@ -29,7 +29,7 @@ Vor der Anzeige prüft die Wallet, ob die Anfrage zum registrierten Anwendungsfa
 
 Ohne Rückfrage: Laut Drs. 21/7319 (Antwort zu Frage 9) ist jeder Nachweis mit ECDSA signiert. Das erlaubt die Prüfung auf Echtheit, „ohne dass ein ‚Rückruf‘ an den Aussteller (‚Phone Home‘) erforderlich ist“. Der Aussteller erfährt also nicht, wo man den Ausweis vorzeigt.
 
-Wie der Dienst prüft (Architekturdokumentation v0.20.0, geprüft 5.12.2026): Der PID-Provider signiert den Ausweis-Nachweis mit seinem privaten Schlüssel (pp_pid_auth_prvk); der Dienst prüft ihn mit dem passenden öffentlichen Schlüssel (pp_pid_auth_pubk), Kapitel 2.2 und 3.2.2, Schritt 040–041. Öffentliche Schlüssel werden laut Kapitel 2.3 „through PKIs, trust lists, or directly“ verteilt; für den PID-Schlüssel nennt die Dokumentation keinen bestimmten Weg, also nicht mehr behaupten.
+Wie der Dienst prüft (Architekturdokumentation v0.20.0, geprüft 5.12.2026): Der PID-Provider signiert den Ausweis-Nachweis mit seinem privaten Schlüssel (pp_pid_auth_prvk); der Dienst prüft ihn mit dem passenden öffentlichen Schlüssel (pp_pid_auth_pubk), Kapitel 2.2 und 3.2.2, Schritt 040–041. Öffentliche Schlüssel werden laut Kapitel 2.3 „through PKIs, trust lists, or directly“ verteilt; für den PID-Schlüssel nennt die Dokumentation keinen bestimmten Weg, also nicht mehr behaupten. v0.20.1 (04.12.2026) nennt zusätzlich einen „Trust List Provider“, der Listen vertrauenswürdiger Stellen unter trustlists.eudihub.de veröffentlicht (Kapitel 2.1); ob der PID-Schlüssel darüber verteilt wird, steht dort nicht ausdrücklich.
 
 Selektive Offenlegung trotz Signatur: Formate sind SD-JWT VC und mdoc (ISO/IEC 18013-5). Die Wallet entfernt nicht angefragte Angaben (bei SD-JWT VC die „Disclosures“, bei mdoc die „IssuerSignedItemBytes“), Kapitel 3.2.2, Schritt 018. Die Signatur des Ausstellers bleibt dabei gültig.
 

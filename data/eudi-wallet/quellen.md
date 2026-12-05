@@ -66,6 +66,7 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 - [GitHub: App-Texte mit Adresse der Sperr-Website](https://github.com/german-national-wallet/de-eudi-wallet-android/blob/main/resources-logic/src/main/res/values-de/string_figma.xml)
 - [App-Seite mit Schutz bei Smartphoneverlust](https://eudi-wallet.gov.de/app)
 - [Quellcode auf GitHub (german-national-wallet)](https://github.com/german-national-wallet)
+- [BSI: Beschleunigte Sicherheitszertifizierung (BSZ)](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Zertifizierung-und-Anerkennung/Zertifizierung-von-Produkten/Beschleunigte-Sicherheitszertifizierung/beschleunigte-sicherheitszertifizierung_node.html)
 - [SPRIND: Funke EUDI Wallet Prototypes](https://www.sprind.org/en/actions/challenges/eudi-wallet-prototypes)
 - [SPRIND: Overview „EUDI Wallet Prototypes“, 09.07.2024](https://cms.system.sprind.org/uploads/EUDI_Wallet_Overview_20240709_EN_ffaec3139d.pdf)
 - [SPRIND-Pressemitteilung, 11.04.2024](https://cms.system.sprind.org/uploads/2400411_Pressemitteilung_SPRIND_Funke_EUDI_Wallet_Prototyp_long_EN_b2cc8834f2.pdf)

@@ -616,14 +616,14 @@
 <section class="slide layout-default">
 <div class="content"><h2>Wer prüft die Sicherheit?</h2>
 <ul>
-<li><strong>BSI</strong>: zum Start eine Sicherheitseinschätzung nach seinen Richtlinien</li>
-<li><strong>Beschleunigte Zertifizierung</strong>: für App und Schlüsseldienst angestrebt</li>
-<li><strong>Volle Zertifizierung</strong>: erst mit allen Funktionen</li>
+<li><strong>Zum Start</strong>: Sicherheitseinschätzung nach BSI-Richtlinien, noch kein Zertifikat</li>
+<li><strong>Angestrebt</strong>: erstes BSI-Zertifikat im Kurzverfahren<sup class="fn">1</sup> für App und Schlüsseldienst</li>
+<li><strong>Später</strong>: volles BSI-Zertifikat, wenn alle Funktionen da sind</li>
 <li><strong>Quellcode</strong>: offen, dazu eine Prüfung des Codes</li>
 <li><strong>Bug-Bounty</strong>: Prämien für gefundene Lücken seit Mitte September 2026, bis 40.000 US-Dollar</li>
 </ul>
-</div>
-<footer><span>4 · Sicherheit</span><span>Drs. 21/7319; eudi-wallet.gov.de</span><span>29 / 46</span></footer><aside class="notes"><ul>
+<ol class="footnotes"><li>Beschleunigte Sicherheitszertifizierung: schlankes Prüfverfahren des BSI mit kurzer, planbarer Dauer</li></ol></div>
+<footer><span>4 · Sicherheit</span><span>Drs. 21/7319; eudi-wallet.gov.de; BSI (Beschleunigte Sicherheitszertifizierung)</span><span>29 / 46</span></footer><aside class="notes"><ul>
 <li>Auf der Folie vereinfacht: Richtlinien = TR‑03189 und TR‑03107; Code-Prüfung nach OWASP.</li>
 <li>Zum Go-Live Anfang Januar 2027: Sicherheitseinschätzungen nach TR‑03189 und TR‑03107; Zertifizierung erst später.</li>
 <li>Bug-Bounty über HackerOne, bis 40.000 US-Dollar.</li>
@@ -631,6 +631,7 @@
 <li>Nur Maßnahmen nennen, nicht bewerten; Kritik im Kapitel „Was wird kritisiert?“.</li>
 </ul>
 </aside><aside class="details"><p>Drs. 21/7319, Antwort zu Frage 18: „Zum Go-Live Anfang Januar 2027 werden die Sicherheitseinschätzungen nach TR‑03189 und TR‑03107 vorliegen. Es wird zudem eine Beschleunigte Sicherheitszertifizierung (BSZ) für die Wallet-App und die Wallet Secure Cryptographic Application (WSCA) angestrebt. Die Zertifizierung der staatlichen EUDI-Wallet nach TR‑03189 wird zu einem späteren Zeitpunkt, wenn diese alle eIDAS‑2.0-Funktionen enthält, erfolgen.“</p>
+<p>Beschleunigte Sicherheitszertifizierung (BSZ): laut BSI ein „schlanker Ansatz zur Zertifizierung von IT-Produkten“, mit dem Ziel, die Dauer „relativ gering und insbesondere planbar“ zu halten; setzt die Norm EN 17640 (FiT CEM) um. Wallet Secure Cryptographic Application (WSCA) und Wallet-Instanz sind eigene Geltungsbereiche (bsi.bund.de, geprüft 5.12.2026). Einen Termin für die BSZ von d-you nennt die Bundesregierung nicht.</p>
 <p>Danach entscheidet die Bundesregierung „unter Berücksichtigung eventueller Restrisiken“ über den Start. Das Zitat steht auch auf der Folie „Sicherheit“ im Kapitel „Was wird kritisiert?“; hier nur die Maßnahmen nennen, nicht bewerten.</p>
 <p>Bug-Bounty (eudi-wallet.gov.de, 13.10.2026): über HackerOne, zuerst App und Dienste im Hintergrund in der Testumgebung, schrittweise erweitert (PID-Provider, EUDI Hub, Prüf-App, Sperr-Website). Prämien von 15.000 bis 40.000 US-Dollar für „außergewöhnlich schwerwiegende“ Lücken. Common Codes bewertet die Meldungen abschließend.</p>
 <p>Quellcode: GitHub-Organisation „german-national-wallet“ (Apps unter EUPL-1.2, Bibliotheken und Backend unter Apache-2.0, geprüft 29.11.2026; QR-Code auf der Folie „Was wo gespeichert wird“). Architektur offen auf openCoDE.</p>

@@ -226,9 +226,20 @@ sup.fn { font-size: .55em; line-height: 0; color: var(--accent); font-weight: 70
 /* ---- Presenter view ---- */
 body.presenter { background: #1b1f27; color: #e8ebf0; }
 .pv { position: fixed; inset: 0; display: grid; grid-template-columns: 3fr 2fr; grid-template-rows: auto 1fr 1fr; gap: 16px; padding: 16px; }
-.pv-bar { grid-column: 1 / -1; display: flex; gap: 40px; align-items: baseline; font-size: 22px; }
+.pv-bar { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px 40px; align-items: baseline; font-size: 22px; }
+.pv-chapters { flex-basis: 100%; position: relative; display: flex; gap: 2px; font-size: 14px; }
+.pv-chapters span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 4px 8px; background: #2a303c; }
+.pv-chapters span { cursor: pointer; }
+.pv-chapters b { font-variant-numeric: tabular-nums; opacity: .7; margin-right: 4px; }
+.pv-chapters .done { opacity: .45; }
+.pv-chapters .cur { background: #3d4d70; font-weight: 700; }
+.pv-here, .pv-plan { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1px; }
+.pv-here { background: #fff; }
+.pv-plan { background: #ffa94d; }
 .pv-time { font-size: 44px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .pv-time.over { color: #ff6b6b; }
+.pv-end { font-variant-numeric: tabular-nums; opacity: .8; }
+.pv-end.over { color: #ffa94d; opacity: 1; }
 .pv-time { cursor: pointer; }
 .pv-time.paused { opacity: .5; }
 .pv-keys { margin-left: auto; opacity: .6; }

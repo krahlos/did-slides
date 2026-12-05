@@ -112,8 +112,23 @@
     const n = slides[idx].querySelector('.notes'), d = slides[idx].querySelector('.details');
     document.querySelector('.pv-notes').innerHTML = (n ? n.innerHTML : '<p class="none">Keine Notizen</p>') +
       (d && document.body.classList.contains('show-details') ? `<div class="pv-details">${d.innerHTML}</div>` : '');
+    document.querySelectorAll('.pv-chapters span').forEach(c => {
+      c.classList.toggle('done', +c.dataset.to < idx);
+      c.classList.toggle('cur', +c.dataset.from <= idx && idx <= +c.dataset.to);
+    });
+    document.querySelector('.pv-here').style.left = `${(idx + 0.5) / slides.length * 100}%`;
     slideLabel = `Folie ${idx + 1} / ${slides.length}` + (stepsOf(idx) ? ` · Schritt ${step} / ${stepsOf(idx)}` : '');
     tick();
+  }
+  // Chapter bar: one segment per chapter (from each section slide), as wide as its slides; name from the section footer
+  function chapterBar() {
+    const starts = slides.map((s, i) => (s.classList.contains('layout-section') ? i : -1)).filter(i => i > 0);
+    return [0, ...starts].map((from, k, a) => {
+      const to = k + 1 < a.length ? a[k + 1] - 1 : last;
+      const f = slides[Math.min(from + 1, last)].querySelector('footer span'); // section slides have no footer text
+      const name = k === 0 && !slides[0].classList.contains('layout-section') ? 'Einstieg' : (f ? f.textContent.replace(/^\d+ · /, '') : '');
+      return `<span data-from="${from}" data-to="${to}" style="flex: ${to - from + 1}" title="Folie ${from + 1} · ${name}"><b>${from + 1}</b> ${name}</span>`;
+    }).join('');
   }
   let slideLabel = '';
   function tick() {
@@ -130,16 +145,26 @@
     st.textContent = document.body.classList.contains('no-slide-time') ? '' : ` · ${mm(onSlide)} / ${mm(SLIDE_MAX)}`;
     st.classList.toggle('slow', onSlide > SLIDE_MAX);
     el.classList.toggle('over', TARGET_MIN > 0 && sec > TARGET_MIN * 60);
+    // Forecast from the pace so far (time to reach this slide / slides passed); changes on each click, after 20 % of the slides (slide 10 of 46)
+    const end = document.querySelector('.pv-end'), done = idx - 1, reached = Math.floor(slideStart / 1000);
+    const eta = Math.max(sec, Math.round(reached + reached / Math.max(1, done) * (slides.length - idx)));
+    end.textContent = TARGET_MIN && !idle() && idx + 1 >= Math.ceil(slides.length * 0.2) ? `Ende ca. ${mm(eta)}` : '';
+    end.classList.toggle('over', !!end.textContent && eta > TARGET_MIN * 60);
+    const plan = document.querySelector('.pv-plan'); // where the time says you should be
+    plan.hidden = !TARGET_MIN || idle();
+    plan.style.left = `${Math.min(1, sec / (TARGET_MIN * 60 || 1)) * 100}%`;
   }
   if (presenter) {
     document.body.classList.add('presenter');
     document.title = 'Referentenansicht – ' + document.title;
     document.body.insertAdjacentHTML('afterbegin',
-      '<div class="pv"><div class="pv-bar"><span class="pv-time"></span>' +
-      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie</span></div>' +
+      '<div class="pv"><div class="pv-bar"><span class="pv-time"></span><span class="pv-end"></span>' +
+      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie</span>' +
+      `<div class="pv-chapters">${chapterBar()}<i class="pv-plan" title="laut Zeit"></i><i class="pv-here" title="aktuelle Folie"></i></div></div>` +
       '<div class="pv-cur"><div class="pv-label"><span></span><span class="pv-st"></span></div></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
     document.querySelector('.pv-cur').append(deck);
     document.querySelector('.pv-time').addEventListener('click', toggleTimer);
+    document.querySelectorAll('.pv-chapters span').forEach(c => c.addEventListener('click', () => go(+c.dataset.from, 0))); // jump to the chapter slide
     nextDeck = deck.cloneNode(true);
     document.querySelector('.pv-next').append(nextDeck);
     other = window.opener;

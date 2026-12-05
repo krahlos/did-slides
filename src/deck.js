@@ -1,6 +1,6 @@
 // Slide controller. Runs via double-click (file://): no modules, no fetch.
 // Touch: swipe or tap right/left = next/back. Phones in portrait: slides stack and scroll (reading mode).
-// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer · Z time per slide · B or . black screen · + / - notes size (presenter view)
+// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer · Z time per slide · B or . black screen · + / - notes size (presenter view) · O overview
 //       Shift+E / Shift+G / Shift+D = theme eu / gruene / did (src/<theme>.style.css)
 //       digits + Enter = jump to slide (1 5 Enter -> slide 15), Esc cancels, Backspace deletes a digit
 // On-screen labels stay German: they are part of the talk.
@@ -112,6 +112,26 @@
     if (d) localStorage.setItem('pv-notes', px);
     document.documentElement.style.setProperty('--pv-notes', px + 'px');
   }
+  // Overview (O): all slides as small copies in a grid; a click jumps there, O or Esc closes. Only in this window.
+  let overview = null;
+  function toggleOverview() {
+    if (overview) { overview.remove(); overview = null; return; }
+    overview = document.body.appendChild(document.createElement('div'));
+    overview.className = 'overview';
+    slides.forEach((s, i) => {
+      const t = overview.appendChild(document.createElement('button'));
+      t.className = 'ov-tile' + (i === idx ? ' cur' : '');
+      t.dataset.no = i + 1;
+      const c = s.cloneNode(true);
+      c.classList.add('active');
+      c.querySelectorAll('.step').forEach(e => e.classList.add('shown'));
+      const d = t.appendChild(document.createElement('div')); // same frame as the deck, scaled to the tile
+      d.className = 'deck';
+      d.append(c);
+      t.addEventListener('click', () => { toggleOverview(); go(i, 0); });
+    });
+    overview.querySelector('.cur').scrollIntoView({ block: 'center' });
+  }
   const resetTimer = () => setTimer({ acc: 0, since: null });
   const toggleTimer = () => setTimer(timer.since === null ? { acc: timer.acc, since: Date.now() } : { acc: elapsed(), since: null });
 
@@ -171,7 +191,7 @@
     document.title = 'Referentenansicht – ' + document.title;
     document.body.insertAdjacentHTML('afterbegin',
       '<div class="pv"><div class="pv-bar"><span class="pv-time"></span><span class="pv-end"></span><span class="pv-now" title="Uhrzeit"></span>' +
-      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie · B schwarz · +/− Notizen</span>' +
+      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie · B schwarz · +/− Notizen · O Übersicht</span>' +
       `<div class="pv-chapters">${chapterBar()}<i class="pv-plan" title="laut Zeit"></i><i class="pv-here" title="aktuelle Folie"></i></div></div>` +
       '<div class="pv-cur"><div class="pv-label"><span></span><span class="pv-st"></span></div></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
     document.querySelector('.pv-cur').append(deck);
@@ -227,6 +247,7 @@
     else if (jump && k === 'Enter') { const n = parseInt(jump, 10); setJump(''); if (n > 0) go(Math.min(n, slides.length) - 1, 0); }
     else if (jump && k === 'Backspace') setJump(jump.slice(0, -1));
     else if (jump && k === 'Escape') setJump('');
+    else if (overview && k === 'Escape') toggleOverview();
     else if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(k)) next();
     else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(k)) prev();
     else if (k === 'Home') go(0, 0);
@@ -239,6 +260,7 @@
     else if (k === 'p') resetTimer();
     else if (k === 'z') setSlideTime(!document.body.classList.contains('no-slide-time'));
     else if (k === 'b' || k === '.') setBlack(!document.body.classList.contains('black'));
+    else if (k === 'o') toggleOverview();
     else if (presenter && (k === '+' || k === '-')) notesSize(k === '+' ? 2 : -2);
     else return;
     e.preventDefault();

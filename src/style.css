@@ -23,6 +23,17 @@ body { font-family: "Atkinson Hyperlegible", system-ui, sans-serif; color: var(-
   font-size: 40px; line-height: 1.35;
 }
 .slide.active { opacity: 1; visibility: visible; }
+/* Overview (O): tiles of 240 px = slides at 1/8 */
+.overview { position: fixed; inset: 0; z-index: 200; overflow: auto; display: grid; grid-template-columns: repeat(auto-fill, 240px);
+  justify-content: center; gap: 28px 12px; padding: 16px 16px 32px; background: #1b1f27; }
+.ov-tile { position: relative; width: 240px; height: 135px; padding: 0; border: 0; overflow: visible; cursor: pointer; background: none;
+  font: inherit; line-height: inherit; text-align: left; color: inherit; }
+.ov-tile .deck { transform: scale(.125); overflow: hidden; pointer-events: none; }
+.ov-tile .slide { transition: none; }
+.ov-tile::after { content: attr(data-no); position: absolute; top: 100%; left: 0; padding-top: 2px; font: 14px/1 sans-serif; color: #c3c9d4; }
+.ov-tile.cur { outline: 3px solid #ffa94d; outline-offset: 2px; }
+.ov-tile:hover { outline: 3px solid #9db8ff; outline-offset: 2px; }
+.overview .notes, .overview .details { display: none !important; }
 .content { position: absolute; inset: var(--pad-y) var(--pad-x) 150px; display: flex; flex-direction: column; }
 
 h1, h2, h3 { margin: 0 0 .5em; line-height: 1.12; font-weight: 700; }

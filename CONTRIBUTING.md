@@ -23,6 +23,8 @@ Contributions are welcome — no approval needed to get started.
 - Use [Conventional Commits][cc] and [`prek`][prek], since the hooks are anyway enforced on CI
 - PRs are squash-merged with the PR title as commit message, so the title must be a
   Conventional Commit too (e.g. `fix: correct date of the eIDAS vote`); CI checks it
+- The PR text becomes the commit body: fill in the template (Why, changes, Tested) and write it
+  for the git log; notes on review or stacked PRs go in a comment
 
 ## License
 

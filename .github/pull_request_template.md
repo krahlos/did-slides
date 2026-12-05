@@ -1,7 +1,5 @@
-**What is this pull request about?**
+Why: one sentence on the problem or the goal
 
-<!-- Describe the changes as a list of brief points -->
+- change, in short points
 
-- cool feature
-- nice improvement
-- important fix
+Tested: how, e.g. Chromium (Playwright), no console errors

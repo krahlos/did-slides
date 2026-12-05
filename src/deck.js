@@ -155,6 +155,7 @@
     const eta = Math.max(sec, Math.round(reached + reached / Math.max(1, done) * (slides.length - idx)));
     end.textContent = TARGET_MIN && !idle() && idx + 1 >= Math.ceil(slides.length * 0.2) ? `Ende ca. ${mm(eta)}` : '';
     end.classList.toggle('over', !!end.textContent && eta > TARGET_MIN * 60);
+    document.querySelector('.pv-now').textContent = new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) + ' Uhr';
     const plan = document.querySelector('.pv-plan'); // where the time says you should be
     plan.hidden = !TARGET_MIN || idle();
     plan.style.left = `${Math.min(1, sec / (TARGET_MIN * 60 || 1)) * 100}%`;
@@ -163,7 +164,7 @@
     document.body.classList.add('presenter');
     document.title = 'Referentenansicht – ' + document.title;
     document.body.insertAdjacentHTML('afterbegin',
-      '<div class="pv"><div class="pv-bar"><span class="pv-time"></span><span class="pv-end"></span>' +
+      '<div class="pv"><div class="pv-bar"><span class="pv-time"></span><span class="pv-end"></span><span class="pv-now" title="Uhrzeit"></span>' +
       '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie · B schwarz</span>' +
       `<div class="pv-chapters">${chapterBar()}<i class="pv-plan" title="laut Zeit"></i><i class="pv-here" title="aktuelle Folie"></i></div></div>` +
       '<div class="pv-cur"><div class="pv-label"><span></span><span class="pv-st"></span></div></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');

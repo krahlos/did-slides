@@ -254,7 +254,12 @@ body.presenter { background: #1b1f27; color: #e8ebf0; }
 .pv-now { font-variant-numeric: tabular-nums; opacity: .8; }
 .pv-time { cursor: pointer; }
 .pv-time.paused { opacity: .5; }
-.pv-keys { margin-left: auto; opacity: .6; }
+.pv-keys { margin-left: auto; opacity: .6; cursor: pointer; }
+.pv-help { position: fixed; inset: 0; z-index: 150; display: grid; grid-template-columns: repeat(2, minmax(0, 480px)); align-content: center;
+  justify-content: center; gap: 24px 64px; background: #1b1f27; font-size: 20px; cursor: pointer; }
+.pv-help h3 { margin: 0 0 8px; font-size: 16px; text-transform: uppercase; letter-spacing: .08em; opacity: .6; }
+.pv-help p { display: grid; grid-template-columns: 9em 1fr; gap: 16px; margin: 6px 0; }
+.pv-help kbd { font: inherit; font-weight: 700; color: #9db8ff; }
 .pv-time { white-space: nowrap; }
 .pv-st.slow { color: #ffa94d; }
 .pv-cur { grid-row: 2 / 4; position: relative; overflow: hidden; }

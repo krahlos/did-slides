@@ -1,6 +1,6 @@
 // Slide controller. Runs via double-click (file://): no modules, no fetch.
 // Touch: swipe or tap right/left = next/back. Phones in portrait: slides stack and scroll (reading mode).
-// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer · Z time per slide · B or . black screen · + / - notes size (presenter view) · O overview
+// Keys: → Space PgDn = next · ← PgUp = back · Home/End · N notes · S presenter view · D details (presenter view) · F fullscreen · T pause timer · P reset timer · Z time per slide · B or . black screen · + / - notes size (presenter view) · O overview · ? keys (presenter view)
 //       Shift+E / Shift+G / Shift+D = theme eu / gruene / did (src/<theme>.style.css)
 //       digits + Enter = jump to slide (1 5 Enter -> slide 15), Esc cancels, Backspace deletes a digit
 // On-screen labels stay German: they are part of the talk.
@@ -132,6 +132,21 @@
     });
     overview.querySelector('.cur').scrollIntoView({ block: 'center' });
   }
+  // Key overview in the presenter view (?), grouped; ? or Esc closes
+  const HELP = [
+    ['Blättern', [['→ Leertaste', 'weiter'], ['←', 'zurück'], ['Pos1 / Ende', 'erste / letzte Folie'], ['Nummer + Enter', 'zu Folie springen'], ['O', 'Übersicht aller Folien']]],
+    ['Zeit', [['T', 'Timer anhalten / weiter'], ['P', 'Timer zurücksetzen'], ['Z', 'Zeit pro Folie ein / aus']]],
+    ['Referentenansicht', [['D', 'Details unter den Notizen'], ['+ / −', 'Notizen größer / kleiner'], ['?', 'diese Übersicht']]],
+    ['Publikum', [['B / .', 'Bild schwarz'], ['F', 'Vollbild'], ['⇧E / ⇧G / ⇧D', 'Farben EU / Grüne / DI.DAY']]],
+  ];
+  let help = null;
+  function toggleHelp() {
+    if (help) { help.remove(); help = null; return; }
+    help = document.body.appendChild(document.createElement('div'));
+    help.className = 'pv-help';
+    help.innerHTML = HELP.map(([g, rows]) => `<section><h3>${g}</h3>${rows.map(([k, a]) => `<p><kbd>${k}</kbd> ${a}</p>`).join('')}</section>`).join('');
+    help.addEventListener('click', toggleHelp);
+  }
   const resetTimer = () => setTimer({ acc: 0, since: null });
   const toggleTimer = () => setTimer(timer.since === null ? { acc: timer.acc, since: Date.now() } : { acc: elapsed(), since: null });
 
@@ -191,11 +206,12 @@
     document.title = 'Referentenansicht – ' + document.title;
     document.body.insertAdjacentHTML('afterbegin',
       '<div class="pv"><div class="pv-bar"><span class="pv-time"></span><span class="pv-end"></span><span class="pv-now" title="Uhrzeit"></span>' +
-      '<span class="pv-keys">→ / ← blättern · D Details · T Timer Pause · P Timer zurück · Z Zeit pro Folie · B schwarz · +/− Notizen · O Übersicht</span>' +
+      '<span class="pv-keys" title="Tastenübersicht">? Tasten</span>' +
       `<div class="pv-chapters">${chapterBar()}<i class="pv-plan" title="laut Zeit"></i><i class="pv-here" title="aktuelle Folie"></i></div></div>` +
       '<div class="pv-cur"><div class="pv-label"><span></span><span class="pv-st"></span></div></div><div class="pv-next" data-label="Als Nächstes"></div><div class="pv-notes"></div></div>');
     document.querySelector('.pv-cur').append(deck);
     document.querySelector('.pv-time').addEventListener('click', toggleTimer);
+    document.querySelector('.pv-keys').addEventListener('click', toggleHelp);
     document.querySelectorAll('.pv-chapters span').forEach(c => c.addEventListener('click', () => go(+c.dataset.from, 0))); // jump to the chapter slide
     nextDeck = deck.cloneNode(true);
     document.querySelector('.pv-next').append(nextDeck);
@@ -248,6 +264,8 @@
     else if (jump && k === 'Backspace') setJump(jump.slice(0, -1));
     else if (jump && k === 'Escape') setJump('');
     else if (overview && k === 'Escape') toggleOverview();
+    else if (help && k === 'Escape') toggleHelp();
+    else if (presenter && k === '?') toggleHelp();
     else if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(k)) next();
     else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(k)) prev();
     else if (k === 'Home') go(0, 0);

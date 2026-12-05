@@ -44,6 +44,8 @@ presenting, build, repo layout, hooks and licenses are there and not repeated he
   Finish the work, show what changed, propose the commit message(s), then wait for an OK.
 - Small commits using Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:` …).
 - Run `prek run --all-files` before larger commits.
+- PR text: fill in `.github/pull_request_template.md`, it becomes the squash commit body.
+  Stack or base notes go in a PR comment, not the PR text.
 - Agent hooks live in `.agents/hooks/` (linked for Claude as `.claude/hooks`).
 - No codespell or other English spell fixer: it corrupts German text.
 - Do not delete files with `rm`; use `git rm` for tracked files, otherwise ask the user.

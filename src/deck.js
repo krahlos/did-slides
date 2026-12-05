@@ -168,14 +168,22 @@
     e.preventDefault();
   });
 
-  // Touch: swipe left/right or tap the right/left part of the screen. Not when zoomed in or reading.
+  // Touch: swipe left/right or tap the right/left part of the screen. Not when zoomed in.
+  // Reading mode: swipe left/right jumps one slide (up/down scrolls, see style.css); taps do nothing,
+  // and a swipe on something that scrolls sideways (code, table, wide diagram) scrolls it instead.
   let touch = null;
   addEventListener('touchstart', e => { touch = e.touches.length === 1 ? e.touches[0] : null; }, { passive: true });
   addEventListener('touchend', e => {
     const t0 = touch; touch = null;
-    if (!t0 || reading() || e.touches.length || (window.visualViewport && visualViewport.scale > 1.01) || e.target.closest('a')) return;
+    if (!t0 || e.touches.length || (window.visualViewport && visualViewport.scale > 1.01) || e.target.closest('a')) return;
     const t = e.changedTouches[0], dx = t.clientX - t0.clientX, dy = t.clientY - t0.clientY;
-    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) dx < 0 ? next() : prev();
+    const swipe = Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy);
+    if (reading()) {
+      for (let el = e.target; el && el !== document.body; el = el.parentElement) if (el.scrollWidth > el.clientWidth + 1) return;
+      const k = idx + (dx < 0 ? 1 : -1);
+      if (swipe && slides[k]) slides[k].scrollIntoView({ behavior: 'smooth' });
+    }
+    else if (swipe) dx < 0 ? next() : prev();
     else if (Math.abs(dx) < 10 && Math.abs(dy) < 10) t.clientX > innerWidth / 3 ? next() : prev();
   });
 

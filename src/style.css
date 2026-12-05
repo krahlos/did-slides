@@ -248,14 +248,19 @@ body.presenter { background: #1b1f27; color: #e8ebf0; }
 .presenter .step { opacity: .35; }
 .presenter .step.shown { opacity: 1; }
 /* ---- Phones and small tablets in portrait: reading mode ----
-   A 16:9 slide scaled to a portrait screen is too small to read. Here the slides stack and the
-   page scrolls; zoom shrinks the 1920 px design sizes to phone sizes. Same query as READING in
-   deck.js. Every step is shown, notes stay hidden. */
+   A 16:9 slide scaled to a portrait screen is too small to read. Here every slide fills the
+   screen, the slides stack and the page snaps from slide to slide when it scrolls; zoom shrinks
+   the 1920 px design sizes to phone sizes. Same query as READING in deck.js. Every step is
+   shown, notes stay hidden. */
 @media screen and (orientation: portrait) and (max-width: 900px) {
   html:has(body:not(.presenter)), body:not(.presenter) { height: auto; overflow: visible; }
+  html:has(body:not(.presenter)) { scroll-snap-type: y mandatory; }
   body:not(.presenter) .deck { position: static; width: auto; height: auto; transform: none !important; }
-  body:not(.presenter) .slide { position: relative; opacity: 1; visibility: visible; transition: none; zoom: .45; margin-bottom: 16px; }
-  body:not(.presenter) .content { position: static; padding: 80px 56px 48px; }
+  body:not(.presenter) .slide { position: relative; opacity: 1; visibility: visible; transition: none; display: flex; flex-direction: column;
+    min-height: 100vh; min-height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; }
+  body:not(.presenter) .slide > * { zoom: .45; }
+  body:not(.presenter) .content { position: static; flex: 1 0 auto; padding: 80px 56px 48px; }
+  body:not(.presenter) .layout-title { border-left-width: 14px; }
   body:not(.presenter) .slide.has-qr .content { padding-bottom: 32px; }
   body:not(.presenter) footer { position: static; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; margin: 0 56px; padding-bottom: 40px; font-size: 30px; }
   body:not(.presenter) footer span:nth-child(2) { order: 3; flex-basis: 100%; text-align: left; }
@@ -275,10 +280,11 @@ body.presenter { background: #1b1f27; color: #e8ebf0; }
   body:not(.presenter) .layout-diagram .split, body:not(.presenter) .layout-code .split {
     grid-template-columns: minmax(0, 1fr) !important; grid-auto-flow: row; gap: 48px; }
   body:not(.presenter) .layout-sources .content > ul { columns: 1; }
+  body:not(.presenter) .layout-procon .cols { flex: none; grid-auto-rows: 1fr; } /* both sides equally tall, not stretched */
   body:not(.presenter) .layout-diagram pre.mermaid { height: auto; overflow-x: auto; justify-content: flex-start; }
   body:not(.presenter) .layout-diagram pre.mermaid svg { height: auto; min-width: var(--w, 0); margin: 0 auto; }
   /* Mermaid measures labels unzoomed (see deck.js); zoomed text runs a bit wider, so let it overflow */
-  body:not(.presenter) .deck.measure .slide { zoom: 1; }
+  body:not(.presenter) .deck.measure .slide > * { zoom: 1; }
   body:not(.presenter) pre.mermaid foreignObject { overflow: visible; }
   body:not(.presenter) .layout-code .split > pre, body:not(.presenter) .algo pre, body:not(.presenter) .layout-table .content { max-height: none; overflow-x: auto; }
 

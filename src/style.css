@@ -232,9 +232,10 @@ body.presenter { background: #1b1f27; color: #e8ebf0; }
 .pv-time { cursor: pointer; }
 .pv-time.paused { opacity: .5; }
 .pv-keys { margin-left: auto; opacity: .6; }
+.pv-time { white-space: nowrap; }
 .pv-cur { grid-row: 2 / 4; position: relative; overflow: hidden; }
 .pv-next { position: relative; overflow: hidden; }
-.pv-next::before { content: attr(data-label); position: absolute; z-index: 1; top: 0; left: 0; background: #1b1f27; padding: 2px 10px; font-size: 16px; }
+.pv-cur::before, .pv-next::before { font-variant-numeric: tabular-nums; content: attr(data-label); position: absolute; z-index: 1; top: 0; left: 0; background: #1b1f27; padding: 2px 10px; font-size: 16px; }
 .pv-next.end .deck { visibility: hidden; }
 .pv-next.end::after { content: "Ende"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 28px; opacity: .6; }
 .pv-notes { overflow: auto; font-size: 24px; line-height: 1.45; background: #262b35; padding: 16px 24px; }

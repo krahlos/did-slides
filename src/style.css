@@ -98,7 +98,7 @@ body.show-notes:not(.presenter) .slide.active .notes {
 .layout-statement h1, .layout-statement h2 { font-size: 180px; color: var(--accent); letter-spacing: -.02em; margin-bottom: .2em; }
 .layout-statement h2::after { display: none; }
 .layout-statement p { font-size: 52px; max-width: 1450px; }
-.layout-statement .logo-heading img { display: block; height: 260px; width: auto; max-width: 100%; }
+.layout-statement .logo-heading img { display: block; height: 260px; width: auto; max-width: 100%; object-fit: contain; object-position: left; }
 .layout-statement .logo-heading .logo-placeholder { height: 260px; padding: 0 80px; font-size: 72px; }
 /* statement with steps: ~~struck~~ text gets its line drawn on its step */
 .layout-statement del.step { opacity: 1; text-decoration: none; background: linear-gradient(currentColor, currentColor) no-repeat 0 58% / 0 .07em;

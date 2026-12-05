@@ -44,15 +44,30 @@ connection needed — it runs in any current browser.
 | <kbd>Home</kbd> / <kbd>End</kbd> | first / last slide |
 | <kbd>F</kbd> | fullscreen |
 | <kbd>N</kbd> | toggle speaker notes |
-| <kbd>S</kbd> | presenter view (second window: current + next slide, notes, timer) |
+| <kbd>S</kbd> | presenter view in a second window (see below) |
 | <kbd>D</kbd> | presenter view: toggle background details below the notes |
-| <kbd>T</kbd> | pause / resume timer (also a click on the time); it starts on the first step forward from slide 1 |
+| <kbd>T</kbd> | pause / resume the timer (or click the time) |
 | <kbd>P</kbd> | reset timer |
-| <kbd>Z</kbd> | presenter view: hide / show the time on the current slide (in its label, orange after 2 minutes) |
+| <kbd>Z</kbd> | presenter view: hide / show the time per slide |
 | number + <kbd>Enter</kbd> | jump to slide, e.g. <kbd>1</kbd> <kbd>5</kbd> <kbd>Enter</kbd> → slide 15 (<kbd>Esc</kbd> cancels) |
 | <kbd>Shift</kbd>+<kbd>E</kbd> / <kbd>G</kbd> / <kbd>D</kbd> | color theme: EU / Grüne / DI.DAY (default per talk: `theme` in `deck.toml`) |
 
 Jump to a slide with its number in the URL, e.g. `eudi-wallet.index.html#5`.
+
+### Presenter view
+
+Current and next slide, notes and the timer. Both windows stay in sync; keys work in either.
+
+- **Timer**: starts on the first step forward from slide 1, so jumping around before the talk or
+  during the discussion does not start it. Target from `duration` in `deck.toml`; red when over.
+  Survives closing and reopening the presenter view while the slides window stays open.
+- **Time per slide**: in the label above the current slide, e.g. `Folie 9 / 46 · 01:12 / 02:00`;
+  orange after 2 minutes (rule of thumb).
+- **Chapter bar**: one block per chapter, as wide as its slides, with the number of its first
+  slide; click a block to jump there. White line: current slide. Orange line: where the time
+  says you should be (every slide counted equally).
+- **Ende ca.**: forecast of the end from the pace so far, shown after 20 % of the slides;
+  orange when over the target.
 
 On a touchscreen, swipe left/right or tap the right/left part of the slide to go forward/back.
 Phones in portrait show one slide per screen, with every step revealed: swipe up/down or left/right

@@ -50,6 +50,7 @@ connection needed — it runs in any current browser.
 | <kbd>P</kbd> | reset timer |
 | <kbd>Z</kbd> | presenter view: hide / show the time per slide |
 | <kbd>+</kbd> / <kbd>-</kbd> | presenter view: larger / smaller notes (kept for next time) |
+| <kbd>O</kbd> | overview of all slides; click one to jump there (<kbd>O</kbd> or <kbd>Esc</kbd> closes) |
 | <kbd>B</kbd> / <kbd>.</kbd> | black screen for the audience (the "blank" button of most clickers); the presenter view goes on |
 | number + <kbd>Enter</kbd> | jump to slide, e.g. <kbd>1</kbd> <kbd>5</kbd> <kbd>Enter</kbd> → slide 15 (<kbd>Esc</kbd> cancels) |
 | <kbd>Shift</kbd>+<kbd>E</kbd> / <kbd>G</kbd> / <kbd>D</kbd> | color theme: EU / Grüne / DI.DAY (default per talk: `theme` in `deck.toml`) |

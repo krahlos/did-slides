@@ -7,6 +7,7 @@ exclude = [
   '^https://www\.europarl\.europa\.eu/',    # bot protection, 403
   '^https://www\.ebu\.ch/',                 # bot protection, 403
   '^https://www\.gesetze-im-internet\.de/', # times out from GitHub runners, fine locally
+  '^https://www\.recht\.bund\.de/',         # times out from GitHub runners, fine locally
   '^https://www\.bmi\.bund\.de/',           # cookie check, 400
   '^https://dvv\.fi/',                      # bot protection, 403
 ]

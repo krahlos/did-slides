@@ -22,7 +22,8 @@ Note:
 - Rückbezug: „Wer hat schon mal ein Ausweisfoto hochgeladen?“ Antwort in einem Satz: kein Foto, kein Video-Call, nur noch freigeben.
 - Name beiläufig: „d-you, die Wallet des Bundes, startet am 2. Januar.“
 - Einmal mit Ausweis und eID-PIN einlesen, dann mit Wallet-PIN freigeben; nur die angefragten Angaben gehen raus.
-- Nur bei Diensten, die d-you annehmen: nächste Folie.
+- Nur bei Diensten, die d-you annehmen: kommt nach der Einrichtung.
+- Überleitung: „Wie kommt man dran? Zuerst braucht man die eID-PIN.“
 
 Details:
 

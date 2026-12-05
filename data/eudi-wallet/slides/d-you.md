@@ -14,10 +14,11 @@ logos: d-you
 
 Note:
 
-- Anbieter: Common Codes GmbH, Tochter von SPRIND; baut und betreibt d‑you im Auftrag des Digitalministeriums. Ersetzt keinen Ausweis.
+- Ersetzt keinen Ausweis.
 - Einrichtung: App installieren, Bildschirmsperre aktivieren; geht auch mit elektronischem Aufenthaltstitel.
 - Zwei PINs: eID-PIN nur beim Einrichten (und nach „PIN vergessen“), Wallet-PIN bei jeder Vorlage des Ausweises; Namen in der App laut d-you.gov.de/faq.
-- Überleitung: Die Wallet-PIN schützt Schlüssel im d-you-Backend, nicht auf dem Handy. Mehr bei „Wie sicher ist das?“.
+- Die Wallet-PIN schützt Schlüssel im d-you-Backend, nicht auf dem Handy. Mehr bei „Wie sicher ist das?“.
+- Überleitung: „Eingerichtet – und was kann man damit machen?“
 
 Details:
 

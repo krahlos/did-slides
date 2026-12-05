@@ -6,11 +6,11 @@ logos: d-you
 ---
 ## So kommt ihr an d-you
 
-- **Freiwillig und kostenlos**, ersetzt den Ausweis nicht, z. B. bei der Polizeikontrolle
+- **Freiwillig und kostenlos**: ersetzt den Ausweis nicht, z. B. bei der Polizeikontrolle
 - **Einrichten**: Personalausweis per NFC ans Handy halten, eID-PIN eingeben
-- **Eigene Wallet-PIN** festlegen, fertig
+- **Wallet-PIN**: selbst festlegen, fertig
 - **Zwei PINs**: eID-PIN (App: „Karten-PIN“) nur zum Einrichten, Wallet-PIN (App: „Digitaler‑Ausweis‑Code“) beim Vorzeigen des Ausweises
-- **Sperrcode** aus der Einrichtung sicher ablegen, für den Fall, dass das Handy weg ist
+- **Sperrcode**: aus der Einrichtung sicher ablegen, für den Fall, dass das Handy weg ist
 
 Note:
 

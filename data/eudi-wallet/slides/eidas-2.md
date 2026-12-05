@@ -5,9 +5,9 @@ logos: EU
 ---
 ## eIDAS 2.0: jeder Staat bietet eine Wallet an
 
-- **Pflicht** laut EU-Verordnung: mindestens eine Wallet je Mitgliedstaat, EU-weit anerkannt
+- **Pflicht**: mindestens eine Wallet je Mitgliedstaat, EU-weit anerkannt
 - **Freiwillig**: wer keine Wallet nutzt, darf nicht benachteiligt werden
-- **Kostenlos** für Bürgerinnen und Bürger
+- **Kostenlos**: für Bürgerinnen und Bürger
 - **Open Source**: Quellcode der App unter offener Lizenz
 - **Datensparsam**: einzelne Angaben freigeben, Pseudonyme, kein Tracking
 - **Transparent**: Protokoll aller Abfragen in der App

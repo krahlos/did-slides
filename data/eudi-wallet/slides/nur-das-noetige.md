@@ -8,7 +8,7 @@ source: Drs. 21/7319; eudi-wallet.gov.de; Architekturdokumentation
 - **Abgleich mit der Registrierung**: Fragt ein Dienst mehr als registriert, lehnt die Wallet ab
 - **Einmal-Nachweise**: Jede Vorlage nutzt einen neuen Nachweis, zwei Vorlagen lassen sich so nicht verknüpfen
 - **Protokoll in der App**: Wer wann was abgefragt hat
-- **Noch kein Zero-Knowledge-Proof** zum Start
+- **Zero-Knowledge-Proof**: zum Start noch nicht dabei
 
 Note:
 

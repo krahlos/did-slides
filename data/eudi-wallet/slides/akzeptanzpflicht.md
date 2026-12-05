@@ -5,16 +5,16 @@ logos: EU
 ---
 ## Wer die Wallet akzeptieren muss
 
-- **Behörden**, die online identifizieren
+- **Behörden**: wenn sie online identifizieren
 - **Firmen mit sicherer Anmeldung**[^sca]: Banken, Energie, Telekommunikation, Verkehr – ab Ende 2027
-- **Sehr große Online-Plattformen**
+- **Sehr große Online-Plattformen**[^vlop]: wenn sie eine Anmeldung verlangen
 
 [^sca]: Wenn Gesetz oder Vertrag eine besonders sichere Anmeldung verlangen, z. B. beim Online-Banking
+[^vlop]: Mindestens 45 Mio. aktive Nutzer pro Monat in der EU, von der EU-Kommission benannt
 
 Note:
 - Private: spätestens ab 24.12.2027; nicht Kleinst- und Kleinunternehmen.
 - Behörden und sehr große Plattformen: sobald Wallets bereitstehen.
-- „Sehr groß“: mindestens 45 Mio. aktive Nutzer pro Monat in der EU und von der EU-Kommission benannt (Gesetz über digitale Dienste, DSA). Pflicht nur, wenn die Plattform eine Anmeldung verlangt.
 - Nur, wenn der Nutzer es wünscht.
 - Überleitung: Das ist der Hebel für den Alltag, zurück bei „Was kann d‑you?“.
 

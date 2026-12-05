@@ -5,10 +5,10 @@ source: Drs. 21/7319; eudi-wallet.gov.de
 ## Wer prüft die Sicherheit?
 
 - **BSI**: zum Start eine Sicherheitseinschätzung nach seinen Richtlinien
-- **Beschleunigte Zertifizierung** für App und Schlüsseldienst angestrebt
-- **Volle Zertifizierung** erst mit allen Funktionen
-- **Prüfung des Codes** und **offener Quellcode**
-- **Prämien für gefundene Lücken** (Bug-Bounty) seit Mitte September 2026, bis 40.000 US-Dollar
+- **Beschleunigte Zertifizierung**: für App und Schlüsseldienst angestrebt
+- **Volle Zertifizierung**: erst mit allen Funktionen
+- **Quellcode**: offen, dazu eine Prüfung des Codes
+- **Bug-Bounty**: Prämien für gefundene Lücken seit Mitte September 2026, bis 40.000 US-Dollar
 
 Note:
 

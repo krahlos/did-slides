@@ -4,12 +4,12 @@ source: Drs. 21/7319; VO (EU) 2024/1183; d-you.gov.de; BGB
 ---
 ## Noch ohne Termin
 
-- **Mit Pseudonym anmelden**, z. B. bei sozialen Netzwerken
-- **Alter per Zero-Knowledge-Proof**, ohne signierte Daten
-- **Direkt in d-you unterschreiben** (zum Start nur über Partner)
-- **Zahlungen freigeben**
-- **Von Handy zu Handy** Nachweise austauschen
-- **Im EU-Ausland ausweisen**
+- **Pseudonym**: anmelden, z. B. bei sozialen Netzwerken
+- **Alter per Zero-Knowledge-Proof**: nachweisen ohne signierte Daten
+- **Unterschrift**: direkt in d-you, zum Start nur über Partner
+- **Zahlungen**: in der Wallet freigeben
+- **Von Handy zu Handy**: Nachweise austauschen
+- **EU-Ausland**: dort mit d-you ausweisen
 
 Note:
 

@@ -416,13 +416,13 @@
 <div class="content"><h2>Noch ohne Termin</h2>
 <ul>
 <li><strong>Pseudonym</strong>: anmelden, z. B. bei sozialen Netzwerken</li>
-<li><strong>Alter per Zero-Knowledge-Proof</strong><sup class="fn">1</sup>: Der Dienst sieht nur „über 18“, nicht einmal die Signatur</li>
+<li><strong>Alter per Zero-Knowledge-Proof</strong><sup class="fn">1</sup>: „über 18“ beweisen, ohne den Nachweis zu zeigen</li>
 <li><strong>Unterschrift</strong>: direkt in d-you, zum Start nur über Partner</li>
 <li><strong>Zahlungen</strong>: in der Wallet freigeben</li>
 <li><strong>Von Handy zu Handy</strong>: Nachweise austauschen</li>
 <li><strong>EU-Ausland</strong>: dort mit d-you ausweisen</li>
 </ul>
-<ol class="footnotes"><li>Beweist, dass ein gültiger Nachweis vorliegt, ohne ihn zu zeigen. Zum Start sieht der Dienst einen signierten Einmal-Nachweis.</li></ol></div>
+<ol class="footnotes"><li>„Über 18“ geht schon zum Start: Der Dienst bekommt dafür eine Wegwerf-Kopie des Nachweises. Mit Zero-Knowledge-Proof bekommt er nur noch einen kryptografischen Beweis, dass es so einen Nachweis gibt.</li></ol></div>
 <footer><span>3 · Was kann d‑you?</span><span>Drs. 21/7319; VO (EU) 2024/1183; d-you.gov.de; BGB</span><span>21 / 46</span></footer><aside class="notes"><ul>
 <li>Signatur, Pseudonyme, Zahlungsfreigabe und Wallet-zu-Wallet: kein Termin, EU-Durchführungsrechtsakte fehlen.</li>
 <li>Nur „über 18“ zeigen geht schon zum Start, per selektiver Offenlegung ohne Geburtsdatum; ZKP ist der Schritt danach.</li>
@@ -620,16 +620,17 @@
 <ul>
 <li><strong>Selektive Offenlegung</strong>: Der Dienst bekommt nur die Angaben, die er anfragt und die man freigibt</li>
 <li><strong>Abgleich mit der Registrierung</strong>: Fragt ein Dienst mehr als registriert, lehnt die Wallet ab</li>
-<li><strong>Einmal-Nachweise</strong>: Jede Vorlage nutzt einen neuen Nachweis, zwei Vorlagen lassen sich so nicht verknüpfen</li>
+<li><strong>Einmal-Nachweise</strong><sup class="fn">1</sup>: Wegwerf-Kopien mit je eigener Signatur, zwei Abfragen lassen sich darüber nicht verknüpfen</li>
 <li><strong>Protokoll in der App</strong>: Wer wann was abgefragt hat</li>
-<li><strong>Zero-Knowledge-Proof</strong>: zum Start noch nicht dabei</li>
+<li><strong>Zero-Knowledge-Proof</strong>: Der Dienst sieht gar keine Signatur, zum Start noch nicht dabei</li>
 </ul>
-</div>
+<ol class="footnotes"><li>Die Wallet erhält von jedem Nachweis ein Bündel Kopien mit je eigener Signatur des Ausstellers und nutzt jede Kopie nur einmal. Wer seinen Namen teilt, bleibt über den Namen erkennbar.</li></ol></div>
 <footer><span>5 · Sicherheit</span><span>Drs. 21/7319; eudi-wallet.gov.de; Architekturdokumentation</span><span>31 / 46</span></footer><aside class="notes"><ul>
-<li>Selektive Freigabe: nur die angefragten Felder. Einmal-Nachweise: jeder Nachweis nur einmal genutzt.</li>
+<li>Selektive Freigabe: nur die angefragten Felder. Einmal-Nachweise: Bündel von Kopien, jede mit eigener Signatur, jede nur einmal genutzt.</li>
 <li>Grenze: Wer den Namen teilt, bleibt über den Namen erkennbar.</li>
 <li>Der Registrar prüft nicht, ob die Angaben nötig sind (Folie „Datenschutz“).</li>
-<li>Zero-Knowledge-Proofs gibt es zum Start noch nicht, kein Termin.</li>
+<li>Einmal-Nachweise verstecken die Signatur nicht, sie machen sie nur jedes Mal anders. ZKP zeigt gar keine; zum Start noch nicht, kein Termin.</li>
+<li>Bündelgröße und Nachladen: in keiner Quelle, keine Zahl nennen.</li>
 </ul>
 </aside><aside class="details"><p>Drs. 21/7319, Antwort zu Frage 9: „Datenminimierung wird über Selektive Freigabe erreicht. Die Nichtverknüpfbarkeit wird über Einmal-Nachweise (im Kontext der Ausstellung eines Bündels von Einmal-Nachweisen) erreicht.“ Technisch: Die Wallet erhält einen ganzen Satz Nachweise („batch issuance“) und nutzt jeden nur einmal („one-time policy“, Architekturdokumentation 3.2.2).</p>
 <p>Einschränkung: Die Projektseite sagt, zwei Antworten seien nicht verknüpfbar, „sofern die Attribute es nicht zulassen“. Wer seinen Namen teilt, ist über den Namen wiedererkennbar. Die Einmal-Nachweise verhindern nur die Verknüpfung über die Signatur.</p>

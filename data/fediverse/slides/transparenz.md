@@ -5,7 +5,7 @@ layout: default
 
 - **Recherche und Folienentwurf**: Claude Opus 5.5, 23. November 2026
 - **Überarbeitung**: weitere Sitzung am 6. Dezember 2026; Entscheidungen über Inhalt und Aufbau: krahlos
-- **Quellen**: auf jeder Folie, vollständig in der Quellenliste
+- **Quellen**: auf jeder Folie, vollständig per QR-Code
 - **Faktenprüfung**: noch offen
 
 Note:

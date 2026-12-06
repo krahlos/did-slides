@@ -85,6 +85,9 @@ Alle Seiten abgerufen am 23.11.2026.
 - Blacksky Algorithms, Überblick: <https://blackskyweb.xyz/overview/>
 - Berkman Klein Center, Building Blacksky (05.09.2025): <https://cyber.harvard.edu/story/2025-09/building-blacksky>
 - Blacksky, Quellcode: <https://github.com/blacksky-algorithms>
+- Skeets: <https://www.skeetsapp.com/>
+- Skeets im App Store: <https://apps.apple.com/de/app/id6466340923>
+- Blinky im App Store: <https://apps.apple.com/de/app/id6741334901>
 - ATStore (App-Verzeichnis): <https://atstore.fyi/>
 - atproto.com, Lexicon: <https://atproto.com/guides/lexicon>
 

@@ -95,6 +95,12 @@ path = "data/fediverse/img/logos/mu.svg"
 SPDX-FileCopyrightText = "Stichting Modal"
 SPDX-License-Identifier = "LicenseRef-mu-Brand"
 
+# Official mark from the pckt brand page, unmodified, as its published terms allow (see license file).
+[[annotations]]
+path = "data/fediverse/img/logos/pckt.svg"
+SPDX-FileCopyrightText = "pckt"
+SPDX-License-Identifier = "LicenseRef-pckt-Brand"
+
 [[annotations]]
 path = "data/fediverse/img/logos/tangled.svg"
 SPDX-FileCopyrightText = "2025-2026 Tangled Labs Oy"

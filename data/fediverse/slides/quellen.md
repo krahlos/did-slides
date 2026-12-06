@@ -1,5 +1,6 @@
 ---
 layout: sources
+appendix: true
 qr: https://github.com/krahlos/did-slides/blob/main/data/fediverse/quellen.md
 ---
 ## Quellen

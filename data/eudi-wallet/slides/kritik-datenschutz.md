@@ -12,13 +12,13 @@ source: netzpolitik.org; vzbv; heise; Bundestag; Drs. 21/7319; Drs. 21/8625
 
 ### Regierung / Projekt
 
-- Die Alternative würde den Aussteller bei jeder Nutzung einbinden; das BSI hat zugestimmt
+- Ohne Signatur wüsste der Aussteller bei jeder Nutzung, wer sich wann ausweist; das BSI hat zugestimmt
 - Die EU-Vorgaben fehlen noch; Nachlieferung Schritt für Schritt
 - Eine Prüfung, ob Daten nötig sind, sieht das EU-Recht nicht vor
 
 Note:
 - Drei Paare, Kritik und Antwort in derselben Zeile.
-- Signierte Daten: Architekturentscheidung des BMI, „unter Zustimmung des BSI“.
+- Signierte Daten: Alternative „authentifizierter Kanal“ hätte den Aussteller in jede Nutzung eingebunden (Person und Zeitpunkt). Architekturentscheidung des BMI, „unter Zustimmung des BSI“.
 - Pseudonyme und Zero-Knowledge-Proof fehlen zum Start; Bundestag fordert Nachlieferung.
 - Registrierung: „Cookie-Banner 2.0“; eine Angemessenheitsprüfung sieht das EU-Recht nicht vor.
 

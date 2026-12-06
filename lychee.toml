@@ -3,13 +3,14 @@
 
 # Sites that always refuse bots; check these links by hand.
 exclude = [
-  '^https://background\.tagesspiegel\.de/', # paywall, 403
-  '^https://www\.europarl\.europa\.eu/',    # bot protection, 403
-  '^https://www\.ebu\.ch/',                 # bot protection, 403
-  '^https://www\.gesetze-im-internet\.de/', # times out from GitHub runners, fine locally
-  '^https://www\.recht\.bund\.de/',         # times out from GitHub runners, fine locally
-  '^https://www\.bmi\.bund\.de/',           # cookie check, 400
-  '^https://dvv\.fi/',                      # bot protection, 403
+  '^https://background\.tagesspiegel\.de/',  # paywall, 403
+  '^https://www\.europarl\.europa\.eu/',     # bot protection, 403
+  '^https://www\.ebu\.ch/',                  # bot protection, 403
+  '^https://www\.gesetze-im-internet\.de/',  # times out from GitHub runners, fine locally
+  '^https://www\.recht\.bund\.de/',          # times out from GitHub runners, fine locally
+  '^https://www\.bmi\.bund\.de/',            # cookie check, 400
+  '^https://dvv\.fi/',                       # bot protection, 403
+  '^https://d-you\.gov\.de/handy-verloren$', # online only from the d-you launch (2 Jan 2027): remove then
 ]
 
 # Rate limits (429) are not broken links

@@ -31,6 +31,10 @@ presenting, build, repo layout, hooks and licenses are there and not repeated he
   - Trademark law [does not apply outside commercial use][wd]; copyright on the artwork still can.
   - Record the basis in `REUSE.toml`: one annotation per file, terms in `LICENSES/`.
   - Credit via `credit:` where the terms ask for it.
+  - A press kit or brand page the owner publishes for download without restrictions counts as
+    implied consent (BGH I ZR 69/08, I ZR 140/23), but only for its evident purpose: showing the
+    product in a talk about it. Use the files unmodified, imply no endorsement, record the URL
+    and retrieval date in the license file. Ask in writing for anything beyond that.
 
 [wd]: https://www.bundestag.de/resource/blob/1183552/WD-7-037-26.pdf
 

@@ -17,7 +17,9 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 - [EU-Kommission: Durchführungsrechtsakte vom 28.11.2024](https://digital-strategy.ec.europa.eu/en/news/commission-adopts-technical-standards-cross-border-european-digital-identity-wallets)
 - [EU-Kommission: Einigung 2023](https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-final-agreement-eu-digital-identity-wallet)
 - [EU-Kommission: Großpiloten](https://digital-strategy.ec.europa.eu/en/policies/eudi-wallet-implementation)
-- [Architecture and Reference Framework (ARF)](https://eu-digital-identity-wallet.github.io/eudi-doc-architecture-and-reference-framework/arf)
+- [Architecture and Reference Framework (ARF)](https://eu-digital-identity-wallet.github.io/eudi-doc-architecture-and-reference-framework/arf),
+  [v3.0.0: Trust Model](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/v3.0.0/docs/main/06-trust-model.md),
+  [v3.0.0: Annex 2.02, Anforderungen](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/v3.0.0/docs/annexes/annex-2/annex-2.02-high-level-requirements-by-topic.md)
 - [EU-Kommission: EUDI Regulation (Frist „by the end of 2026“)](https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation)
 - [EU-Emblem: Nutzung durch Dritte (2012/C 271/04)](https://european-union.europa.eu/legal-notice_en)
 
@@ -33,7 +35,11 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 - [Schweden: Digg, Zeitplan (21.10.2026)](https://www.digg.se/digitala-tjanster/digital-identitetsplanbok/tidplan-for-stegvis-utveckling-av-digital-identitetsplanbok)
 - [Lettland: varam.gov.lv](https://www.varam.gov.lv/lv/es-digitalas-identitates-maks)
 - [Estland: ria.ee](https://www.ria.ee/en/state-information-system/electronic-identity-eid-and-trust-services/eudi-wallet)
-- [Niederlande: nldigitalgovernment.nl](https://www.nldigitalgovernment.nl/overview/identity/id-wallet/)
+- [Niederlande: nldigitalgovernment.nl](https://www.nldigitalgovernment.nl/overview/identity/id-wallet/),
+  [NL Wallet: Ausstellung der PID (v0.5.0)](https://minbzk.github.io/nl-wallet/v0.5.0/architecture/use-cases/issuance-with-openid4vci.html)
+- [Italien: IT-Wallet, PID-Datenmodell (Spezifikation 1.4.7)](https://italia.github.io/eid-wallet-it-docs/versione-corrente/en/credential-data-model-pid.html),
+  [Sicherheit und Datenschutz](https://italia.github.io/eid-wallet-it-docs/versione-corrente/en/security-privacy-considerations.html)
+- [Dänemark: Integrating with AltID (PDF, v1.0, 24.04.2026)](https://digst.dk/media/pbcnaibj/integrating-with-altid-1.pdf)
 
 ## Primärquellen: Deutschland
 
@@ -111,6 +117,7 @@ Stand der Recherche: 3. November 2026, ergänzt am 29. November 2026. Faktenprü
 - [Tagesspiegel, Kolumne](https://www.tagesspiegel.de/berlin/der-ausweis-zieht-aufs-handy-um-deutschland-startet-digitale-brieftasche-eudi-wallet-16191857.html)
 - [Trending Topics: A-Trust als Launch-Partner](https://www.trendingtopics.eu/a-trust-wird-launch-partner-der-deutschen-eudi-wallet-d-you/)
 - [PC Games Hardware: d-you und alternative Betriebssysteme](https://www.pcgameshardware.de/Gesellschaft-Thema-239328/News/d-you-EUDI-Wallet-Ausweis-Fuehrerschein-Start-2027-1553511/)
+- [vzbv-Gutachten zur Architektur der EUDI-Wallet (Defendo IT, 22.11.2024)](https://www.vzbv.de/sites/default/files/2025-02/vzbv-Gutachten%20zur%20Architektur%20der%20EUDI-Wallet.pdf)
 - [vzbv: Pressemitteilung zum DIdG](https://www.vzbv.de/pressemitteilungen/digitale-brieftasche-d-you-bundestag-muss-beim-schutz-sensibler-daten),
   [Stellungnahme (PDF, 01.09.2026)](https://www.vzbv.de/sites/default/files/2026-09/26-09-01_vzbv_Stellungnahme_Digitale%20Identit%C3%A4tengesetz.pdf)
 

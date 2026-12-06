@@ -94,6 +94,16 @@ node src/build.js              # all talks
 node src/build.js fediverse    # a single talk
 ```
 
+Social cards (link previews on Mastodon, Bluesky, messengers …): every page has Open Graph tags that
+point to `cards/<talk>.png` on GitHub Pages. The images are screenshots of the title slide; the card of
+`index.html` has its own layout with the list of talks. Rendering needs Chromium. Render them again
+after a change to the title, subtitle, event or theme, or to the list of talks:
+
+```sh
+node src/build.js --cards                       # chromium on PATH
+CHROME=/path/to/chrome node src/build.js --cards
+```
+
 New talk: create `data/<talk>/deck.toml` (and `slides/`) and build. The `deck.toml` keys, slide
 layouts and header keys are documented at the top of [`src/build.js`](src/build.js).
 
@@ -104,6 +114,7 @@ data/<talk>/slides/      one .md per slide (files not listed in deck.toml are sk
 data/<talk>/             research notes, img/
 <talk>.index.html        generated – do not edit by hand
 index.html               generated overview of all listed talks (hide one with listed = false)
+cards/                   social card images, rendered with --cards
 ```
 
 ## Development

@@ -1,6 +1,7 @@
 // Builds <talk>.index.html from data/<talk>/deck.toml and data/<talk>/slides/*.md.
 //   node src/build.js            all talks in data/
 //   node src/build.js fediverse  a single talk
+//   node src/build.js --cards    also render the social card images cards/<page>.png (Chromium, see renderCard)
 //
 // deck.toml – talk metadata and slide order; the title slide is generated from it:
 //   title    = "Der digitale Euro"
@@ -50,6 +51,8 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
+const { pathToFileURL } = require('url');
 const { marked } = require('./vendor/marked.min.js');
 const TOML = require('./vendor/smol-toml.cjs');
 const qrcode = require('./vendor/qrcode-generator.js');
@@ -82,6 +85,63 @@ const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/deed.de';
 const LICENSE_LINE = `<p class="license">Folien: krahlos · <a href="${LICENSE_URL}">CC BY 4.0</a></p>`;
 
 const THEMES = ['eu', 'gruene', 'did']; // each has src/<name>.style.css
+
+// Social cards: link previews (Open Graph) fetch the image from the web, so the URLs are absolute.
+// cards/<page>.png is a screenshot of the page (the title slide for a deck), made with --cards.
+const SITE_URL = 'https://krahlos.github.io/did-slides/';
+const CARD = { width: 1200, height: 675 }; // 16:9 like the slides, no letterbox
+const INDEX_INTRO = 'Folien zu europäischen Digitalthemen für den Digital Independence Day.';
+
+function socialMeta(page, file, title, description) {
+  const og = [['type', 'website'], ['locale', 'de_DE'], ['url', SITE_URL + (file === 'index.html' ? '' : file)],
+    ['title', title], ['description', description], ['image', `${SITE_URL}cards/${page}.png`],
+    ['image:width', CARD.width], ['image:height', CARD.height], ['image:alt', `Vorschau: ${title}`]];
+  return [`<meta name="description" content="${esc(description)}">`,
+    ...og.map(([k, v]) => `<meta property="og:${k}" content="${esc(String(v))}">`),
+    '<meta name="twitter:card" content="summary_large_image">'].join('\n');
+}
+
+// ponytail: own flag, not part of every build: screenshots are not byte-identical between runs,
+// so the prek build hook would always see changes. Needs Chromium (CHROME=/path/to/chrome).
+// file: a page in the repo, or the HTML of a page made only for the card (written to a temp file).
+function renderCard(page, file) {
+  const out = path.join(ROOT, 'cards', `${page}.png`);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  if (file.startsWith('<')) {
+    const tmp = path.join(require('os').tmpdir(), `did-slides-card-${page}.html`);
+    fs.writeFileSync(tmp, file);
+    file = path.relative(ROOT, tmp);
+  }
+  execFileSync(process.env.CHROME || 'chromium', ['--headless', '--hide-scrollbars', '--virtual-time-budget=3000',
+    `--window-size=${CARD.width},${CARD.height}`, `--screenshot=${out}`, pathToFileURL(path.join(ROOT, file)).href],
+  { stdio: 'ignore' });
+  console.log(`cards/${page}.png`);
+}
+
+// Card for index.html: like a title slide (bar left, big heading), with one line per talk in its theme color.
+// Fonts inline, so the temp file needs nothing from the repo.
+function indexCard(listed, bar) {
+  const font = w => `@font-face { font-family: "Atkinson Hyperlegible"; font-weight: ${w}; src: url(data:font/woff2;base64,${
+    fs.readFileSync(path.join(ROOT, 'src', 'fonts', `atkinson-hyperlegible-latin-${w}-normal.woff2`)).toString('base64')}); }`;
+  const talks = listed.map(({ deck }) => `<li style="border-color: ${bar(deck.theme)}">${esc(deck.title)}</li>`).join('');
+  return `<!doctype html><html lang="de"><head><meta charset="utf-8"><style>
+${font(400)}
+${font(700)}
+html, body { margin: 0; width: ${CARD.width}px; height: ${CARD.height}px; overflow: hidden; }
+body { box-sizing: border-box; border-left: 20px solid #003399; padding: 64px 80px; display: flex; flex-direction: column;
+  font-family: "Atkinson Hyperlegible", sans-serif; color: #161a22; background: #fff; }
+h1 { font-size: 72px; line-height: 1.05; margin: 0; }
+p { font-size: 28px; color: #555d6b; margin: 20px 0 0; }
+ul { list-style: none; margin: auto 0 0; padding: 0; display: grid; gap: 14px; }
+li { font-size: 30px; font-weight: 700; border-left: 10px solid; padding-left: 18px; }
+footer { margin-top: 36px; font-size: 22px; color: #555d6b; }
+</style></head><body>
+<h1>Vorträge zum DI.DAY</h1>
+<p>${esc(INDEX_INTRO)}</p>
+<ul>${talks}</ul>
+<footer>${esc(displayUrl(SITE_URL))}</footer>
+</body></html>`;
+}
 
 // Code blocks: highlighted at build time; ```algo becomes a numbered LaTeX-style algorithm box.
 let algoNo = 0; // per talk, reset in build()
@@ -270,6 +330,7 @@ function build(talk) {
 <title>${esc(deck.title)}</title>
 <meta name="author" content="krahlos">
 <link rel="license" href="${LICENSE_URL}">
+${socialMeta(talk, `${talk}.index.html`, deck.title, [deck.subtitle, deck.event].filter(Boolean).join(' · ') || 'Vortrag zum DI.DAY')}
 <link rel="stylesheet" href="src/style.css">
 ${THEMES.map(t => `<link rel="stylesheet" href="src/${t}.style.css">`).join('\n')}
 </head>
@@ -290,11 +351,11 @@ ${slides.some(s => s.meta.layout === 'diagram') ? '<script src="src/vendor/merma
 
 // index.html: overview of all listed talks with at least one slide besides the title (stubs stay hidden).
 // Always built from every deck, so a single-talk build keeps the list complete.
-function buildIndex(all) {
+function buildIndex(all, cards) {
   const bar = theme => (fs.readFileSync(path.join(ROOT, 'src', `${theme}.style.css`), 'utf8').match(/--bar:\s*(#[0-9a-f]{3,8})/i) || [, '#003399'])[1];
-  const items = all.map(talk => ({ talk, ...loadDeck(talk) }))
-    .filter(({ deck, slides }) => deck.listed !== false && slides.length > 1)
-    .map(({ talk, deck, slides }) => {
+  const listed = all.map(talk => ({ talk, ...loadDeck(talk) }))
+    .filter(({ deck, slides }) => deck.listed !== false && slides.length > 1);
+  const items = listed.map(({ talk, deck, slides }) => {
       const meta = [`${slides.length} Folien`, Number(deck.duration) ? `ca. ${deck.duration} Minuten` : ''].filter(Boolean).join(' · ');
       return `    <li style="--bar: ${bar(deck.theme)}">
       <a href="${talk}.index.html">
@@ -311,6 +372,7 @@ function buildIndex(all) {
 <title>Vorträge zum DI.DAY</title>
 <meta name="author" content="krahlos">
 <link rel="license" href="${LICENSE_URL}">
+${socialMeta('index', 'index.html', 'Vorträge zum DI.DAY', INDEX_INTRO)}
 <style>
   @font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; src: url(src/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2"); }
   @font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; src: url(src/fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2"); }
@@ -335,7 +397,7 @@ function buildIndex(all) {
 <main>
   <header>
     <h1>Vorträge zum DI.DAY</h1>
-    <p>Folien zu europäischen Digitalthemen für den <a href="https://di.day">Digital Independence Day</a>. Jeder Vortrag ist eine einzelne Seite: mit den Pfeiltasten blättern, sie funktioniert auch offline.</p>
+    <p>${esc(INDEX_INTRO).replace('Digital Independence Day', '<a href="https://di.day">$&</a>')} Jeder Vortrag ist eine einzelne Seite: mit den Pfeiltasten blättern, sie funktioniert auch offline.</p>
   </header>
   <ul>
 ${items.join('\n')}
@@ -350,9 +412,12 @@ ${items.join('\n')}
 `;
   fs.writeFileSync(path.join(ROOT, 'index.html'), out);
   console.log(`index.html: ${items.length} talks`);
+  if (cards) renderCard('index', indexCard(listed, bar));
 }
 
 const all = fs.readdirSync(DATA).filter(d => fs.existsSync(path.join(DATA, d, 'deck.toml')));
-const talks = process.argv.slice(2);
+const args = process.argv.slice(2);
+const talks = args.filter(a => !a.startsWith('--'));
 (talks.length ? talks : all).forEach(build);
-buildIndex(all);
+if (args.includes('--cards')) (talks.length ? talks : all).forEach(t => renderCard(t, `${t}.index.html`));
+buildIndex(all, args.includes('--cards'));

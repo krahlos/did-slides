@@ -9,6 +9,9 @@ presenting, build, repo layout, hooks and licenses are there and not repeated he
 
 - Slide files are named by content, no numbers.
 - `<talk>.index.html` and `index.html` are generated: never edit them by hand, but commit them.
+- Social cards `cards/*.png` are generated too. After a new talk, or a change to a title, subtitle,
+  event, theme or the list of talks, run `node src/build.js --cards` and commit the changed cards
+  (needs Chromium; `CHROME=/path/to/chrome` if it is not on PATH). Look at the images before you commit.
 
 ## Technical rules
 

@@ -1,5 +1,5 @@
 # Publishes the decks on GitHub Pages (Settings > Pages > Source: GitHub Actions).
-# Only what the decks load is uploaded: index.html, *.index.html, src/ and data/*/img/.
+# Only what the decks load is uploaded: index.html, *.index.html, src/, data/*/img/ and cards/.
 name: pages
 
 on:
@@ -29,6 +29,7 @@ jobs:
           mkdir _site
           cp index.html ./*.index.html _site/
           cp -r src _site/src
+          cp -r cards _site/cards
           for d in data/*/img; do
             [ -d "$d" ] && mkdir -p "_site/$d" && cp -r "$d/." "_site/$d/"
           done

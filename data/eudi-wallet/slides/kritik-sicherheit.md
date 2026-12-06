@@ -6,7 +6,7 @@ source: Tagesspiegel Background; netzpolitik.org; Bundestag; Drs. 21/7319; Archi
 
 ### Kritik
 
-- Die Sicherheitsrichtlinie des BSI ist kurz vor dem Start noch nicht veröffentlicht
+- Die BSI-Richtlinie für die Zertifizierung ist kurz vor dem Start noch nicht veröffentlicht
 - Die Sicherheitsberatung wurde spät ausgeschrieben
 - Viele Smartphones bekommen keine aktuellen Updates
 
@@ -18,7 +18,7 @@ source: Tagesspiegel Background; netzpolitik.org; Bundestag; Drs. 21/7319; Archi
 
 Note:
 - Drei Paare, Kritik und Antwort in derselben Zeile.
-- TR-03189: Stand 30.11.2026 keine finale Fassung.
+- TR-03189 = BSI-Richtlinie für die Zertifizierung: Stand 06.12.2026 keine finale Fassung.
 - Zum Start nur Sicherheitseinschätzung, volle Zertifizierung später.
 - Lücke einer Geräteklasse: Wallet Provider sperrt deren Wallets.
 
@@ -31,6 +31,6 @@ BSI-Richtlinie TR-03189: „Eine erste Veröffentlichung … ist zum Ende dieses
 
 Gemeint ist die Technische Richtlinie TR-03189, nach der EUDI-Wallets zertifiziert werden. Bitkom kommentierte im Mai 2026 die Entwurfsfassung 0.9.1 (bitkom.org, Stellungnahme).
 
-Geprüft 30.11.2026: Keine finale Fassung. „Aktuell ist die TR-03189 noch in Erstellung und ist daher nicht öffentlich verfügbar“ (DIF-AG-Seite auf openCoDE, Stand 19.11.2026).
+Geprüft 06.12.2026: Keine finale Fassung. „Aktuell ist die TR-03189 noch in Erstellung und ist daher nicht öffentlich verfügbar“ (DIF-AG-Seite auf openCoDE, Stand 19.11.2026).
 
 Tagesspiegel Background ist hinter Bezahlschranke – nur der Anriss wurde gelesen.

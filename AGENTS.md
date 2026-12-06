@@ -20,8 +20,8 @@ presenting, build, repo layout, hooks and licenses are there and not repeated he
 - Sober design:
   - Atkinson Hyperlegible, light background.
   - Default theme `eu` (EU blue `#003399`, politically neutral).
-  - Optional themes `gruene` and `did` reuse the public brand colors (`src/<theme>.style.css`,
-    `theme` in `deck.toml`, Shift+E/G/D live).
+  - Optional themes `gruene`, `did` and `eurosky` reuse the public brand colors
+    (`src/<theme>.style.css`, `theme` in `deck.toml`, Shift+E/G/D/K live).
   - Their logos and typefaces follow the third-party rule below.
   - Text colors keep at least 4.5:1 contrast. Light brand colors only for bars.
 - Criticism and response (`layout: procon`) always get equal visual weight.
@@ -31,6 +31,10 @@ presenting, build, repo layout, hooks and licenses are there and not repeated he
   - Trademark law [does not apply outside commercial use][wd]; copyright on the artwork still can.
   - Record the basis in `REUSE.toml`: one annotation per file, terms in `LICENSES/`.
   - Credit via `credit:` where the terms ask for it.
+  - A press kit or brand page the owner publishes for download without restrictions counts as
+    implied consent (BGH I ZR 69/08, I ZR 140/23), but only for its evident purpose: showing the
+    product in a talk about it. Use the files unmodified, imply no endorsement, record the URL
+    and retrieval date in the license file. Ask in writing for anything beyond that.
 
 [wd]: https://www.bundestag.de/resource/blob/1183552/WD-7-037-26.pdf
 

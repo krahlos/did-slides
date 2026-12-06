@@ -1,0 +1,11 @@
+Flashes app icon (regular variant), used unmodified to refer to Flashes in a talk about it.
+Basis: implied consent ("schlichte Einwilligung", BGH I ZR 69/08 and I ZR 140/23). The owner
+publishes a press kit for download without restrictions; its evident purpose is showing the
+product when reporting about it. No license, no endorsement implied; revocable.
+
+Press kit: linked as "PressKit" on https://flashes.blue/ (retrieved 2026-12-06)
+Download: https://www.icloud.com/iclouddrive/048hnRNapUbscMmI01P7tK5mg#PressKit
+Shared by: Sebastian Vogelsang (Birdsong Apps GmbH), contact hi@flashes.blue
+File in the archive: PressKit/images/icons/flashes-regular.png (dated 2025-02-03), unmodified
+SHA-256: 7eb626049def8467015b221ff1523feca44dfa8cda464faa145eac86433553e4
+Terms of use stated in the press kit: none.

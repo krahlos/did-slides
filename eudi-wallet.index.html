@@ -416,13 +416,13 @@
 <div class="content"><h2>Noch ohne Termin</h2>
 <ul>
 <li><strong>Pseudonym</strong>: anmelden, z. B. bei sozialen Netzwerken</li>
-<li><strong>Alter per Zero-Knowledge-Proof</strong><sup class="fn">1</sup>: Der Dienst sieht nur „über 18“, nicht einmal die Signatur</li>
+<li><strong>Alter per Zero-Knowledge-Proof</strong><sup class="fn">1</sup>: „über 18“ beweisen, ohne den Nachweis zu zeigen</li>
 <li><strong>Unterschrift</strong>: direkt in d-you, zum Start nur über Partner</li>
 <li><strong>Zahlungen</strong>: in der Wallet freigeben</li>
 <li><strong>Von Handy zu Handy</strong>: Nachweise austauschen</li>
 <li><strong>EU-Ausland</strong>: dort mit d-you ausweisen</li>
 </ul>
-<ol class="footnotes"><li>Beweist, dass ein gültiger Nachweis vorliegt, ohne ihn zu zeigen. Zum Start sieht der Dienst einen signierten Einmal-Nachweis.</li></ol></div>
+<ol class="footnotes"><li>„Über 18“ geht schon zum Start: Der Dienst bekommt dafür eine Wegwerf-Kopie des Nachweises. Mit Zero-Knowledge-Proof bekommt er nur noch einen kryptografischen Beweis, dass es so einen Nachweis gibt.</li></ol></div>
 <footer><span>3 · Was kann d‑you?</span><span>Drs. 21/7319; VO (EU) 2024/1183; d-you.gov.de; BGB</span><span>21 / 46</span></footer><aside class="notes"><ul>
 <li>Signatur, Pseudonyme, Zahlungsfreigabe und Wallet-zu-Wallet: kein Termin, EU-Durchführungsrechtsakte fehlen.</li>
 <li>Nur „über 18“ zeigen geht schon zum Start, per selektiver Offenlegung ohne Geburtsdatum; ZKP ist der Schritt danach.</li>
@@ -620,16 +620,17 @@
 <ul>
 <li><strong>Selektive Offenlegung</strong>: Der Dienst bekommt nur die Angaben, die er anfragt und die man freigibt</li>
 <li><strong>Abgleich mit der Registrierung</strong>: Fragt ein Dienst mehr als registriert, lehnt die Wallet ab</li>
-<li><strong>Einmal-Nachweise</strong>: Jede Vorlage nutzt einen neuen Nachweis, zwei Vorlagen lassen sich so nicht verknüpfen</li>
+<li><strong>Einmal-Nachweise</strong><sup class="fn">1</sup>: Wegwerf-Kopien mit je eigener Signatur, zwei Abfragen lassen sich darüber nicht verknüpfen</li>
 <li><strong>Protokoll in der App</strong>: Wer wann was abgefragt hat</li>
-<li><strong>Zero-Knowledge-Proof</strong>: zum Start noch nicht dabei</li>
+<li><strong>Zero-Knowledge-Proof</strong>: Der Dienst sieht gar keine Signatur, zum Start noch nicht dabei</li>
 </ul>
-</div>
+<ol class="footnotes"><li>Die Wallet erhält von jedem Nachweis ein Bündel Kopien mit je eigener Signatur des Ausstellers und nutzt jede Kopie nur einmal. Wer seinen Namen teilt, bleibt über den Namen erkennbar.</li></ol></div>
 <footer><span>5 · Sicherheit</span><span>Drs. 21/7319; eudi-wallet.gov.de; Architekturdokumentation</span><span>31 / 46</span></footer><aside class="notes"><ul>
-<li>Selektive Freigabe: nur die angefragten Felder. Einmal-Nachweise: jeder Nachweis nur einmal genutzt.</li>
+<li>Selektive Freigabe: nur die angefragten Felder. Einmal-Nachweise: Bündel von Kopien, jede mit eigener Signatur, jede nur einmal genutzt.</li>
 <li>Grenze: Wer den Namen teilt, bleibt über den Namen erkennbar.</li>
 <li>Der Registrar prüft nicht, ob die Angaben nötig sind (Folie „Datenschutz“).</li>
-<li>Zero-Knowledge-Proofs gibt es zum Start noch nicht, kein Termin.</li>
+<li>Einmal-Nachweise verstecken die Signatur nicht, sie machen sie nur jedes Mal anders. ZKP zeigt gar keine; zum Start noch nicht, kein Termin.</li>
+<li>Bündelgröße und Nachladen: in keiner Quelle, keine Zahl nennen.</li>
 </ul>
 </aside><aside class="details"><p>Drs. 21/7319, Antwort zu Frage 9: „Datenminimierung wird über Selektive Freigabe erreicht. Die Nichtverknüpfbarkeit wird über Einmal-Nachweise (im Kontext der Ausstellung eines Bündels von Einmal-Nachweisen) erreicht.“ Technisch: Die Wallet erhält einen ganzen Satz Nachweise („batch issuance“) und nutzt jeden nur einmal („one-time policy“, Architekturdokumentation 3.2.2).</p>
 <p>Einschränkung: Die Projektseite sagt, zwei Antworten seien nicht verknüpfbar, „sofern die Attribute es nicht zulassen“. Wer seinen Namen teilt, ist über den Namen wiedererkennbar. Die Einmal-Nachweise verhindern nur die Verknüpfung über die Signatur.</p>
@@ -798,21 +799,24 @@
 </ul>
 </div><div class="col"><h3>Regierung / Projekt</h3>
 <ul>
-<li>Die Alternative würde den Aussteller bei jeder Nutzung einbinden; das BSI hat zugestimmt</li>
+<li>Ohne Signatur wüsste der Aussteller bei jeder Nutzung, wer sich wann ausweist; das BSI hat zugestimmt</li>
 <li>Die EU-Vorgaben fehlen noch; Nachlieferung Schritt für Schritt</li>
 <li>Eine Prüfung, ob Daten nötig sind, sieht das EU-Recht nicht vor</li>
 </ul>
 </div></div></div>
-<footer><span>6 · Kritik</span><span>netzpolitik.org; vzbv; heise; Bundestag; Drs. 21/7319; Drs. 21/8625</span><span>38 / 46</span></footer><aside class="notes"><ul>
+<footer><span>6 · Kritik</span><span>netzpolitik.org; vzbv; heise; Bundestag; Drs. 21/7319; Drs. 21/8625; ARF</span><span>38 / 46</span></footer><aside class="notes"><ul>
 <li>Drei Paare, Kritik und Antwort in derselben Zeile.</li>
-<li>Signierte Daten: Architekturentscheidung des BMI, „unter Zustimmung des BSI“.</li>
+<li>Signierte Daten: Alternative „authentifizierter Kanal“ hätte den Aussteller in jede Nutzung eingebunden (Person und Zeitpunkt). Architekturentscheidung des BMI, „unter Zustimmung des BSI“.</li>
+<li>EU-Bauplan (ARF 3.0.0) sieht für die PID nur signierte Daten vor; Italien, Niederlande, Dänemark ebenso. Kein Argument der Regierung, nur zur Einordnung.</li>
 <li>Pseudonyme und Zero-Knowledge-Proof fehlen zum Start; Bundestag fordert Nachlieferung.</li>
 <li>Registrierung: „Cookie-Banner 2.0“; eine Angemessenheitsprüfung sieht das EU-Recht nicht vor.</li>
 </ul>
 </aside><aside class="details"><p>Drei Paare, jeweils Kritik und Antwort in derselben Zeile.</p>
 <ol>
-<li><p>Signierte Daten: Kritik laut netzpolitik.org von BSI, BfDI und Forschenden, dazu ein Gutachten für den vzbv. Gegenposition aus Drs. 21/7319: Ein „authentifizierter Kanal“ würde den Aussteller bei jeder Nutzung einbinden; Architekturentscheidung des BMI nach Optionsanalyse von Fachleuten „aus SPRIND, BSI, BMI und BfDI“, „unter Zustimmung des BSI“. Das Datum Oktober 2024 nennt netzpolitik.org, nicht die Drucksache. netzpolitik.org zur Kritik: signierte Daten seien „quasi ein Echtheitssiegel – auch lange nach der Übermittlung“.</p>
-</li>
+<li>Signierte Daten: Kritik laut netzpolitik.org von BSI, BfDI und Forschenden, dazu ein Gutachten für den vzbv. Gegenposition aus Drs. 21/7319: Ein „authentifizierter Kanal“ würde den Aussteller bei jeder Nutzung einbinden; Architekturentscheidung des BMI nach Optionsanalyse von Fachleuten „aus SPRIND, BSI, BMI und BfDI“, „unter Zustimmung des BSI“. Das Datum Oktober 2024 nennt netzpolitik.org, nicht die Drucksache. netzpolitik.org zur Kritik: signierte Daten seien „quasi ein Echtheitssiegel – auch lange nach der Übermittlung“.</li>
+</ol>
+<p>Einordnung (eigene Recherche, kein Argument der Regierung): Der technische Bauplan der EU, das Architecture and Reference Framework (ARF 3.0.0), sieht für die PID signierte Daten vor. Der Dienst „verifies the signature over the PID or attestation“ (Kapitel 6, Trust Model); für mdoc verlangt Annex 2.02, Anforderung PID_08, die Angaben „as issuer-signed data elements“. Einen authentifizierten Kanal beschreibt der ARF nicht. Schon das vzbv-Gutachten (Defendo IT, 22.11.2024, Kap. 9.5) stellte fest, dass der Kanal nicht ARF-konform umsetzbar ist. Andere Staaten setzen laut eigener Dokumentation ebenfalls auf signierte Nachweise: Italien (IT-Wallet, SD-JWT VC und mdoc; Signaturprüfung, Spezifikation 1.4.7), Niederlande (NL Wallet, SD-JWT), Dänemark (AltID, mdoc mit vom Aussteller signiertem „Mobile Security Object“). Der ARF ist kein Gesetz, aber Grundlage der Durchführungsrechtsakte: nicht „EU-Richtlinie“ nennen.</p>
+<ol start="2">
 <li><p>Pseudonyme und Zero-Knowledge-Proofs: Kritik von Grünen (Drs. 21/8624), Linken (Drs. 21/8625, Nr. 5a), vzbv („datensparsame Altersverifikation“) und BfDI. Die Regierung sagt, Nachweise könnten über selektive Freigabe und Einmal-Nachweise „auch anonym mit Relying Parties geteilt werden“ (Drs. 21/7319, Frage 9d); ein Zero-Knowledge-Proof fehlt zum Start. Der BfDI-Vertreter wies in der Anhörung am 06.10.2026 darauf hin, dass die erste Version nicht alle eIDAS-Funktionen erfüllt. Gegenposition: EU-Spezifikationen fehlen (Drs. 21/7319); der Bundestag hat per Entschließung gefordert, die Pseudonymfunktion schnellstmöglich nachzuliefern.</p>
 </li>
 <li><p>Registrierung: Kritik von Bianca Kastl (Anhörung) und vzbv (Stellungnahme, S. 6/7): „Cookie-Banner 2.0“. heise: „bislang noch niemand vorab prüft … die Datenminimierung der DSGVO greift erst im Nachhinein“. Gegenposition aus Drs. 21/7319: Die Registrierung prüft Identität und Angaben des Dienstes; eine Angemessenheitsprüfung sieht das EU-Recht nicht vor.</p>
@@ -824,8 +828,8 @@
 <div class="content"><h2>Sicherheit</h2>
 <div class="cols"><div class="col"><h3>Kritik</h3>
 <ul>
-<li>Die Sicherheitsrichtlinie des BSI ist kurz vor dem Start noch nicht veröffentlicht</li>
-<li>Die Sicherheitsberatung wurde spät ausgeschrieben</li>
+<li>Die BSI-Richtlinie für die Zertifizierung ist kurz vor dem Start noch nicht veröffentlicht</li>
+<li>Externe Sicherheitsfachleute für die Architektur wurden erst kurz vor dem Start gesucht</li>
 <li>Viele Smartphones bekommen keine aktuellen Updates</li>
 </ul>
 </div><div class="col"><h3>Regierung / Projekt</h3>
@@ -837,7 +841,7 @@
 </div></div></div>
 <footer><span>6 · Kritik</span><span>Tagesspiegel Background; netzpolitik.org; Bundestag; Drs. 21/7319; Architekturdokumentation; eudi-wallet.gov.de</span><span>39 / 46</span></footer><aside class="notes"><ul>
 <li>Drei Paare, Kritik und Antwort in derselben Zeile.</li>
-<li>TR-03189: Stand 30.11.2026 keine finale Fassung.</li>
+<li>TR-03189 = BSI-Richtlinie für die Zertifizierung: Stand 06.12.2026 keine finale Fassung.</li>
 <li>Zum Start nur Sicherheitseinschätzung, volle Zertifizierung später.</li>
 <li>Lücke einer Geräteklasse: Wallet Provider sperrt deren Wallets.</li>
 </ul>
@@ -845,7 +849,7 @@
 <p>Antwort 1 und 2: Drs. 21/7319, Fragen 2 und 18 (Pentests: „Start der ersten Runde der Pentests im Rahmen der … BSZ (06/2026)“, Frage 2; OWASP-Audit, Bug-Bounty und offener Quellcode, Frage 18; Sicherheitseinschätzungen nach TR-03189 und TR-03107 zum Go-Live, beschleunigte Zertifizierung für App und WSCA angestrebt, volle TR-03189-Zertifizierung später; Start „unter Berücksichtigung eventueller Restrisiken“). Antwort 3: Geräteprüfung (MDVM) im d-you-Backend; bei bekannten Lücken einer Geräteklasse sperrt Common Codes als Wallet Provider (Rolle „Mobile Security Analyst“) die betroffenen Wallets (Architekturdokumentation, Kapitel 2.1, 3.1.3 und 6; Wallet Provider laut eudi-wallet.gov.de, Bug-Bounty-Meldung), siehe Folie „Wo die Schlüssel liegen und wie sie geschützt sind“.</p>
 <p>BSI-Richtlinie TR-03189: „Eine erste Veröffentlichung … ist zum Ende dieses Jahrs geplant“ (BSI laut netzpolitik.org); Sicherheitsberatung spät ausgeschrieben (Bianca Kastl via Tagesspiegel Background und netzpolitik.org); Smartphones ohne Updates (Jiska Classen in der Anhörung). Zitat der Regierung aus Drs. 21/7319.</p>
 <p>Gemeint ist die Technische Richtlinie TR-03189, nach der EUDI-Wallets zertifiziert werden. Bitkom kommentierte im Mai 2026 die Entwurfsfassung 0.9.1 (bitkom.org, Stellungnahme).</p>
-<p>Geprüft 30.11.2026: Keine finale Fassung. „Aktuell ist die TR-03189 noch in Erstellung und ist daher nicht öffentlich verfügbar“ (DIF-AG-Seite auf openCoDE, Stand 19.11.2026).</p>
+<p>Geprüft 06.12.2026: Keine finale Fassung. „Aktuell ist die TR-03189 noch in Erstellung und ist daher nicht öffentlich verfügbar“ (DIF-AG-Seite auf openCoDE, Stand 19.11.2026).</p>
 <p>Tagesspiegel Background ist hinter Bezahlschranke – nur der Anriss wurde gelesen.</p>
 </aside></section>
 

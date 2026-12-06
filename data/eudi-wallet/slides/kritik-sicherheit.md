@@ -7,7 +7,7 @@ source: Tagesspiegel Background; netzpolitik.org; Bundestag; Drs. 21/7319; Archi
 ### Kritik
 
 - Die BSI-Richtlinie für die Zertifizierung ist kurz vor dem Start noch nicht veröffentlicht
-- Die Sicherheitsberatung wurde spät ausgeschrieben
+- Externe Sicherheitsfachleute für die Architektur wurden erst kurz vor dem Start gesucht
 - Viele Smartphones bekommen keine aktuellen Updates
 
 ### Regierung / Projekt

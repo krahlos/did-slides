@@ -5,6 +5,15 @@ source: flashes.blue; tangled.org; skylight.social; pckt.blog
 ---
 ## Eine Auswahl
 
+<!--
+
+Weitere Apps für AT Proto, ggf übernehmen
+
+- Skeets
+- Blinky
+
+-->
+
 ### Flashes
 
 Fotos und Videos, aus Berlin. Jeder Beitrag ist ein normaler Bluesky-Post.

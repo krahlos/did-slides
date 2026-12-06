@@ -80,6 +80,11 @@ Alle Seiten abgerufen am 23.11.2026.
 - standard.site: <https://standard.site/>
 - standard.site, FAQ: <https://standard.site/docs/faq/>
 - Bluesky-Blog, Summer of Standard.site (22.06.2026): <https://bsky.social/about/blog/06-22-2026-summer-of-standard-site>
+- Blacksky, Community-Richtlinien: <https://docs.blacksky.community/blacksky-community-guidelines>
+- Blacksky, Liste der Dienste: <https://docs.blacksky.community/readme/list-of-our-services>
+- Blacksky Algorithms, Überblick: <https://blackskyweb.xyz/overview/>
+- Berkman Klein Center, Building Blacksky (05.09.2025): <https://cyber.harvard.edu/story/2025-09/building-blacksky>
+- Blacksky, Quellcode: <https://github.com/blacksky-algorithms>
 - ATStore (App-Verzeichnis): <https://atstore.fyi/>
 - atproto.com, Lexicon: <https://atproto.com/guides/lexicon>
 

@@ -26,6 +26,6 @@ Flashes: Birdsong Apps GmbH, gegründet von Sebastian Vogelsang (Berlin). FAQ: �
 
 Blinky: App Store „Blinky for Bluesky & Mu“, Birdsong Apps GmbH, seit 03.02.2025; „a fully native, accessible short video app for Bluesky“, „One-shot posting: hold + to record, let go, and it posts“, „A For You feed of videos that learns from your likes“. Kostenlos.
 
-Logos: keine. Die App-Icons sind gestaltete Grafiken (3D-Buchstabe, Wolke, Gesicht) und wohl urheberrechtlich geschützt; Bedingungen zur Nutzung sind nicht veröffentlicht. Markenrecht greift im Vortrag nicht (kein geschäftlicher Verkehr), das Urheberrecht schon.
+Logos: Flashes unverändert aus dem Pressekit (verlinkt auf flashes.blue, abgerufen 06.12.2026): stillschweigende Einwilligung für Berichte über die App. Skeets und Blinky ohne Logo: gestaltete Grafiken, kein Pressekit, keine Bedingungen veröffentlicht. Anfrage an Sebastian Vogelsang offen.
 
 Flashes steht im Portal von Eurosky mit dem Hinweis „Made in Europe“.

@@ -1,11 +1,12 @@
 ---
 layout: default
-source: Architekturdokumentation (openCoDE); eudi-wallet.gov.de
+source: Architekturdokumentation (openCoDE); eudi-wallet.gov.de; d-you.gov.de (FAQ)
+qr: https://d-you.gov.de/handy-verloren
 ---
 ## Handy weg – was nun?
 
 - **Erst einmal geschützt**: Bildschirmsperre und Wallet-PIN sichern App und Ausweis
-- **Sperren**: über eine Website, mit dem Sperrcode aus der Einrichtung
+- **Sperren**: auf der Löschseite (QR-Code), mit dem Löschschlüssel aus der Einrichtung
 - **Nach der Sperre**: Die App löscht alle Nachweise, der Ausweis wird ungültig, andere Aussteller entscheiden selbst, was dann mit ihren Nachweisen geschieht
 - **Neu einrichten**: auf dem neuen Handy, wieder mit dem Personalausweis
 - **PIN vergessen**: Ausweis in der Wallet löschen und neu ausstellen lassen
@@ -14,7 +15,7 @@ Note:
 
 - Pflicht ist die Sperre nur für den Ausweis; andere Aussteller entscheiden selbst.
 - Verlust allein ist kein Sicherheitsproblem: Bildschirmsperre und Wallet-PIN schützen.
-- Ans Publikum: Sperrcode (öffentlich „Löschschlüssel“) bei der Einrichtung sicher ablegen.
+- Ans Publikum: Löschschlüssel bei der Einrichtung sicher ablegen, getrennt vom Handy. Löschseite per QR-Code; ist vor dem Start noch offline (404).
 - Nach der Sperre wird der Ausweis nicht mehr anerkannt; die App löscht sich, spätestens nach einem Monat.
 - PIN vergessen: Ausweis neu ausstellen, z. B. mit der eID-Karte.
 
@@ -31,4 +32,4 @@ PIN vergessen oder gesperrt: Laut Architekturdokumentation (Kapitel 1 und 3.2.3)
 
 App gelöscht: Mit der App löscht das Betriebssystem auch alle Schlüssel im Sicherheitschip; Reste etwa in Backups sind damit nicht mehr lesbar (Kapitel 3.1.4).
 
-Geprüft 30.11.2026: Die Sperr-Website ist d‑you.gov.de/handy-verloren. Die Adresse steht im App-Quellcode (github.com/german-national-wallet/de-eudi-wallet-android, resources-logic/src/main/res/values-de/string_figma.xml), nicht in der Dokumentation; vor dem Start gibt sie 404 zurück. Öffentlich heißt der Sperrcode „Löschschlüssel“ (App, Faktencheck).
+Löschseite: d‑you.gov.de/handy-verloren. Die offizielle FAQ (d-you.gov.de/faq, Stand 06.12.2026) nennt sie: „Gehe dazu auf die Löschseite: www.d-you.gov.de/handy-verloren. Dafür brauchst du deinen Löschschlüssel.“ Die Adresse steht auch im App-Quellcode (github.com/german-national-wallet/de-eudi-wallet-android, resources-logic/src/main/res/values-de/string_figma.xml). Geprüft 06.12.2026: Die Seite gibt vor dem Start noch 404 zurück. Öffentlich heißt der Sperrcode „Löschschlüssel“ (App, FAQ, Faktencheck). Laut FAQ wird gelöscht, sobald die App die Push-Mitteilung empfängt oder das nächste Mal startet; der Faktencheck nennt zusätzlich „spätestens aber nach einem Monat“.

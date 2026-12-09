@@ -1,6 +1,6 @@
 # Quellen: Ein Konto, viele Apps (ATProto, Bluesky, Eurosky)
 
-Alle Seiten abgerufen am 23.11.2026, Nachträge zu W Social, Colibri und for-my.space am 09.12.2026.
+Alle Seiten abgerufen am 23.11.2026, Nachträge zu W Social, Colibri, Popfeed und for-my.space am 09.12.2026.
 
 ## Protokoll
 
@@ -93,6 +93,13 @@ Alle Seiten abgerufen am 23.11.2026, Nachträge zu W Social, Colibri und for-my.
 - W Social, Nutzungsbedingungen der Beta (Stand 04.12.2026): <https://wsocial.eu/public/tos>
 - W Social, Web-Client: <https://live.wsocial.eu/>
 - W Social bei Google Play: <https://play.google.com/store/apps/details?id=com.wsocial.app>
+- Popfeed: <https://popfeed.social/>
+- Popfeed im App Store: <https://apps.apple.com/us/app/popfeed-social/id6742398504>
+- Popfeed bei Google Play: <https://play.google.com/store/apps/details?id=app.popsky>
+- Popfeed, Nutzungsbedingungen: <https://popfeed.social/terms>
+- Popfeed, Datenschutz: <https://popfeed.social/privacy>
+- Popfeed, Start 17.02.2026: <https://bsky.app/profile/popfeed.social/post/3mezd2x5w6c2c>
+- Popfeed, Lexicons: <https://github.com/Popfeed-Social/Popfeed-Community>
 - Colibri, About: <https://colibri.social/about>
 - Colibri, FAQ: <https://colibri.social/faq>
 - Colibri, Beta-Start 01.12.2026: <https://colibri.social/blog/3n3mfbejsb22b>

@@ -51,6 +51,11 @@ Alle Seiten abgerufen am 23.11.2026, Nachträge zu W Social, Colibri, Popfeed un
 - News: BridgEU mit SPRIND, 16.07.2026: <https://eurosky.tech/news/eurosky-sprind-bridgeu/>
 - News: Digital Public Good, 16.10.2026: <https://eurosky.tech/news/eurosky-identity-platform-digital-public-good/>
 - Transparency Centre, Stand 14.10.2026: <https://eurosky.tech/transparency/>
+- Datenschutzerklärung (v1.1): <https://eurosky.tech/accounts/privacy/>
+- Für Entwickler: <https://eurosky.tech/developers/>
+- EU-HAUL, Nutzungsbedingungen: <https://move.eurosky.tech/terms-of-service>
+- Stichting Modal: <https://modalfoundation.org/>
+- Free Our Feeds: <https://freeourfeeds.com/>
 - Bauplan: <https://eurosky.tech/build/>
 - Nutzungsbedingungen, §12 (Marken): <https://eurosky.tech/accounts/terms/>
 - Umzugsanleitung: <https://eurosky.tech/accounts/migrate/>

@@ -1,6 +1,6 @@
 # Quellen: Ein Konto, viele Apps (ATProto, Bluesky, Eurosky)
 
-Alle Seiten abgerufen am 23.11.2026.
+Alle Seiten abgerufen am 23.11.2026, Nachträge zu W Social am 09.12.2026.
 
 ## Protokoll
 
@@ -88,6 +88,11 @@ Alle Seiten abgerufen am 23.11.2026.
 - Skeets: <https://www.skeetsapp.com/>
 - Skeets im App Store: <https://apps.apple.com/de/app/id6466340923>
 - Blinky im App Store: <https://apps.apple.com/de/app/id6741334901>
+- W Social, Website: <https://wsocial.news/>
+- W Social, Support und FAQ (abgerufen 09.12.2026): <https://wsocial.support/>
+- W Social, Nutzungsbedingungen der Beta (Stand 04.12.2026): <https://wsocial.eu/public/tos>
+- W Social, Web-Client: <https://live.wsocial.eu/>
+- W Social bei Google Play: <https://play.google.com/store/apps/details?id=com.wsocial.app>
 - ATStore (App-Verzeichnis): <https://atstore.fyi/>
 - atproto.com, Lexicon: <https://atproto.com/guides/lexicon>
 

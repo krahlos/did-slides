@@ -20,9 +20,9 @@ presenting, build, repo layout, hooks and licenses are there and not repeated he
 - Sober design:
   - Atkinson Hyperlegible, light background.
   - Default theme `eu` (EU blue `#003399`, politically neutral).
-  - Optional themes `gruene` and `did` reuse the public brand colors (`src/<theme>.style.css`,
-    `theme` in `deck.toml`, Shift+E/G/D live).
-  - Their logos and typefaces follow the third-party rule below.
+  - Optional theme `did` reuses the public brand colors (`src/did.style.css`,
+    `theme` in `deck.toml`, Shift+E/D live).
+  - Its logo and typeface follow the third-party rule below.
   - Text colors keep at least 4.5:1 contrast. Light brand colors only for bars.
 - Criticism and response (`layout: procon`) always get equal visual weight.
 - Third-party images, logos and fonts:

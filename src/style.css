@@ -5,7 +5,7 @@
 @font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-style: normal; src: url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2"); }
 @font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-style: italic; src: url(fonts/atkinson-hyperlegible-latin-700-italic.woff2) format("woff2"); }
 
-/* Colors live in the theme files (eu/gruene/did.style.css), switched via <html data-theme>. */
+/* Colors live in the theme files (eu/did.style.css), switched via <html data-theme>. */
 :root {
   --pad-x: 128px;
   --pad-y: 96px;

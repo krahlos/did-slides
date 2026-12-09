@@ -1,6 +1,6 @@
 # Quellen: Ein Konto, viele Apps (ATProto, Bluesky, Eurosky)
 
-Alle Seiten abgerufen am 23.11.2026, Nachträge zu W Social am 09.12.2026.
+Alle Seiten abgerufen am 23.11.2026, Nachträge zu W Social und for-my.space am 09.12.2026.
 
 ## Protokoll
 
@@ -93,6 +93,14 @@ Alle Seiten abgerufen am 23.11.2026, Nachträge zu W Social am 09.12.2026.
 - W Social, Nutzungsbedingungen der Beta (Stand 04.12.2026): <https://wsocial.eu/public/tos>
 - W Social, Web-Client: <https://live.wsocial.eu/>
 - W Social bei Google Play: <https://play.google.com/store/apps/details?id=com.wsocial.app>
+- for-my.space: <https://www.for-my.space/>
+- for-my.space, Start 08.12.2026: <https://www.for-my.space/blog/launch>
+- for-my.space, Bluesky-Post 08.12.2026: <https://bsky.app/profile/for-my.space/post/3n465nw5fxo26>
+- for-my.space, Lexicon: <https://www.for-my.space/docs/lexicon>
+- for-my.space, Quellcode: <https://tangled.org/larakin.systems/for-my>
+- Kimbia: <https://kimbia.app/>
+- Kimbia, Impressum: <https://kimbia.app/imprint>
+- Treeline: <https://treeline.world/>
 - ATStore (App-Verzeichnis): <https://atstore.fyi/>
 - atproto.com, Lexicon: <https://atproto.com/guides/lexicon>
 

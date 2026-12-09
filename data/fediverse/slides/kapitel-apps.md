@@ -7,4 +7,4 @@ chapter: Apps
 Ein Konto, viele Apps – auch jenseits von Bluesky
 
 Note:
-Ca. 3 Minuten. Ziel: zeigen, wie viel schon auf ATProto läuft – und was möglich wäre, wenn es viele nutzen.
+Ca. 5 Minuten. Ziel: zeigen, wie viel schon auf ATProto läuft – und was möglich wäre, wenn es viele nutzen.

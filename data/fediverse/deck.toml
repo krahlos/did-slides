@@ -1,11 +1,11 @@
 title = "Ein Konto, viele Apps"
 subtitle = "ATProto, Bluesky und Eurosky"
 event = "DI.DAY · Datum · Ort"
-duration = 20
+duration = 30
 theme = "did"
 notes = """
 Entwurf vom 23.11.2026. Fakten recherchiert am 23.11.2026 – alle Stellen mit PRÜFEN kurz vor dem Vortrag nachsehen.
-Event-Zeile und Dauer sind Platzhalter.
+Event-Zeile ist ein Platzhalter. Dauer: ca. 30 min Vortrag im Zeitfenster von 45–60 min, der Rest ist für die Diskussion.
 """
 
 slides = [

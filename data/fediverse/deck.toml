@@ -1,5 +1,50 @@
-title = "Das Fediverse"
-subtitle = "Untertitel – Platzhalter"
+title = "Ein Konto, viele Apps"
+subtitle = "ATProto, Bluesky und Eurosky"
 event = "DI.DAY · Datum · Ort"
+duration = 30
+theme = "did"
+notes = """
+Entwurf vom 23.11.2026. Fakten recherchiert am 23.11.2026 – alle Stellen mit PRÜFEN kurz vor dem Vortrag nachsehen.
+Event-Zeile ist ein Platzhalter. Dauer: ca. 30 min Vortrag im Zeitfenster von 45–60 min, der Rest ist für die Diskussion.
+"""
 
-slides = []
+slides = [
+  "agenda",
+  "kapitel-begriffe",
+  "zwei-netze",
+  "wie-email",
+  "kapitel-atproto",
+  "was-ist-atproto",
+  "bausteine",
+  "identitaet",
+  "moderation-feeds",
+  "blacksky",
+  "w-social",
+  "umzug-protokoll",
+  "kapitel-bluesky",
+  "zitat-dorsey",
+  "zeitleiste-bluesky",
+  "bluesky-heute",
+  "abhaengigkeit",
+  "kapitel-eurosky",
+  "free-our-feeds",
+  "zeitleiste-eurosky",
+  "eurosky-aufbau",
+  "mu",
+  "noch-abhaengig",
+  "eu-haul",
+  "mu-ios",
+  "mu-android",
+  "kapitel-apps",
+  "portal",
+  "apps-bluesky",
+  "apps-neue-dienste",
+  "gemeinsame-daten",
+  "app-verzeichnis",
+  "kapitel-ausblick",
+  "ausblick-mediathek",
+  "ausblick-bausteine",
+  "fragen",
+  "quellen",
+  "transparenz",
+]

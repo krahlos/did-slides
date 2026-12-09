@@ -1,7 +1,7 @@
 ---
 layout: cards
 steps: true
-source: skylight.social; tangled.org; pckt.blog
+source: skylight.social; tangled.org; pckt.blog; colibri.social
 ---
 ## Neue Dienste, dasselbe Konto
 
@@ -17,6 +17,10 @@ Code gemeinsam entwickeln wie auf GitHub. Repositorys auf eigenem Server.
 
 Blogs. Die Texte liegen im eigenen Konto, im gemeinsamen Format standard.site.
 
+### Colibri
+
+Gruppenchat wie Discord. Anmeldung mit dem Bluesky-Konto.
+
 Note:
 Eigene Dienste, keine Bluesky-Apps – trotzdem dasselbe Konto. Man meldet sich nicht neu an, Follower und Name kommen mit.
 
@@ -24,7 +28,9 @@ Tangled: Tangled Labs Oy, seit 02.03.2025 (zuerst mit Einladung, inzwischen offe
 
 Logos: Tangled unverändert nach der Tangled-Markenlizenz, Abschnitt 3 („to refer to Tangled … in talks“). pckt unverändert von der Markenseite pckt.blog/brand („Please don't modify, distort, or recolor these assets“). Skylight ohne Logo: keine veröffentlichten Bedingungen, das Logo ist eine Grafik mit Verlauf und damit wohl urheberrechtlich geschützt.
 
-Tangled steht im Portal von Eurosky mit dem Hinweis „Made in Europe“.
+Tangled und Colibri stehen im Portal von Eurosky mit dem Hinweis „Made in Europe“.
+
+Colibri: „Colibri is a chat app, similar to Discord, built on the AT Protocol“ – Text- und Sprachkanäle, Videoanrufe, Bildschirm teilen. FAQ: „Colibri has no accounts of its own. You sign in with an Atmosphere account, which is the account you use on apps like Bluesky.“ Nachrichten in einem „Space“ sehen nur die Mitglieder, aber: „This is NOT End-To-End-Encryption (E2EE)“. Alpha seit 26.03.2026, Beta seit 01.12.2026. Kostenlos, für Windows, macOS, Linux, Android, iOS und Browser. Betrieben von Louis Escher (Baindt, Baden-Württemberg), finanziert über Spenden; MIT-Lizenz. Anlass laut About-Seite: „Discord moving toward mandatory age verification“. Logo: keins – kein Pressekit, die Nutzungsbedingungen (§ 15) geben keine Rechte am Logo.
 
 Skylight: „Skylight is built on the AT Protocol“ und „you can use your existing Bluesky account to sign into Skylight“.
 

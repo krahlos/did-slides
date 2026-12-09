@@ -29,7 +29,7 @@ qr: https://github.com/krahlos/did-slides/blob/main/data/fediverse/quellen.md
 ### Apps und Ausblick
 
 - flashes.blue, tangled.org, skylight.social, pckt.blog, standard.site, atstore.fyi
-- wsocial.eu, for-my.space, kimbia.app, treeline.world
+- wsocial.eu, colibri.social, for-my.space, kimbia.app, treeline.world
 - ARD/ZDF, ARTE, EBU
 - Europäisches Parlament (EPRS)
 
